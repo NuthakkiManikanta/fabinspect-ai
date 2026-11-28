@@ -1,0 +1,22 @@
+flowchart TD
+    n0["audit_logs"]
+    n1["inspection_batches"]
+    n2["inspections"]
+    n3["production_events"]
+    n4["production_inputs"]
+    n5["production_items"]
+    n6["production_sessions"]
+    n7["schema_extensions"]
+    n8["sessions"]
+    n9["system_events"]
+    n10["users"]
+    n0 -->|FK| n10
+    n1 -->|FK| n10
+    n2 -->|FK| n1
+    n2 -->|FK| n10
+    n3 -->|FK| n6
+    n4 -->|FK| n6
+    n5 -->|FK| n2
+    n5 -->|FK| n4
+    n6 -->|FK| n10
+    n8 -->|FK| n10

@@ -1,0 +1,16 @@
+flowchart TD
+    n0["Inventory JPEG bytes, paths and sidecars"]
+    n1["Verify binary folder labels, geometry and metadata"]
+    n2["Group exact hashes and related captures before splitting"]
+    n3["Freeze train, validation and sealed test manifests"]
+    n4["Choose model-specific RGB transform"]
+    n5["Apply training-only augmentation where configured"]
+    n6["Normalise by model mean and standard deviation"]
+    n7["Emit CHW tensors or original-resolution output geometry"]
+    n0 --> n1
+    n1 --> n2
+    n2 --> n3
+    n3 --> n4
+    n4 --> n5
+    n5 --> n6
+    n6 --> n7

@@ -1,0 +1,12 @@
+flowchart TD
+    n0["Browser on the same machine"]
+    n1["Vite React loopback 127.0.0.1:5173"]
+    n2["Uvicorn FastAPI loopback 127.0.0.1:8000"]
+    n3["CPU PyTorch and project model assets"]
+    n4["SQLite and protected local artifact storage"]
+    n5["Separate Streamlit on loopback 8501"]
+    n0 --> n1
+    n1 --> n2
+    n2 --> n3
+    n2 --> n4
+    n0 --> n5

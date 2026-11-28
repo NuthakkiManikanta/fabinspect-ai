@@ -1,0 +1,6 @@
+{
+  "route": "http://127.0.0.1:5173/inspect",
+  "http_status": 200,
+  "readiness": "ready",
+  "shell_title": true
+}

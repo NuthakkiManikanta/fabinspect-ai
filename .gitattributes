@@ -1,0 +1,5 @@
+# Preserve fixed university and recorded evidence bytes across checkouts.
+/documentation/CAPSTONE_CHARTER.md -text
+/dataset/manifests/*.csv -text
+/results/** -text
+/FABINSPECT_PROJECT_RESOURCES/** -text

@@ -1,0 +1,10 @@
+{
+    "url":  "http://localhost:8501",
+    "launcher":  "run_demo.bat",
+    "health_status":  "ok",
+    "browser_observations":  [
+                                 "Dashboard rendered",
+                                 "PatchCore and PaDiM localisation showed real scores and overlay",
+                                 "Heatmap and overlay download controls visible"
+                             ]
+}

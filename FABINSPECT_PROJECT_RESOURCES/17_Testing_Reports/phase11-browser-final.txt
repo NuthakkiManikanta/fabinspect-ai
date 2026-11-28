@@ -1,0 +1,430 @@
+
+> fabinspect-frontend@1.0.0 e2e
+> node tests/run-browser.mjs --grep Phase 11
+
+[WebServer] INFO:     Started server process [14696]
+[WebServer] INFO:     Waiting for application startup.
+[WebServer] INFO:     Application startup complete.
+[WebServer] INFO:     Uvicorn running on http://127.0.0.1:8034 (Press CTRL+C to quit)
+[WebServer] INFO:     request_id=19482471-33b2-40f2-911d-a922c100d0e5 method=GET status=200 elapsed_ms=377.4
+[WebServer] (node:15432) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 2 tests using 1 worker
+
+(node:17376) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] INFO:     request_id=00dc1943-6f7d-4f2b-b73c-dc62aacf7be9 method=POST status=200 elapsed_ms=178.3
+[WebServer] INFO:     request_id=2925b888-8988-4401-8e4e-f0a388125546 method=GET status=200 elapsed_ms=6.0
+[WebServer] INFO:     request_id=c06a15bf-6c1b-4b60-afdf-aa394d8a9ebb method=GET status=200 elapsed_ms=35.1
+[WebServer] INFO:     request_id=15bf45ff-5e18-47d4-8f45-b16a8b4cf431 method=GET status=200 elapsed_ms=42.5
+[WebServer] INFO:     request_id=bfb83f47-182e-45f8-908f-05988483e41c method=GET status=200 elapsed_ms=37.8
+[WebServer] INFO:     request_id=28f8c87f-73a9-4d03-833a-569e710bea60 method=GET status=200 elapsed_ms=41.2
+[WebServer] INFO:     request_id=1d4ea258-0832-4e85-9707-227c1c62c49b method=GET status=200 elapsed_ms=52.3
+[WebServer] INFO:     request_id=db819b7f-53d5-4994-8822-d45e1bcb6576 method=GET status=200 elapsed_ms=9.1
+[WebServer] INFO:     request_id=5dd533b4-241c-47a3-9884-d0166ba3f35b method=GET status=200 elapsed_ms=55.0
+[WebServer] INFO:     request_id=f9e7000b-a43c-429e-b72e-535768ccc47e method=POST status=201 elapsed_ms=13.9
+[WebServer] INFO:     request_id=32f2796b-55a6-4c41-8cf4-bb022fb46de4 method=GET status=200 elapsed_ms=16.2
+[WebServer] INFO:     request_id=3b3f12c6-8101-4778-b31d-a5526c6dfb50 method=GET status=200 elapsed_ms=20.4
+[WebServer] INFO:     request_id=b4c490be-23f6-4dc7-a3ec-fc5bae09ea19 method=GET status=200 elapsed_ms=15.5
+[WebServer] INFO:     request_id=4b7141db-a1fb-4819-afd9-3cc494788e36 method=GET status=200 elapsed_ms=13.5
+[WebServer] INFO:     request_id=a129738f-12a4-469b-bcac-ce032722c5b5 method=POST status=200 elapsed_ms=64.2
+[WebServer] INFO:     request_id=0ff07e40-a358-4794-a2fa-f474aafa4782 method=GET status=200 elapsed_ms=8.8
+[WebServer] INFO:     request_id=96f98861-329d-466b-ab7a-c327669413d5 method=GET status=200 elapsed_ms=9.4
+[WebServer] INFO:     request_id=ae0e6ee1-093c-4f3b-91b1-f997b4f27a12 method=POST status=200 elapsed_ms=13.9
+[WebServer] INFO:     request_id=ff20115d-23a9-4e6c-9b98-223da32ce671 method=GET status=200 elapsed_ms=7.6
+[WebServer] INFO:     request_id=d5b34507-e223-4f45-85ce-054919519ad0 method=GET status=200 elapsed_ms=1009.7
+[WebServer] INFO:     request_id=e44fa3c9-112d-4968-a613-e0faa90eea93 method=GET status=200 elapsed_ms=5.0
+[WebServer] INFO:     request_id=026c576c-c646-490f-bdc2-caf5891e9f0c method=GET status=200 elapsed_ms=8.9
+[WebServer] INFO:     request_id=72337b6f-ca8c-4b13-81c8-2d3a91e4eeff method=GET status=200 elapsed_ms=7.6
+[WebServer] INFO:     request_id=e6964b17-590b-4a9a-9751-bffc22d6d21c method=GET status=200 elapsed_ms=6.7
+[WebServer] INFO:     request_id=0d41067e-8d48-436f-bb73-71fd1360d318 method=GET status=200 elapsed_ms=27.1
+[WebServer] INFO:     request_id=6e88b71c-a0ac-4248-808c-3adc13c978e5 method=GET status=200 elapsed_ms=54.7
+[WebServer] INFO:     request_id=1ca4cf73-737b-469d-8aaf-98b88b754a38 method=GET status=200 elapsed_ms=71.2
+[WebServer] INFO:     request_id=3a4fb30d-f3f3-44e0-86ce-f042242aebe8 method=GET status=200 elapsed_ms=96.6
+[WebServer] INFO:     request_id=a92377ea-941a-4a8c-ab51-2a83886110e5 method=GET status=200 elapsed_ms=92.1
+[WebServer] INFO:     request_id=3f897500-b9b2-4a20-9866-4cc10a29370c method=POST status=200 elapsed_ms=9.7
+[WebServer] INFO:     request_id=d3cb094b-59f2-436e-a08a-c922bac5a6e7 method=GET status=200 elapsed_ms=5.7
+[WebServer] INFO:     request_id=0f97e371-e712-47da-a324-65d8df74bf3b method=GET status=200 elapsed_ms=9.3
+[WebServer] INFO:     request_id=4a5dbcae-2593-488c-a3d2-4e56d5cf3a5e method=GET status=200 elapsed_ms=34.5
+[WebServer] INFO:     request_id=ff32621c-f339-4a44-8bd2-525e7d910c8f method=GET status=200 elapsed_ms=45.2
+[WebServer] INFO:     request_id=89787852-a220-496d-b38f-95619c83b960 method=GET status=200 elapsed_ms=47.0
+[WebServer] INFO:     request_id=31874563-9758-45b6-b9cb-07ee0dcd71a3 method=POST status=200 elapsed_ms=59.4
+[WebServer] INFO:     request_id=9613752b-388c-4bf0-b649-d48fc4fc47c7 method=GET status=200 elapsed_ms=5.0
+[WebServer] INFO:     request_id=97a11140-d62f-439c-8059-59487b7d9bce method=GET status=200 elapsed_ms=15.1
+[WebServer] INFO:     request_id=4aebb36f-b83b-412f-943f-135d4f9d3db7 method=GET status=200 elapsed_ms=34.0
+[WebServer] INFO:     request_id=495a18c3-64ad-4a0b-b0e9-413dd39b70eb method=GET status=200 elapsed_ms=30.1
+[WebServer] INFO:     request_id=1329940a-512f-4e0d-a2f7-60433c9ade13 method=GET status=200 elapsed_ms=44.5
+[WebServer] INFO:     request_id=b8ce80a3-06d9-4db9-8908-b95d6d01619c method=GET status=200 elapsed_ms=38.8
+[WebServer] INFO:     request_id=3af20d25-e59f-4b0f-9620-5062ba3871a7 method=GET status=200 elapsed_ms=12.8
+[WebServer] INFO:     request_id=8dd31690-dcbc-4488-96be-85575ab66c15 method=GET status=200 elapsed_ms=14.2
+[WebServer] INFO:     request_id=9be80906-fc3d-4637-b96f-1b545c44a610 method=GET status=200 elapsed_ms=20.0
+[WebServer] INFO:     request_id=f6c738e3-a532-4754-b5d5-81fdac0f0847 method=GET status=200 elapsed_ms=10.1
+[WebServer] INFO:     request_id=75a9cea1-3309-429c-b6ef-a17edc329b49 method=GET status=200 elapsed_ms=12.7
+[WebServer] INFO:     request_id=b3f7d38c-994b-4b60-9812-daff1c585b82 method=GET status=200 elapsed_ms=24.6
+[WebServer] INFO:     request_id=afcfbbb2-d7ad-49a8-8804-ea85b88da9b9 method=GET status=200 elapsed_ms=36.1
+[WebServer] INFO:     request_id=9e2fd797-38ad-468f-988b-36c2f7418337 method=GET status=200 elapsed_ms=53.8
+[WebServer] INFO:     request_id=c4379c85-5d2a-4653-8457-9596dc3cac0d method=GET status=200 elapsed_ms=62.0
+[WebServer] INFO:     request_id=e8fb554a-0435-4bc5-b4dd-e06f4f91af0e method=POST status=200 elapsed_ms=14.4
+[WebServer] INFO:     request_id=1a645321-703f-4ed7-a500-3f2ef6a652a7 method=GET status=200 elapsed_ms=11.5
+[WebServer] INFO:     request_id=dd21801c-6ccc-42e1-912f-c0c8a8031d07 method=GET status=200 elapsed_ms=10.9
+[WebServer] INFO:     request_id=274da843-9e8b-48ec-ac17-08c06aa37fec method=GET status=200 elapsed_ms=17.7
+[WebServer] INFO:     request_id=2caac205-5e1c-462c-b777-d4c4ea9f2d5d method=GET status=200 elapsed_ms=68.5
+[WebServer] INFO:     request_id=541ca7ce-304d-4c14-996c-c84bbfce120e method=GET status=200 elapsed_ms=70.1
+[WebServer] INFO:     request_id=d8efa8fd-b0d4-4efa-b28a-0335be7a70df method=GET status=200 elapsed_ms=73.7
+[WebServer] INFO:     request_id=4de5a4da-024e-4445-a24f-2912a75a98ac method=POST status=200 elapsed_ms=13.2
+[WebServer] INFO:     request_id=2edf9399-a78a-4189-8ba7-264415108021 method=GET status=200 elapsed_ms=12.8
+[WebServer] INFO:     request_id=541d375d-dd11-4983-aac7-c6b24d8ad03a method=GET status=200 elapsed_ms=46.3
+[WebServer] INFO:     request_id=c9318adf-c693-4c4e-9293-16b70e6ae202 method=GET status=200 elapsed_ms=47.6
+[WebServer] INFO:     request_id=b1846cdb-cba5-459b-9402-7eb2bcfe90d9 method=GET status=200 elapsed_ms=55.5
+[WebServer] INFO:     request_id=bbde5fd9-aa17-4562-b7e8-4d8b260e78b6 method=GET status=200 elapsed_ms=21.9
+[WebServer] INFO:     request_id=41618b04-bfd1-4872-8d18-b13b67065de9 method=GET status=200 elapsed_ms=56.0
+[WebServer] INFO:     request_id=fb185021-4028-4c30-b51d-09a14b150d19 method=GET status=200 elapsed_ms=63.3
+[WebServer] INFO:     request_id=654f1e43-a6da-43fe-aa9d-590980d8ef16 method=GET status=200 elapsed_ms=56.3
+[WebServer] INFO:     request_id=98209ddd-dd16-4b56-8e8c-3ad011c81229 method=GET status=200 elapsed_ms=16.1
+[WebServer] INFO:     request_id=69d176df-bc15-4ad5-a234-a879a1f3f6db method=GET status=200 elapsed_ms=82.1
+[WebServer] INFO:     request_id=d33f57f6-1771-4300-96cc-8a692e9867b2 method=GET status=200 elapsed_ms=96.1
+[WebServer] INFO:     request_id=0a4cfe46-0a96-4f15-83b7-a423068629b2 method=GET status=200 elapsed_ms=92.4
+[WebServer] INFO:     request_id=a3ebccb9-6304-4240-898f-96cb00939d99 method=POST status=201 elapsed_ms=37.7
+[WebServer] INFO:     request_id=d13e49f8-7103-4c4b-adf6-44bd208765a6 method=GET status=200 elapsed_ms=20.3
+[WebServer] INFO:     request_id=e94459de-72c6-4013-a7ea-b93be8dc7ce0 method=GET status=200 elapsed_ms=28.5
+[WebServer] INFO:     request_id=ec487f23-8605-4474-ac90-11bffe3646b1 method=GET status=200 elapsed_ms=9.7
+[WebServer] INFO:     request_id=fd471b8d-8b2c-4802-9199-14e47a28b1d2 method=GET status=200 elapsed_ms=14.0
+[WebServer] INFO:     request_id=ac636906-5fc6-428e-a40d-fb7f79ae6b7a method=POST status=200 elapsed_ms=187.6
+[WebServer] INFO:     request_id=f611d330-3feb-4b7f-8b4d-f10323791472 method=GET status=200 elapsed_ms=21.9
+[WebServer] INFO:     request_id=9dccea25-2dc6-47b4-b840-60c9a44f6d3c method=GET status=200 elapsed_ms=15.9
+[WebServer] INFO:     request_id=14226667-7dc3-4194-ba19-e72a425e254c method=POST status=200 elapsed_ms=224.0
+[WebServer] INFO:     request_id=870ed972-49ca-45ba-b25a-d1c584d2e0bd method=GET status=200 elapsed_ms=11.4
+[WebServer] INFO:     request_id=37923eb5-3a93-4684-9f2a-d2f8bac0e460 method=POST status=200 elapsed_ms=17.0
+[WebServer] INFO:     request_id=dcd7593f-0ca2-434f-b360-06210750eb4a method=GET status=200 elapsed_ms=13.1
+[WebServer] INFO:     request_id=74c1500d-2cab-4ffe-909f-7f36e97f89c3 method=GET status=200 elapsed_ms=15.5
+[WebServer] INFO:     request_id=1bce2c94-a475-46cf-937f-06444d73f940 method=GET status=200 elapsed_ms=18.5
+[WebServer] INFO:     request_id=9ff0e45b-8357-40ee-88db-e150b2dac576 method=GET status=200 elapsed_ms=28.8
+[WebServer] INFO:     request_id=effed011-8062-474d-ba54-66ea8608dfb7 method=GET status=200 elapsed_ms=651.8
+[WebServer] INFO:     request_id=9896024e-ff64-4367-83e3-7ef1351d5c32 method=GET status=200 elapsed_ms=47.3
+[WebServer] INFO:     request_id=1c8b5727-3964-4104-b933-5f959ed56ab4 method=GET status=200 elapsed_ms=33.3
+[WebServer] INFO:     request_id=6f8f986d-d52a-4295-9f4b-bc14e6685b2a method=GET status=200 elapsed_ms=38.7
+[WebServer] INFO:     request_id=ac6c8aaf-697a-40ba-8f69-dd8a569a19f9 method=GET status=200 elapsed_ms=232.2
+[WebServer] INFO:     request_id=785b6fca-5968-49f7-ae13-04d6a8fd7a97 method=GET status=200 elapsed_ms=271.1
+[WebServer] INFO:     request_id=f069e1b3-cf29-41b9-8dbd-613165c19e1d method=GET status=200 elapsed_ms=881.2
+[WebServer] INFO:     request_id=546a80dd-4319-4d07-ab49-285f2f193ee0 method=GET status=200 elapsed_ms=168.4
+[WebServer] INFO:     request_id=e4a46622-982b-4efa-89f3-669c4d8b49d9 method=GET status=200 elapsed_ms=691.5
+[WebServer] INFO:     request_id=31b3bca8-d8d8-4b20-9613-df9645799348 method=GET status=200 elapsed_ms=139.3
+[WebServer] INFO:     request_id=05a31b7c-d240-4a96-8765-629bb28729df method=GET status=200 elapsed_ms=116.6
+[WebServer] INFO:     request_id=32f4d81e-71ea-483d-b641-a9e67ab91611 method=GET status=200 elapsed_ms=982.8
+  x  1 tests\phase11.spec.ts:29:1 › Phase 11 live conveyor, controls, persisted counters, exports and authorization (31.1s)
+(node:11660) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] INFO:     request_id=fbc0f0a2-7c11-46d8-8931-e5f7c8e88908 method=POST status=200 elapsed_ms=81.0
+[WebServer] INFO:     request_id=8625493c-69ca-4bde-b838-b715ba32a39e method=GET status=200 elapsed_ms=5.0
+[WebServer] INFO:     request_id=ccb3754f-f9bc-4fc8-8226-c9741d6473b6 method=GET status=200 elapsed_ms=8.7
+[WebServer] INFO:     request_id=16d1480a-a5f3-442c-90d9-2c2a078fe61c method=GET status=200 elapsed_ms=22.0
+[WebServer] INFO:     request_id=f42949d5-b12b-4049-a18b-d468286d44d0 method=GET status=200 elapsed_ms=35.5
+[WebServer] INFO:     request_id=1f608d52-ec25-47a7-9b1c-6e65db4deb4b method=GET status=200 elapsed_ms=28.1
+[WebServer] INFO:     request_id=1a50a055-3e2a-46f3-bdd0-d12b8fce3eab method=GET status=200 elapsed_ms=43.9
+[WebServer] INFO:     request_id=eb68fe40-55a9-4cde-bcbb-7e3091c42dd1 method=GET status=200 elapsed_ms=11.5
+[WebServer] INFO:     request_id=de1d8632-558a-40fc-b33f-1425c5c464f2 method=GET status=200 elapsed_ms=20.0
+[WebServer] INFO:     request_id=7700d22f-df67-4688-bebc-2e9251796476 method=GET status=200 elapsed_ms=27.1
+[WebServer] INFO:     request_id=1ca2b57d-3aef-4a53-8765-dd3e10759222 method=POST status=201 elapsed_ms=11.0
+[WebServer] INFO:     request_id=3cc5e41b-ab54-4dfc-9795-bff1bb3849bd method=GET status=200 elapsed_ms=26.8
+[WebServer] INFO:     request_id=d74f2f0f-fab5-4ba7-850c-788c8a444247 method=GET status=200 elapsed_ms=12.9
+[WebServer] INFO:     request_id=780a6d38-a8f4-461c-944c-caf83da6807e method=GET status=200 elapsed_ms=16.7
+[WebServer] INFO:     request_id=1a648dca-4c7a-4022-9313-648693a34133 method=GET status=200 elapsed_ms=39.1
+[WebServer] INFO:     request_id=37e81061-1a99-480e-a544-fe5da39b122d method=POST status=200 elapsed_ms=76.3
+[WebServer] INFO:     request_id=272adefa-b1bf-4d4a-8269-842e0088092b method=GET status=200 elapsed_ms=8.8
+[WebServer] INFO:     request_id=3f18d5c4-141b-4479-9e11-ad8c151718b5 method=GET status=200 elapsed_ms=8.4
+[WebServer] INFO:     request_id=b7465b79-0c46-4f3d-a983-aa783a7dc521 method=POST status=200 elapsed_ms=10.9
+[WebServer] INFO:     request_id=297120dc-950d-4e76-a1e0-5d7222688c3f method=GET status=200 elapsed_ms=7.0
+[WebServer] INFO:     request_id=9e6a1a40-f179-40b0-8ebd-6fcbe9ddc5ec method=GET status=200 elapsed_ms=7.4
+[WebServer] INFO:     request_id=4df225e5-4853-44f2-b551-dd9d2ba47ce7 method=GET status=200 elapsed_ms=27.8
+[WebServer] INFO:     request_id=09ea9724-1a3c-4261-802e-8fc94c66ba2f method=GET status=200 elapsed_ms=46.1
+[WebServer] INFO:     request_id=b66c523c-7831-4dbf-9dc7-703d66b0deb8 method=GET status=200 elapsed_ms=69.9
+[WebServer] INFO:     request_id=8dc7d850-520e-4dab-b701-94850a7ba946 method=GET status=200 elapsed_ms=66.8
+[WebServer] 6:41:12 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:12 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:12 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:12 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:12 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:13 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:14 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:14 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:15 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:15 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:16 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:16 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:17 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:17 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:18 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:18 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:19 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:20 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:20 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:21 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:21 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:22 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:22 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:23 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:23 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:24 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:24 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:25 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:26 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:26 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:27 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:27 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:28 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:28 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:29 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:29 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:30 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:30 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:31 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:32 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:32 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:33 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:33 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:34 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:34 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:35 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:36 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:36 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:37 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:38 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:38 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:39 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:39 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:40 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:40 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:41 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:41 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:42 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:42 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:43 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:44 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:44 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:45 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:45 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:46 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:46 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:47 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:47 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:48 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:48 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:49 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:50 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:50 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:51 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:52 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:52 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:53 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:53 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:54 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:54 pm [vite] http proxy error: /api/v1/production/d36ee613-7e0e-434d-8690-64c945ac9954?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:41:55 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8034
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+  ok 2 tests\phase11.spec.ts:119:1 › Phase 11 process restart preserves linked results without resuming (48.9s)
+
+
+  1) tests\phase11.spec.ts:29:1 › Phase 11 live conveyor, controls, persisted counters, exports and authorization 
+
+    TimeoutError: page.waitForResponse: Timeout 15000ms exceeded while waiting for event "response"
+
+      66 |   await control(page,'Start Production')
+      67 |   await state(page,'RUNNING')
+    > 68 |   const final=page.waitForResponse(async response=>{
+         |                    ^
+      69 |     if(!response.url().includes('/api/v1/production/')||!response.url().includes('?live=true')||!response.ok())return false
+      70 |     return (await response.json()).status==='COMPLETED'
+      71 |   })
+        at C:/Users/[local-user]\Documents\fabinspect-ai\frontend\tests\phase11.spec.ts:68:20
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('section').filter({ has: getByRole('heading', { name: 'Production controls', exact: true }) }).getByRole('status')
+    Expected pattern: /^COMPLETED ·/
+    Received string:  "RUNNING · Target 120 inspections/min · Repeat off"
+
+    Call log:
+      - Expect "toContainText" locator('section').filter({ has: getByRole('heading', { name: 'Production controls', exact: true }) }).getByRole('status') with timeout 20000ms
+      - waiting for locator('section').filter({ has: getByRole('heading', { name: 'Production controls', exact: true }) }).getByRole('status')
+        31 × locator resolved to <p role="status">RUNNING · Target 120 inspections/min · Repeat off</p>
+           - unexpected value "RUNNING · Target 120 inspections/min · Repeat off"
+      - Test ended.
+
+
+      21 | function state(page:Page,name:string){
+      22 |   return expect(page.locator('section').filter({has:page.getByRole('heading',{name:'Production controls',exact:true})})
+    > 23 |     .getByRole('status')).toContainText(new RegExp('^'+name+' ·'))
+         |                           ^
+      24 | }
+      25 | async function screen(page:Page,name:string){
+      26 |   await page.screenshot({path:resolve(output,'phase11-'+name+'.png'),fullPage:true})
+        at state (C:/Users/[local-user]\Documents\fabinspect-ai\frontend\tests\phase11.spec.ts:23:27)
+        at C:/Users/[local-user]\Documents\fabinspect-ai\frontend\tests\phase11.spec.ts:72:9
+
+    Error Context: test-results\phase11-Phase-11-live-conv-5bb4d-s-exports-and-authorization\error-context.md
+
+  1 failed
+    tests\phase11.spec.ts:29:1 › Phase 11 live conveyor, controls, persisted counters, exports and authorization 
+  1 passed (3.7m)

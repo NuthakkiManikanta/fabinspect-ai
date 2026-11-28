@@ -1,0 +1,122 @@
+[
+  {
+    "model": "cnn",
+    "filename": "normal.jpg",
+    "decision": "PASS",
+    "score": 0.01929137110710144,
+    "threshold": 0.04941413551568985,
+    "score_type": "Uncalibrated classifier score",
+    "probability": 0.01929137110710144,
+    "calibrated": null,
+    "localisation": false,
+    "id": "6d4522c9-3fb7-4f34-b218-a46baec673c9"
+  },
+  {
+    "model": "cnn",
+    "filename": "defective.png",
+    "decision": "PASS",
+    "score": 0.015080474317073822,
+    "threshold": 0.04941413551568985,
+    "score_type": "Uncalibrated classifier score",
+    "probability": 0.015080474317073822,
+    "calibrated": null,
+    "localisation": false,
+    "id": "d9a68bd7-4db1-4b67-8d9b-e65e66c20d97"
+  },
+  {
+    "model": "resnet18",
+    "filename": "normal.jpg",
+    "decision": "PASS",
+    "score": 0.06283138692378998,
+    "threshold": 0.32531997561454773,
+    "score_type": "Uncalibrated classifier score",
+    "probability": 0.06283138692378998,
+    "calibrated": null,
+    "localisation": false,
+    "id": "e639e43e-9c1d-4253-82cc-9d342d305ff3"
+  },
+  {
+    "model": "resnet18",
+    "filename": "defective.png",
+    "decision": "REJECT",
+    "score": 0.3527340888977051,
+    "threshold": 0.32531997561454773,
+    "score_type": "Uncalibrated classifier score",
+    "probability": 0.3527340888977051,
+    "calibrated": null,
+    "localisation": false,
+    "id": "81b49646-fad4-4134-aac8-5ed8052e1795"
+  },
+  {
+    "model": "patchcore",
+    "filename": "normal.jpg",
+    "decision": "REJECT",
+    "score": 2.403170108795166,
+    "threshold": 2.28940486907959,
+    "score_type": "Raw anomaly score",
+    "probability": null,
+    "calibrated": null,
+    "localisation": true,
+    "id": "ace40dc3-b51d-499e-b3bf-4a2def95a22a"
+  },
+  {
+    "model": "patchcore",
+    "filename": "defective.png",
+    "decision": "PASS",
+    "score": 2.1201016902923584,
+    "threshold": 2.28940486907959,
+    "score_type": "Raw anomaly score",
+    "probability": null,
+    "calibrated": null,
+    "localisation": true,
+    "id": "ffac5dce-5083-4a29-9773-80c4cdaff8aa"
+  },
+  {
+    "model": "padim",
+    "filename": "normal.jpg",
+    "decision": "REJECT",
+    "score": 11.695981979370117,
+    "threshold": 8.600720882415771,
+    "score_type": "Raw anomaly score",
+    "probability": null,
+    "calibrated": null,
+    "localisation": true,
+    "id": "2df74067-363c-4bb3-a9ef-ff993c7feaae"
+  },
+  {
+    "model": "padim",
+    "filename": "defective.png",
+    "decision": "REJECT",
+    "score": 9.111506462097168,
+    "threshold": 8.600720882415771,
+    "score_type": "Raw anomaly score",
+    "probability": null,
+    "calibrated": null,
+    "localisation": true,
+    "id": "a8648b29-2122-4248-89c3-0c057743ef98"
+  },
+  {
+    "model": "enhanced_patchcore",
+    "filename": "normal.jpg",
+    "decision": "REJECT",
+    "score": 1.7236753702163696,
+    "threshold": 1.4078719019889832,
+    "score_type": "Raw anomaly score",
+    "probability": null,
+    "calibrated": 0.19023959313694813,
+    "localisation": true,
+    "id": "9edcc3ed-3dc7-41a1-bf0d-28fb63560bbb"
+  },
+  {
+    "model": "enhanced_patchcore",
+    "filename": "defective.png",
+    "decision": "REJECT",
+    "score": 1.500537633895874,
+    "threshold": 1.4078719019889832,
+    "score_type": "Raw anomaly score",
+    "probability": null,
+    "calibrated": 0.1036797864605879,
+    "localisation": true,
+    "id": "a8bdb9b4-84cc-47e8-845b-5e6c3bfced73"
+  }
+]

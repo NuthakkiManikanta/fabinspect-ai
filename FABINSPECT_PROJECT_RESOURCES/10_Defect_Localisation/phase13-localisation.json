@@ -1,0 +1,36 @@
+{
+  "development_sample": "T1-D12-032",
+  "models": {
+    "patchcore": {
+      "decision": "PASS",
+      "score": 2.1201016902923584,
+      "threshold": 2.28940486907959,
+      "output_dimensions": [
+        1024,
+        1024
+      ],
+      "finite_raw_map": true
+    },
+    "padim": {
+      "decision": "REJECT",
+      "score": 9.111506462097168,
+      "threshold": 8.600720882415771,
+      "output_dimensions": [
+        1024,
+        1024
+      ],
+      "finite_raw_map": true
+    },
+    "enhanced_patchcore": {
+      "decision": "REJECT",
+      "score": 1.500537633895874,
+      "threshold": 1.4078719019889832,
+      "output_dimensions": [
+        1024,
+        1024
+      ],
+      "finite_raw_map": true
+    }
+  },
+  "pixel_accuracy_evaluated": false
+}

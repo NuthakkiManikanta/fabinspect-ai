@@ -1,0 +1,10 @@
+test_corrupted (test_verify_dataset.DatasetVerificationTests.test_corrupted) ... ok
+test_duplicates (test_verify_dataset.DatasetVerificationTests.test_duplicates) ... ok
+test_mask_dimensions (test_verify_dataset.DatasetVerificationTests.test_mask_dimensions) ... ok
+test_missing_annotations (test_verify_dataset.DatasetVerificationTests.test_missing_annotations) ... ok
+test_valid_pair (test_verify_dataset.DatasetVerificationTests.test_valid_pair) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.698s
+
+OK

@@ -1,0 +1,12 @@
+flowchart TD
+    n0["Letterboxed RGB 3×224×224"]
+    n1["Frozen ResNet18 layer2 (128×28×28) and layer3 (256×14×14)"]
+    n2["Local average pooling and resize to 28×28; 384-channel patches"]
+    n3["Fit normal-only bank: seeded candidates and 2,048-vector coreset"]
+    n4["Chunked nearest-bank distances yield spatial anomaly grid"]
+    n5["Image score → saved threshold; restore heatmap to original coordinates"]
+    n0 --> n1
+    n1 --> n2
+    n2 --> n3
+    n3 --> n4
+    n4 --> n5

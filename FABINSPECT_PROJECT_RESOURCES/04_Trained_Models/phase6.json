@@ -1,0 +1,37 @@
+{
+  "seed": 42,
+  "threads": 6,
+  "workers": 0,
+  "batch_size": 16,
+  "pilot_reference_count": 1024,
+  "candidates_per_image": 8,
+  "split_fractions": [0.50, 0.22, 0.28],
+  "projection_dim": 32,
+  "selection": {
+    "primary": "tuning_auroc",
+    "minimum_tuning_recall_relative_to_frozen": -0.05,
+    "maximum_tuning_tiny_misses_relative_to_frozen": 0,
+    "fallback": "highest_tuning_auroc_report_as_research_only",
+    "tie_break": ["higher_tuning_average_precision", "smaller_bank", "identifier"]
+  },
+  "defaults": {
+    "layers": [2, 3], "grid": 28, "border": "bounded", "texture": [],
+    "texture_side": 112, "gabor_wavelengths": [4, 8], "gabor_orientations": 4,
+    "texture_weight": 0.35, "deep_dims": 96, "bank_size": 768,
+    "query_chunk": 512, "bank_chunk": 1024, "sigma": 1.0,
+    "score": "max", "top_fraction": 0.005
+  },
+  "experiments": {
+    "A1": {"layers": [1, 2, 3], "grid": 56, "deep_dims": 448, "bank_size": 1024},
+    "A2_LBP": {"texture": ["lbp"]},
+    "A2_GABOR": {"texture": ["gabor"]},
+    "A2_BOTH": {"texture": ["lbp", "gabor"]},
+    "A3": {"border": "reflect"},
+    "A4": {},
+    "A4_TOP": {"score": "top"},
+    "A5": {"layers": [1, 2, 3], "grid": 56, "border": "reflect", "texture": ["lbp", "gabor"], "score": "top"},
+    "A5_NO_TEXTURE": {"layers": [1, 2, 3], "grid": 56, "border": "reflect", "score": "top"},
+    "A5_NO_BORDER": {"layers": [1, 2, 3], "grid": 56, "texture": ["lbp", "gabor"], "score": "top"},
+    "A5_NO_SCALE": {"border": "reflect", "texture": ["lbp", "gabor"], "score": "top"}
+  }
+}

@@ -1,0 +1,111 @@
+100 validation images processed
+200 validation images processed
+300 validation images processed
+400 validation images processed
+500 validation images processed
+600 validation images processed
+700 validation images processed
+800 validation images processed
+900 validation images processed
+{
+  "validation_count": 955,
+  "decision_counts": {
+    "normal_PASS": 791,
+    "normal_REJECT": 82,
+    "normal_HOLD": 0,
+    "defective_PASS": 3,
+    "defective_REJECT": 79,
+    "defective_HOLD": 0
+  },
+  "detection_accuracy": 0.9109947643979057,
+  "precision": 0.4906832298136646,
+  "recall": 0.9634146341463414,
+  "f1": 0.6502057613168725,
+  "supported_per_class": {
+    "Bad Edge": {
+      "support": 12,
+      "rejected": 12,
+      "correct_type": 12,
+      "wrong_type": 0,
+      "unknown": 0
+    },
+    "Scratch": {
+      "support": 11,
+      "rejected": 11,
+      "correct_type": 11,
+      "wrong_type": 0,
+      "unknown": 0
+    },
+    "Knot Yarn": {
+      "support": 9,
+      "rejected": 7,
+      "correct_type": 7,
+      "wrong_type": 0,
+      "unknown": 0
+    },
+    "Broken Warp": {
+      "support": 4,
+      "rejected": 4,
+      "correct_type": 4,
+      "wrong_type": 0,
+      "unknown": 0
+    },
+    "Wrong Draw": {
+      "support": 3,
+      "rejected": 3,
+      "correct_type": 3,
+      "wrong_type": 0,
+      "unknown": 0
+    },
+    "Backfold": {
+      "support": 9,
+      "rejected": 9,
+      "correct_type": 9,
+      "wrong_type": 0,
+      "unknown": 0
+    },
+    "Repair Mark": {
+      "support": 6,
+      "rejected": 6,
+      "correct_type": 6,
+      "wrong_type": 0,
+      "unknown": 0
+    },
+    "Dirty": {
+      "support": 10,
+      "rejected": 9,
+      "correct_type": 9,
+      "wrong_type": 0,
+      "unknown": 0
+    }
+  },
+  "supported_count": 64,
+  "supported_rejected": 61,
+  "correct_type": 61,
+  "wrong_type": 0,
+  "unknown_type": 0,
+  "unavailable_type": 0,
+  "unsupported": {
+    "dirty: REJECT/UNKNOWN": 3,
+    "dirty: REJECT/CLASSIFIED": 3,
+    "line: REJECT/CLASSIFIED": 2,
+    "line: REJECT/UNKNOWN": 7,
+    "warp direction defect: REJECT/UNKNOWN": 1,
+    "loose weft: REJECT/UNKNOWN": 2
+  },
+  "localised_rejects": 161,
+  "manual_reviews": 161,
+  "warm_latency_ms": {
+    "all": {
+      "count": 955,
+      "median": 56.67409999296069,
+      "p95": 283.0150399997363
+    },
+    "reject": {
+      "count": 161,
+      "median": 191.16940000094473,
+      "p95": 386.5749000106007
+    }
+  },
+  "timing_scope": "Warm orchestration including decoding and map rendering, excluding HTTP transfer and persistence"
+}

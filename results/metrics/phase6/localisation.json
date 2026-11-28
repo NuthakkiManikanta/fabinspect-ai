@@ -1,0 +1,486 @@
+{
+  "examples": [
+    {
+      "sample_id": "T1-D0-108",
+      "case": "Both normal",
+      "model": "patchcore",
+      "checkpoint": "patchcore_baseline.pth",
+      "raw_anomaly_score": 2.008960723876953,
+      "decision_threshold": 2.28940486907959,
+      "predicted_class": "normal",
+      "candidate_regions": [],
+      "inference_seconds": 0.07156059995759279
+    },
+    {
+      "sample_id": "T1-D0-108",
+      "case": "Both normal",
+      "model": "enhanced_patchcore",
+      "checkpoint": "enhanced_patchcore.pth",
+      "raw_anomaly_score": 1.2952806949615479,
+      "decision_threshold": 1.4078719019889832,
+      "predicted_class": "normal",
+      "calibrated_defective_probability": 0.05685319516049776,
+      "candidate_regions": [],
+      "inference_seconds": 0.07773189997533336
+    },
+    {
+      "sample_id": "T7-D4-007",
+      "case": "Tiny defect",
+      "model": "patchcore",
+      "checkpoint": "patchcore_baseline.pth",
+      "raw_anomaly_score": 1.9014501571655273,
+      "decision_threshold": 2.28940486907959,
+      "predicted_class": "normal",
+      "candidate_regions": [],
+      "inference_seconds": 0.0801544000278227
+    },
+    {
+      "sample_id": "T7-D4-007",
+      "case": "Tiny defect",
+      "model": "enhanced_patchcore",
+      "checkpoint": "enhanced_patchcore.pth",
+      "raw_anomaly_score": 1.268174171447754,
+      "decision_threshold": 1.4078719019889832,
+      "predicted_class": "normal",
+      "calibrated_defective_probability": 0.052410137176396136,
+      "candidate_regions": [],
+      "inference_seconds": 0.07199329999275506
+    },
+    {
+      "sample_id": "T1-D2-002",
+      "case": "Caption edge or side defect",
+      "model": "patchcore",
+      "checkpoint": "patchcore_baseline.pth",
+      "raw_anomaly_score": 2.6282641887664795,
+      "decision_threshold": 2.28940486907959,
+      "predicted_class": "defective",
+      "candidate_regions": [
+        {
+          "xyxy": [
+            510,
+            950,
+            731,
+            1023
+          ],
+          "pixels": 12638
+        },
+        {
+          "xyxy": [
+            0,
+            940,
+            84,
+            1023
+          ],
+          "pixels": 5185
+        },
+        {
+          "xyxy": [
+            967,
+            0,
+            1023,
+            34
+          ],
+          "pixels": 1642
+        },
+        {
+          "xyxy": [
+            978,
+            985,
+            1023,
+            1023
+          ],
+          "pixels": 1508
+        }
+      ],
+      "inference_seconds": 0.07557730004191399
+    },
+    {
+      "sample_id": "T1-D2-002",
+      "case": "Caption edge or side defect",
+      "model": "enhanced_patchcore",
+      "checkpoint": "enhanced_patchcore.pth",
+      "raw_anomaly_score": 1.7460535764694214,
+      "decision_threshold": 1.4078719019889832,
+      "predicted_class": "defective",
+      "calibrated_defective_probability": 0.2014275590505745,
+      "candidate_regions": [
+        {
+          "xyxy": [
+            494,
+            939,
+            707,
+            1023
+          ],
+          "pixels": 14310
+        },
+        {
+          "xyxy": [
+            0,
+            953,
+            60,
+            1023
+          ],
+          "pixels": 3455
+        },
+        {
+          "xyxy": [
+            993,
+            169,
+            1023,
+            247
+          ],
+          "pixels": 2057
+        },
+        {
+          "xyxy": [
+            989,
+            987,
+            1023,
+            1023
+          ],
+          "pixels": 1150
+        }
+      ],
+      "inference_seconds": 0.06917510001221672
+    },
+    {
+      "sample_id": "T1-D0-007",
+      "case": "Enhanced false positive",
+      "model": "patchcore",
+      "checkpoint": "patchcore_baseline.pth",
+      "raw_anomaly_score": 2.2797069549560547,
+      "decision_threshold": 2.28940486907959,
+      "predicted_class": "normal",
+      "candidate_regions": [],
+      "inference_seconds": 0.07016140001360327
+    },
+    {
+      "sample_id": "T1-D0-007",
+      "case": "Enhanced false positive",
+      "model": "enhanced_patchcore",
+      "checkpoint": "enhanced_patchcore.pth",
+      "raw_anomaly_score": 1.6070321798324585,
+      "decision_threshold": 1.4078719019889832,
+      "predicted_class": "defective",
+      "calibrated_defective_probability": 0.13957372301578255,
+      "candidate_regions": [
+        {
+          "xyxy": [
+            0,
+            918,
+            205,
+            1023
+          ],
+          "pixels": 13046
+        },
+        {
+          "xyxy": [
+            947,
+            0,
+            1023,
+            77
+          ],
+          "pixels": 4655
+        },
+        {
+          "xyxy": [
+            963,
+            955,
+            1023,
+            1023
+          ],
+          "pixels": 3271
+        }
+      ],
+      "inference_seconds": 0.07472839998081326
+    },
+    {
+      "sample_id": "T10-D3-021",
+      "case": "Enhanced missed defect",
+      "model": "patchcore",
+      "checkpoint": "patchcore_baseline.pth",
+      "raw_anomaly_score": 2.4162611961364746,
+      "decision_threshold": 2.28940486907959,
+      "predicted_class": "defective",
+      "candidate_regions": [
+        {
+          "xyxy": [
+            326,
+            331,
+            435,
+            473
+          ],
+          "pixels": 12151
+        },
+        {
+          "xyxy": [
+            940,
+            0,
+            1023,
+            105
+          ],
+          "pixels": 6082
+        },
+        {
+          "xyxy": [
+            521,
+            0,
+            588,
+            54
+          ],
+          "pixels": 2739
+        }
+      ],
+      "inference_seconds": 0.154232399945613
+    },
+    {
+      "sample_id": "T10-D3-021",
+      "case": "Enhanced missed defect",
+      "model": "enhanced_patchcore",
+      "checkpoint": "enhanced_patchcore.pth",
+      "raw_anomaly_score": 1.3842542171478271,
+      "decision_threshold": 1.4078719019889832,
+      "predicted_class": "normal",
+      "calibrated_defective_probability": 0.0740397609612581,
+      "candidate_regions": [],
+      "inference_seconds": 0.12089080002624542
+    }
+  ],
+  "border_probe": {
+    "patchcore": {
+      "pairs": [
+        {
+          "fp": {
+            "sample_id": "T1-D0-107",
+            "peak_outer_band": true
+          },
+          "tn": {
+            "sample_id": "T1-D0-007",
+            "peak_outer_band": true
+          }
+        },
+        {
+          "fp": {
+            "sample_id": "T1-D0-116",
+            "peak_outer_band": true
+          },
+          "tn": {
+            "sample_id": "T1-D0-058",
+            "peak_outer_band": true
+          }
+        },
+        {
+          "fp": {
+            "sample_id": "T1-D0-178",
+            "peak_outer_band": true
+          },
+          "tn": {
+            "sample_id": "T1-D0-108",
+            "peak_outer_band": true
+          }
+        },
+        {
+          "fp": {
+            "sample_id": "T1-D0-194",
+            "peak_outer_band": true
+          },
+          "tn": {
+            "sample_id": "T1-D0-161",
+            "peak_outer_band": true
+          }
+        },
+        {
+          "fp": {
+            "sample_id": "T1-D0-225",
+            "peak_outer_band": true
+          },
+          "tn": {
+            "sample_id": "T1-D0-182",
+            "peak_outer_band": true
+          }
+        },
+        {
+          "fp": {
+            "sample_id": "T1-D0-379",
+            "peak_outer_band": true
+          },
+          "tn": {
+            "sample_id": "T1-D0-221",
+            "peak_outer_band": true
+          }
+        },
+        {
+          "fp": {
+            "sample_id": "T1-D0-390",
+            "peak_outer_band": true
+          },
+          "tn": {
+            "sample_id": "T1-D0-280",
+            "peak_outer_band": true
+          }
+        },
+        {
+          "fp": {
+            "sample_id": "T1-D0-553",
+            "peak_outer_band": true
+          },
+          "tn": {
+            "sample_id": "T1-D0-295",
+            "peak_outer_band": true
+          }
+        },
+        {
+          "fp": {
+            "sample_id": "T1-D0-607",
+            "peak_outer_band": true
+          },
+          "tn": {
+            "sample_id": "T1-D0-350",
+            "peak_outer_band": true
+          }
+        },
+        {
+          "fp": {
+            "sample_id": "T11-D0-071",
+            "peak_outer_band": true
+          },
+          "tn": {
+            "sample_id": "T11-D0-048",
+            "peak_outer_band": true
+          }
+        },
+        {
+          "fp": {
+            "sample_id": "T11-D0-136",
+            "peak_outer_band": true
+          },
+          "tn": {
+            "sample_id": "T11-D0-068",
+            "peak_outer_band": true
+          }
+        },
+        {
+          "fp": {
+            "sample_id": "T11-D0-165",
+            "peak_outer_band": true
+          },
+          "tn": {
+            "sample_id": "T11-D0-141",
+            "peak_outer_band": true
+          }
+        },
+        {
+          "fp": {
+            "sample_id": "T11-D0-281",
+            "peak_outer_band": true
+          },
+          "tn": {
+            "sample_id": "T11-D0-171",
+            "peak_outer_band": true
+          }
+        },
+        {
+          "fp": {
+            "sample_id": "T12-D0-172",
+            "peak_outer_band": true
+          },
+          "tn": {
+            "sample_id": "T12-D0-078",
+            "peak_outer_band": true
+          }
+        },
+        {
+          "fp": {
+            "sample_id": "T13-D0-015",
+            "peak_outer_band": true
+          },
+          "tn": {
+            "sample_id": "T13-D0-031",
+            "peak_outer_band": true
+          }
+        },
+        {
+          "fp": {
+            "sample_id": "T13-D0-068",
+            "peak_outer_band": true
+          },
+          "tn": {
+            "sample_id": "T13-D0-042",
+            "peak_outer_band": true
+          }
+        }
+      ],
+      "count": 16,
+      "fp_border": 16,
+      "tn_border": 16
+    },
+    "enhanced_patchcore": {
+      "pairs": [
+        {
+          "fp": {
+            "sample_id": "T1-D0-007",
+            "peak_outer_band": true
+          },
+          "tn": {
+            "sample_id": "T1-D0-107",
+            "peak_outer_band": true
+          }
+        },
+        {
+          "fp": {
+            "sample_id": "T1-D0-058",
+            "peak_outer_band": true
+          },
+          "tn": {
+            "sample_id": "T1-D0-108",
+            "peak_outer_band": true
+          }
+        },
+        {
+          "fp": {
+            "sample_id": "T1-D0-116",
+            "peak_outer_band": true
+          },
+          "tn": {
+            "sample_id": "T1-D0-161",
+            "peak_outer_band": true
+          }
+        },
+        {
+          "fp": {
+            "sample_id": "T1-D0-178",
+            "peak_outer_band": true
+          },
+          "tn": {
+            "sample_id": "T1-D0-221",
+            "peak_outer_band": true
+          }
+        },
+        {
+          "fp": {
+            "sample_id": "T1-D0-182",
+            "peak_outer_band": true
+          },
+          "tn": {
+            "sample_id": "T1-D0-445",
+            "peak_outer_band": true
+          }
+        },
+        {
+          "fp": {
+            "sample_id": "T1-D0-194",
+            "peak_outer_band": true
+          },
+          "tn": {
+            "sample_id": "T1-D0-567",
+            "peak_outer_band": true
+          }
+        }
+      ],
+      "count": 6,
+      "fp_border": 6,
+      "tn_border": 6
+    }
+  },
+  "edge_subgroup": "Caption position proxy, no pixel-level validation"
+}

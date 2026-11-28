@@ -1,0 +1,36 @@
+{
+  "raw_paths": 13358,
+  "missing": [],
+  "extra": [],
+  "raw_metadata_newer_than_prior_hash": [],
+  "raw_bytes_rehashed": false,
+  "previous_full_raw_hash": "results/evidence/phase3-checksums.json",
+  "charter_sha256": "edf68583ca545a72862b54f9650e0e4a30abd20df4f59bad6bd4cc2d77d231e4",
+  "charter_matches": true,
+  "manifest_hashes_match": {
+    "dataset/manifests/test.csv": true,
+    "dataset/manifests/train.csv": true,
+    "dataset/manifests/validation.csv": true,
+    "dataset/manifests/anomaly_train.csv": true
+  },
+  "baseline_artifacts": {
+    "cnn": {
+      "hash_matches": true,
+      "threshold_matches": true
+    },
+    "resnet18": {
+      "hash_matches": true,
+      "threshold_matches": true
+    },
+    "patchcore": {
+      "hash_matches": true,
+      "threshold_matches": true
+    },
+    "padim": {
+      "hash_matches": true,
+      "threshold_matches": true
+    }
+  },
+  "test_manifest_verified_as_opaque_bytes": true,
+  "heldout_image_contents_opened": false
+}

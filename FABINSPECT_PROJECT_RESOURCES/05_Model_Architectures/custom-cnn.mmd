@@ -1,0 +1,14 @@
+flowchart TD
+    n0["RGB input 3×224×224"]
+    n1["Conv 3→16, 5×5, stride 2, pad 2; BN/ReLU/2×2 pool"]
+    n2["Conv 16→32, 3×3, pad 1; BN/ReLU/2×2 pool"]
+    n3["Conv 32→64, 3×3, pad 1; BN/ReLU/2×2 pool"]
+    n4["Adaptive average pool 2×2 → 64×2×2"]
+    n5["Flatten to 256 → dropout 0.2 → linear 256→1"]
+    n6["Sigmoid defect probability → checkpoint threshold"]
+    n0 --> n1
+    n1 --> n2
+    n2 --> n3
+    n3 --> n4
+    n4 --> n5
+    n5 --> n6

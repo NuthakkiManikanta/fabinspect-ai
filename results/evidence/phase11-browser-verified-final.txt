@@ -1,0 +1,514 @@
+
+> fabinspect-frontend@1.0.0 e2e
+> node tests/run-browser.mjs --grep Phase 11
+
+[WebServer] INFO:     Started server process [20000]
+[WebServer] INFO:     Waiting for application startup.
+[WebServer] INFO:     Application startup complete.
+[WebServer] INFO:     Uvicorn running on http://127.0.0.1:8036 (Press CTRL+C to quit)
+[WebServer] INFO:     request_id=1265c495-7e8e-48be-8068-7ddad1342efb method=GET status=200 elapsed_ms=1785.9
+[WebServer] (node:13204) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 2 tests using 1 worker
+
+(node:10984) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] INFO:     request_id=cbef950e-123a-44fb-8d34-68e0bbd380c2 method=POST status=200 elapsed_ms=177.0
+[WebServer] INFO:     request_id=87be55d0-aba4-4672-a01a-3a7227afe15c method=GET status=200 elapsed_ms=6.3
+[WebServer] INFO:     request_id=6b71059d-3349-4c66-8285-071e20b7ae9d method=GET status=200 elapsed_ms=19.3
+[WebServer] INFO:     request_id=b8004b3c-b06d-4694-80b3-ef1d893d5889 method=GET status=200 elapsed_ms=31.5
+[WebServer] INFO:     request_id=44c7096e-e342-4af4-8ac7-ca1c350c30a4 method=GET status=200 elapsed_ms=32.4
+[WebServer] INFO:     request_id=fde3b563-555f-4b9e-9acb-fc6d43866587 method=GET status=200 elapsed_ms=35.0
+[WebServer] INFO:     request_id=dc35e12d-5dd2-4077-9ba4-481e19df52a1 method=GET status=200 elapsed_ms=49.3
+[WebServer] INFO:     request_id=7786b31f-11d6-4e40-8d3f-b1414b1cf38f method=GET status=200 elapsed_ms=50.9
+[WebServer] INFO:     request_id=c3c505ac-8ffe-4ded-871a-db941397ed47 method=GET status=200 elapsed_ms=10.4
+[WebServer] INFO:     request_id=1366272d-9c1d-4974-b3ec-53a83b4d79f0 method=POST status=201 elapsed_ms=9.4
+[WebServer] INFO:     request_id=0310443f-ad06-478a-b5ae-25cb5b757fab method=GET status=200 elapsed_ms=10.3
+[WebServer] INFO:     request_id=491eb722-f6b8-40e8-bb48-55fa8d26391d method=GET status=200 elapsed_ms=17.1
+[WebServer] INFO:     request_id=90380ee6-da2e-4b52-bb68-680254c67f44 method=GET status=200 elapsed_ms=23.0
+[WebServer] INFO:     request_id=602fcb4f-b195-4bdc-9591-d5230594b8b1 method=GET status=200 elapsed_ms=18.4
+[WebServer] INFO:     request_id=58e004ce-c23e-4d56-b67a-0634213ccd0e method=POST status=200 elapsed_ms=62.4
+[WebServer] INFO:     request_id=58e124d3-2cca-4a1a-90c6-4213c3b1f63a method=GET status=200 elapsed_ms=10.4
+[WebServer] INFO:     request_id=bb0455a7-8e50-49b1-aab2-fcc592e263fc method=GET status=200 elapsed_ms=9.6
+[WebServer] INFO:     request_id=b052c3f5-138e-42cb-8f65-e5232b0ade5e method=POST status=200 elapsed_ms=14.5
+[WebServer] INFO:     request_id=65827955-ace8-406a-a1ac-f214c0c5c602 method=GET status=200 elapsed_ms=5.2
+[WebServer] INFO:     request_id=5ef5db3f-ac2a-4baf-a0ca-fba1b802c230 method=GET status=200 elapsed_ms=972.8
+[WebServer] INFO:     request_id=a129059e-d6e3-4482-8fe3-82f997f3b6d1 method=GET status=200 elapsed_ms=7.6
+[WebServer] INFO:     request_id=5153ec2e-2df4-4108-8f7b-3727c1c17820 method=GET status=200 elapsed_ms=8.5
+[WebServer] INFO:     request_id=dc1d25bb-b348-4f70-bc86-7305222132f7 method=GET status=200 elapsed_ms=7.9
+[WebServer] INFO:     request_id=0c3c47c7-5866-4ff2-a3e2-1b5f5c3e6872 method=GET status=200 elapsed_ms=11.3
+[WebServer] INFO:     request_id=fe78afa2-983a-43ba-8369-9c9a04ed1fb4 method=GET status=200 elapsed_ms=17.8
+[WebServer] INFO:     request_id=8b53d224-5b30-4f38-bad9-231be1dee137 method=GET status=200 elapsed_ms=17.6
+[WebServer] INFO:     request_id=3b29e8a1-4865-4dca-8ba4-73fdc3ba987e method=GET status=200 elapsed_ms=48.2
+[WebServer] INFO:     request_id=9cbf0085-3784-4660-a228-a8f9b2846c98 method=GET status=200 elapsed_ms=59.9
+[WebServer] INFO:     request_id=7f384d08-36de-4e98-91b7-497100d084d6 method=GET status=200 elapsed_ms=57.9
+[WebServer] INFO:     request_id=e6d3c439-ae33-4fbc-b7e6-061cd96b6638 method=POST status=200 elapsed_ms=12.0
+[WebServer] INFO:     request_id=9bcf1b28-90c7-461a-b352-0fbdfa47e6c6 method=GET status=200 elapsed_ms=6.0
+[WebServer] INFO:     request_id=4f80aec1-d40e-4236-8ff8-96003b0bfd55 method=GET status=200 elapsed_ms=36.6
+[WebServer] INFO:     request_id=434ab80e-dfac-4297-a22e-d04ea4f17702 method=GET status=200 elapsed_ms=48.4
+[WebServer] INFO:     request_id=5e30b3b0-81a8-47a4-97db-fd776e857cd1 method=GET status=200 elapsed_ms=50.9
+[WebServer] INFO:     request_id=82ef6548-559a-4d7a-97c4-83086f54c4a4 method=POST status=200 elapsed_ms=83.8
+[WebServer] INFO:     request_id=41d9395f-c25c-4af1-a952-01b892b6f28d method=GET status=200 elapsed_ms=5.4
+[WebServer] INFO:     request_id=b4a89048-4dc5-4f9a-b64a-d849b5494b30 method=GET status=200 elapsed_ms=31.0
+[WebServer] INFO:     request_id=e8f220bb-0c57-4a4a-b639-16a85a8d29eb method=GET status=200 elapsed_ms=10.3
+[WebServer] INFO:     request_id=8c54bef5-d670-42f1-bbe5-a81f9da6ddd0 method=GET status=200 elapsed_ms=39.0
+[WebServer] INFO:     request_id=17d5e44d-f944-40e7-9a56-e10332b7fa12 method=GET status=200 elapsed_ms=15.5
+[WebServer] INFO:     request_id=7db98f18-2c27-4c87-99d8-059e7fa70260 method=GET status=200 elapsed_ms=39.7
+[WebServer] INFO:     request_id=83ffab4a-d98f-4450-a4da-9a1f7945c6c5 method=GET status=200 elapsed_ms=27.1
+[WebServer] INFO:     request_id=45018924-748d-4f01-8a74-9e67961c7111 method=GET status=200 elapsed_ms=30.8
+[WebServer] INFO:     request_id=b07c8b8c-1967-45d5-8074-db602dff6808 method=GET status=200 elapsed_ms=26.0
+[WebServer] INFO:     request_id=8f617cea-7269-4fa0-86db-bcbed673d0ab method=GET status=200 elapsed_ms=12.9
+[WebServer] INFO:     request_id=f201e9c7-8e11-4fc9-96f6-5b28331a20b8 method=GET status=200 elapsed_ms=15.3
+[WebServer] INFO:     request_id=678382c1-64c8-42e9-bda1-6e52fd65ed87 method=GET status=200 elapsed_ms=29.3
+[WebServer] INFO:     request_id=6b555bbd-81dd-4e25-9a58-813463f5f57e method=GET status=200 elapsed_ms=68.1
+[WebServer] INFO:     request_id=bf27852b-8bc1-4f4f-b17f-3aff2d31ac26 method=GET status=200 elapsed_ms=81.6
+[WebServer] INFO:     request_id=54c94acc-bbf7-4234-840c-28238811ee3a method=GET status=200 elapsed_ms=84.5
+[WebServer] INFO:     request_id=43496a81-da9c-4500-b2f5-456bbedeab49 method=POST status=200 elapsed_ms=12.5
+[WebServer] INFO:     request_id=1f6d6cb9-0127-449e-a33d-f9fd53cc41e1 method=GET status=200 elapsed_ms=14.6
+[WebServer] INFO:     request_id=a788ff3e-14e8-49ac-9627-f8c5755887bf method=GET status=200 elapsed_ms=40.4
+[WebServer] INFO:     request_id=b85535f1-36e5-48b7-bc33-4fb85bc4e04a method=GET status=200 elapsed_ms=36.6
+[WebServer] INFO:     request_id=d95c644e-1e69-4e40-835f-14c072f36927 method=GET status=200 elapsed_ms=70.8
+[WebServer] INFO:     request_id=5723726d-e2bd-494a-9b6b-629a15518c39 method=GET status=200 elapsed_ms=144.0
+[WebServer] INFO:     request_id=70c3bea6-f2ed-4123-8250-5adad2453118 method=GET status=200 elapsed_ms=142.4
+[WebServer] INFO:     request_id=30d3c3a7-3a52-475b-a375-e46febbcf9ef method=POST status=200 elapsed_ms=28.4
+[WebServer] INFO:     request_id=c5eb3970-ca85-4430-889e-82fea841abdc method=GET status=200 elapsed_ms=19.8
+[WebServer] INFO:     request_id=4415e226-8558-4bfb-a51f-5e9a9ed6c898 method=GET status=200 elapsed_ms=178.2
+[WebServer] INFO:     request_id=c287ad04-0fae-4ccc-94cc-6b56976f6718 method=GET status=200 elapsed_ms=326.8
+[WebServer] INFO:     request_id=6beecadf-e8ba-4deb-9973-427b56f5e256 method=GET status=200 elapsed_ms=338.2
+[WebServer] INFO:     request_id=6e13e87f-4657-4348-88d1-4553bcc79578 method=GET status=200 elapsed_ms=22.7
+[WebServer] INFO:     request_id=d9aec673-93a0-42ab-b442-524c322a51b8 method=GET status=200 elapsed_ms=168.5
+[WebServer] INFO:     request_id=7dcf5856-c34a-4379-a611-3eaa5e3ffc04 method=GET status=200 elapsed_ms=196.6
+[WebServer] INFO:     request_id=aaaf1dda-9d7d-4d58-82bc-6a8c06a41e92 method=GET status=200 elapsed_ms=205.1
+[WebServer] INFO:     request_id=76adff22-5c4f-48f6-b58f-7ad2c7bbfc36 method=GET status=200 elapsed_ms=116.6
+[WebServer] INFO:     request_id=d3c64bb7-941e-4d50-9874-45689cd54c45 method=GET status=200 elapsed_ms=50.2
+[WebServer] INFO:     request_id=e6fad1e8-3e6a-4162-a129-c026e6e92879 method=GET status=200 elapsed_ms=94.5
+[WebServer] INFO:     request_id=c734eab5-8551-44bf-bb6f-61e21765b341 method=GET status=200 elapsed_ms=196.2
+[WebServer] INFO:     request_id=53a0441c-d22c-4f2f-8323-e251af765a00 method=GET status=200 elapsed_ms=20.2
+[WebServer] INFO:     request_id=8177217a-e64d-4bba-9162-72bdb7878b86 method=GET status=200 elapsed_ms=206.3
+[WebServer] INFO:     request_id=def0a8d4-b762-44c0-a0a9-33603c7047ad method=GET status=200 elapsed_ms=412.9
+[WebServer] INFO:     request_id=2f89bcc6-f49a-453a-820c-76733c0bd130 method=GET status=200 elapsed_ms=480.0
+[WebServer] INFO:     request_id=d79f1200-cd11-46ea-937e-f481dfa5420c method=GET status=200 elapsed_ms=33.3
+[WebServer] INFO:     request_id=c1719259-b0ed-42db-8c95-4f73316aba1e method=GET status=200 elapsed_ms=26.0
+[WebServer] INFO:     request_id=659b459d-4e4b-4dbb-8c6d-26dde8fac4a4 method=GET status=200 elapsed_ms=32.8
+[WebServer] INFO:     request_id=2855b21b-2d86-471d-8f14-0b556dc95c48 method=GET status=200 elapsed_ms=147.1
+[WebServer] INFO:     request_id=46ab9ca8-114f-47f4-84e5-ff519b8b791d method=GET status=200 elapsed_ms=2.9
+[WebServer] INFO:     request_id=ea60793e-2299-4b9b-a849-e210782f8e53 method=GET status=200 elapsed_ms=14.5
+[WebServer] INFO:     request_id=6416aa23-9ea7-4e85-be95-e37d377c173d method=GET status=200 elapsed_ms=118.0
+[WebServer] INFO:     request_id=11b9536b-41e1-4241-8996-8786cd5ded6c method=GET status=200 elapsed_ms=123.6
+[WebServer] INFO:     request_id=7137f7f9-b1a1-4dc8-861d-a3828f469ece method=GET status=200 elapsed_ms=11.1
+[WebServer] INFO:     request_id=8cce0eff-b8a2-45bf-98d8-873d36130dda method=GET status=200 elapsed_ms=41.1
+[WebServer] INFO:     request_id=17328179-6950-4cec-a41d-b3d7978e27aa method=GET status=200 elapsed_ms=58.5
+[WebServer] INFO:     request_id=749c9c5e-2799-4a59-9651-7834d4321fd3 method=GET status=200 elapsed_ms=78.6
+[WebServer] INFO:     request_id=7bd86237-3624-469f-a036-377ee98af6c6 method=POST status=201 elapsed_ms=12.2
+[WebServer] INFO:     request_id=49da0ca8-9933-4937-a643-d94fdabeaf3a method=GET status=200 elapsed_ms=12.8
+[WebServer] INFO:     request_id=0424e26e-591a-4f16-96e3-824da02cdaa5 method=GET status=200 elapsed_ms=18.2
+[WebServer] INFO:     request_id=efd0a5d9-9dbe-40f0-97b4-1c1be1574284 method=GET status=200 elapsed_ms=11.5
+[WebServer] INFO:     request_id=645599e6-9a01-4318-94e2-255c20d8e9c1 method=GET status=200 elapsed_ms=10.9
+[WebServer] INFO:     request_id=932c801f-949a-451b-bf3c-8cc78d86864a method=POST status=200 elapsed_ms=68.6
+[WebServer] INFO:     request_id=0a6a92aa-b2f1-44e2-b839-44aa1daaf206 method=GET status=200 elapsed_ms=6.6
+[WebServer] INFO:     request_id=bc95559b-1788-4e98-94af-1036b4d5c3c0 method=GET status=200 elapsed_ms=6.2
+[WebServer] INFO:     request_id=1be9392a-edb5-4991-862b-e3e740a07408 method=POST status=200 elapsed_ms=56.0
+[WebServer] INFO:     request_id=a12d4e09-c807-408d-8250-a1db010ebf0f method=GET status=200 elapsed_ms=7.7
+[WebServer] INFO:     request_id=ef55a506-71dd-4d7d-8bc4-142cddf26ab1 method=POST status=200 elapsed_ms=14.8
+[WebServer] INFO:     request_id=fdc757e8-419e-4c7b-a5cd-522ce1a866bc method=GET status=200 elapsed_ms=8.1
+[WebServer] INFO:     request_id=29eb0c86-aea2-45f6-a131-40345185f151 method=GET status=200 elapsed_ms=8.9
+[WebServer] INFO:     request_id=04facefe-4513-48ce-a2b3-2c114f91190c method=GET status=200 elapsed_ms=25.7
+[WebServer] INFO:     request_id=f4b106dd-e770-492d-b2d5-02720cb66041 method=GET status=200 elapsed_ms=30.6
+[WebServer] INFO:     request_id=065c6cd7-884d-4d6c-bbdc-a7cc9266cbd5 method=GET status=200 elapsed_ms=44.9
+[WebServer] INFO:     request_id=089c0df4-49e6-4292-b56a-834960469151 method=GET status=200 elapsed_ms=67.4
+[WebServer] INFO:     request_id=4f108f1f-900d-4684-8f7f-f4205ddbbd85 method=GET status=200 elapsed_ms=62.3
+[WebServer] INFO:     request_id=59b97acc-2c51-460d-88f0-8a7bde86978d method=GET status=200 elapsed_ms=7.2
+[WebServer] INFO:     request_id=72eec6eb-c17b-46ab-a618-53134607950e method=GET status=200 elapsed_ms=23.3
+[WebServer] INFO:     request_id=da7fd944-e23c-435f-8582-499e40fea610 method=GET status=200 elapsed_ms=58.3
+[WebServer] INFO:     request_id=c8d6af16-191b-4812-ad88-9e8328ef6327 method=GET status=200 elapsed_ms=55.0
+[WebServer] INFO:     request_id=53927241-468a-4df0-a595-323dc3f12e27 method=GET status=200 elapsed_ms=8.2
+[WebServer] INFO:     request_id=9bc4e986-e41d-4efc-8470-ac643b1d50d4 method=GET status=200 elapsed_ms=10.4
+[WebServer] INFO:     request_id=00c54d8b-0dc9-4998-b75e-0b0cfaf5e33c method=GET status=200 elapsed_ms=9.7
+[WebServer] INFO:     request_id=50933b74-0e90-451d-8456-e90271395b2e method=GET status=200 elapsed_ms=184.3
+[WebServer] INFO:     request_id=20748728-c280-4fc8-a52f-fcfd64ea1a29 method=GET status=200 elapsed_ms=169.6
+[WebServer] INFO:     request_id=a7dc6885-2c66-4d91-adcc-7cb273c391e2 method=GET status=200 elapsed_ms=307.7
+[WebServer] INFO:     request_id=c7ae7ae1-4470-404c-874e-27a9bf08cea0 method=GET status=200 elapsed_ms=9.8
+[WebServer] INFO:     request_id=e865c596-6ec5-41ec-be6c-6765534d2538 method=GET status=200 elapsed_ms=18.6
+[WebServer] INFO:     request_id=ef1aa590-7a50-4458-934d-278e55f6265b method=GET status=200 elapsed_ms=21.1
+[WebServer] INFO:     request_id=36d4a8f3-5507-4634-b2b7-332faf23856f method=GET status=200 elapsed_ms=171.7
+[WebServer] INFO:     request_id=438bd1b1-f280-49f0-b6f5-1f3a18efdfdf method=GET status=200 elapsed_ms=208.0
+[WebServer] INFO:     request_id=8fe53eeb-1257-478f-bfb8-200871a03110 method=GET status=200 elapsed_ms=210.5
+[WebServer] INFO:     request_id=de0e342f-7b96-4402-bbf7-ce4368493cbf method=GET status=200 elapsed_ms=8.5
+[WebServer] INFO:     request_id=11e77cae-a684-461a-93bd-8f730eda0910 method=GET status=200 elapsed_ms=149.2
+[WebServer] INFO:     request_id=ece3c375-8d7e-4c41-a0e6-b527211fa60b method=GET status=200 elapsed_ms=154.8
+[WebServer] INFO:     request_id=bd8de657-5352-4834-811c-5d1fa64bbe23 method=GET status=200 elapsed_ms=169.6
+[WebServer] INFO:     request_id=0519eb9b-4dbe-499e-b48b-961825aa3d94 method=GET status=200 elapsed_ms=10.6
+[WebServer] INFO:     request_id=e71560fe-9193-419d-8555-1333f96fc262 method=GET status=200 elapsed_ms=9.5
+[WebServer] INFO:     request_id=fcdf4eec-3d48-4865-b6ca-147b8fbcfd17 method=GET status=200 elapsed_ms=13.2
+[WebServer] INFO:     request_id=10dde4aa-4e77-4052-b678-1cb23d7ce840 method=GET status=200 elapsed_ms=42.1
+[WebServer] INFO:     request_id=b3ec663a-4973-43c9-b856-b3ab209ffe69 method=GET status=200 elapsed_ms=61.7
+[WebServer] INFO:     request_id=5d064c38-659d-4063-a88a-dce5d9868682 method=GET status=200 elapsed_ms=73.1
+[WebServer] INFO:     request_id=b6db2ce4-4d0a-4007-b1f7-066220963f20 method=GET status=200 elapsed_ms=27.1
+[WebServer] INFO:     request_id=ff8cf8d5-f880-4789-94ef-67ec65411281 method=GET status=200 elapsed_ms=196.9
+[WebServer] INFO:     request_id=ed1944a2-43c6-452a-8492-bcec4cc03d92 method=GET status=200 elapsed_ms=188.7
+[WebServer] INFO:     request_id=0f0082d3-f172-4365-b84d-576493afc01e method=GET status=200 elapsed_ms=192.1
+[WebServer] INFO:     request_id=698af2bc-6655-4077-b8e9-bf8a44919085 method=GET status=200 elapsed_ms=164.6
+[WebServer] INFO:     request_id=98c9ea3b-bb2e-455b-b45e-4025455b1312 method=GET status=200 elapsed_ms=155.4
+[WebServer] INFO:     request_id=e5474ad0-70fc-4e57-bfd2-da99ef7c319f method=GET status=200 elapsed_ms=172.9
+[WebServer] INFO:     request_id=62610a39-8728-486a-baaa-6db44cd801fd method=GET status=200 elapsed_ms=293.3
+[WebServer] INFO:     request_id=da37f383-d0bb-472e-afa5-cb337ffdd2a1 method=GET status=200 elapsed_ms=20.6
+[WebServer] INFO:     request_id=4f9f15d9-5360-42c7-b98a-a040b4fde621 method=GET status=200 elapsed_ms=2165.8
+[WebServer] INFO:     request_id=6d623bf1-2e36-485f-b3a9-9d0465433367 method=GET status=200 elapsed_ms=2238.2
+[WebServer] INFO:     request_id=17b49a07-0865-4288-b7f7-0d47d5e25c3d method=GET status=200 elapsed_ms=39.8
+[WebServer] INFO:     request_id=ebd0b23c-0e68-4be6-80a5-6f6b1b3eba55 method=GET status=200 elapsed_ms=2308.4
+[WebServer] INFO:     request_id=2f75ff8a-bb33-42d1-8f53-6851c3c100fc method=GET status=200 elapsed_ms=2407.2
+[WebServer] INFO:     request_id=150ddcff-9920-428d-b97f-e48ce1af6511 method=GET status=200 elapsed_ms=2400.6
+[WebServer] INFO:     request_id=e141afd7-dc1f-47de-ab9c-b50e2990367b method=GET status=200 elapsed_ms=52.2
+[WebServer] INFO:     request_id=eee866a1-f0e7-4fc9-a88f-cd0cc5691f14 method=GET status=200 elapsed_ms=212.8
+[WebServer] INFO:     request_id=253744b6-6546-48c6-bbb9-fb03e30c0fa0 method=GET status=200 elapsed_ms=199.4
+[WebServer] INFO:     request_id=fd41b58e-afce-423d-ae53-c0c71ec23fbe method=GET status=200 elapsed_ms=18.5
+[WebServer] INFO:     request_id=7e36cdf7-254a-4a3c-a324-328e99eb7a2f method=GET status=200 elapsed_ms=144.0
+[WebServer] INFO:     request_id=1a583eb6-0bf0-4996-9cff-01d245ffb90a method=GET status=200 elapsed_ms=166.1
+[WebServer] INFO:     request_id=679a279a-72cc-4ccd-a265-b38d42c35bd7 method=GET status=200 elapsed_ms=167.8
+[WebServer] INFO:     request_id=465f1ac8-14e7-4613-8621-62bf672bdf8d method=GET status=200 elapsed_ms=36.1
+[WebServer] INFO:     request_id=a8792bce-e6a1-40d0-97ee-a586f3b7f117 method=GET status=200 elapsed_ms=149.8
+[WebServer] INFO:     request_id=c10d8ac2-3cc7-412a-b17f-cbef053c8b1e method=GET status=200 elapsed_ms=167.1
+[WebServer] INFO:     request_id=2b341d0a-fe2a-4970-99bc-481c02092844 method=GET status=200 elapsed_ms=179.0
+[WebServer] INFO:     request_id=68a0335d-e61d-4833-8876-41e9778b8217 method=GET status=200 elapsed_ms=26.1
+[WebServer] INFO:     request_id=ed7bc4c2-ad39-4a65-98d5-94ab6f020139 method=GET status=200 elapsed_ms=42.0
+[WebServer] INFO:     request_id=6a3ea09c-0001-455f-b8e6-8b5e635e54e0 method=GET status=200 elapsed_ms=143.8
+[WebServer] INFO:     request_id=4c0f5654-e0e4-467b-90c1-69453757e06b method=GET status=200 elapsed_ms=199.7
+[WebServer] INFO:     request_id=4434543b-8051-4750-8db0-56cd49d1087b method=GET status=200 elapsed_ms=32.1
+[WebServer] INFO:     request_id=d3d01a43-78f4-4180-bc98-67a60c8b32cd method=GET status=200 elapsed_ms=32.0
+[WebServer] INFO:     request_id=911877e6-3230-4a25-b5e0-7bdfede88d95 method=GET status=200 elapsed_ms=149.4
+[WebServer] INFO:     request_id=2d41b2d3-612d-4482-8c16-59fc4076624c method=GET status=200 elapsed_ms=163.8
+[WebServer] INFO:     request_id=c1a3cf97-1662-4549-aad5-4575a28393fa method=GET status=200 elapsed_ms=11.9
+[WebServer] INFO:     request_id=45b24a1b-396c-4cff-b316-464d30a49fa1 method=GET status=200 elapsed_ms=48.3
+[WebServer] INFO:     request_id=5da8f36d-37f9-42a7-acb0-05209a7be4fd method=GET status=200 elapsed_ms=173.9
+[WebServer] INFO:     request_id=ab4387e6-bd8f-4b6c-9b94-9b1f0d55de22 method=GET status=200 elapsed_ms=222.7
+[WebServer] INFO:     request_id=a9160b53-9a7c-4542-b1ee-fdc22f909005 method=GET status=200 elapsed_ms=38.4
+[WebServer] INFO:     request_id=707eec53-0cf2-432f-abd6-9d92a02477a8 method=GET status=200 elapsed_ms=70.8
+[WebServer] INFO:     request_id=cbf1303c-6b9d-4bf8-b462-35745099ee7a method=GET status=200 elapsed_ms=51.0
+[WebServer] INFO:     request_id=184c2ff5-5a93-4cee-8100-cd8dcc8174da method=GET status=200 elapsed_ms=296.5
+[WebServer] INFO:     request_id=753b8bdc-c208-420b-bc4e-9e146c4e42c5 method=GET status=200 elapsed_ms=34.3
+[WebServer] INFO:     request_id=eabc6ba6-4076-42a5-8b7b-1a468e2a2d97 method=GET status=200 elapsed_ms=229.8
+[WebServer] INFO:     request_id=b42d7d7f-9ff9-419a-86c6-98889467ca3b method=GET status=200 elapsed_ms=179.7
+[WebServer] INFO:     request_id=c567af6f-70a6-4798-b27a-b72bcd7a9a2f method=GET status=200 elapsed_ms=204.2
+[WebServer] INFO:     request_id=bd59097a-083c-4015-9f79-f786f21ae91b method=GET status=200 elapsed_ms=32.7
+[WebServer] INFO:     request_id=f91b5f9f-2937-4498-a65d-ce23dd66f8ac method=GET status=200 elapsed_ms=34.0
+[WebServer] INFO:     request_id=2af05971-0f45-46df-9a54-5e52d9daec92 method=GET status=200 elapsed_ms=143.2
+[WebServer] INFO:     request_id=2ec7c1ff-ac22-4aae-8da5-ce5a2b1ff05f method=GET status=200 elapsed_ms=149.9
+[WebServer] INFO:     request_id=bd0c71b1-388e-495b-919a-a8fdf3d30289 method=GET status=200 elapsed_ms=164.3
+[WebServer] INFO:     request_id=d47f5f4d-a7d0-4061-8292-4625eb7f0efb method=GET status=200 elapsed_ms=180.5
+[WebServer] INFO:     request_id=d3baf319-db31-42d4-be30-ae2700cbba7c method=GET status=200 elapsed_ms=25.9
+[WebServer] INFO:     request_id=624aed10-4d66-4b49-84a5-7168ab8b2389 method=GET status=200 elapsed_ms=158.3
+[WebServer] INFO:     request_id=cd9a956f-16e2-4fd6-b1f7-405851b99b7e method=GET status=200 elapsed_ms=192.2
+[WebServer] INFO:     request_id=6d4637d8-9172-413c-aeba-1dd6788e5028 method=GET status=200 elapsed_ms=198.9
+[WebServer] INFO:     request_id=dfbd0fcd-9b42-443f-b85b-8cc3f0dc93ce method=GET status=200 elapsed_ms=85.9
+[WebServer] INFO:     request_id=351541b3-97aa-44be-8942-cc48f166bd98 method=GET status=200 elapsed_ms=140.1
+[WebServer] INFO:     request_id=3905578e-c699-471e-aa98-b1848dad6db5 method=GET status=200 elapsed_ms=285.5
+[WebServer] INFO:     request_id=4abbc9f9-2a6c-4603-bd1b-c546dff8830e method=GET status=200 elapsed_ms=304.5
+[WebServer] INFO:     request_id=07dc0f38-a4c8-4d12-a08c-bffb4ec45a16 method=GET status=200 elapsed_ms=24.5
+[WebServer] INFO:     request_id=b9aae1b6-e523-41dd-9da2-2320112f3f4d method=GET status=200 elapsed_ms=252.5
+[WebServer] INFO:     request_id=d853a4d7-b659-467e-96b4-e13df054b721 method=GET status=200 elapsed_ms=296.9
+[WebServer] INFO:     request_id=099a52dd-f2be-4ab4-bd6d-f4cd311900c4 method=GET status=200 elapsed_ms=289.5
+[WebServer] INFO:     request_id=5e554134-6dc6-4178-91cf-70ae69ba0a86 method=GET status=200 elapsed_ms=24.8
+[WebServer] INFO:     request_id=c45413b5-db5c-413c-ab9c-7bb8c5da1283 method=GET status=200 elapsed_ms=267.0
+[WebServer] INFO:     request_id=46157e9b-5dd3-4da4-91d7-460e2cbcd3cb method=GET status=200 elapsed_ms=259.6
+[WebServer] INFO:     request_id=85b58c5e-52e7-4446-8798-1371d1b61241 method=GET status=200 elapsed_ms=503.6
+[WebServer] INFO:     request_id=372353d7-e3de-4a10-bac5-acd428b46848 method=GET status=200 elapsed_ms=18.2
+[WebServer] INFO:     request_id=cad02d00-cc87-43ce-bcea-de992ae8a3dc method=GET status=200 elapsed_ms=44.4
+[WebServer] INFO:     request_id=9bdb4515-089a-4ece-bc54-ae4a08c7235f method=GET status=200 elapsed_ms=51.9
+[WebServer] INFO:     request_id=5dfed45a-4295-45fd-81f5-1c263197c799 method=GET status=200 elapsed_ms=186.5
+[WebServer] INFO:     request_id=656de5d2-7479-4460-a27c-f03c1ccb7e62 method=GET status=200 elapsed_ms=26.6
+[WebServer] INFO:     request_id=a6b49b86-c49a-4f29-a979-2adbf2de3c57 method=GET status=200 elapsed_ms=254.0
+[WebServer] INFO:     request_id=adc92f82-8c9e-46ae-a17c-49bd3ff048fa method=GET status=200 elapsed_ms=374.7
+[WebServer] INFO:     request_id=35d99720-4b65-492e-bc59-49893f4c23af method=GET status=200 elapsed_ms=400.1
+[WebServer] INFO:     request_id=e3032419-0751-4c67-be58-cb37f1735ef9 method=GET status=200 elapsed_ms=35.5
+[WebServer] INFO:     request_id=54b0c18a-da9d-4913-abf9-07ecbcc1ccb6 method=GET status=200 elapsed_ms=43.2
+[WebServer] INFO:     request_id=1ab4dde9-a87d-4ae5-9270-cc84e518ad13 method=GET status=200 elapsed_ms=150.9
+[WebServer] INFO:     request_id=4b68c21b-8021-467c-852c-ec919df1d8eb method=GET status=200 elapsed_ms=177.5
+[WebServer] INFO:     request_id=592a1de6-b9ca-4a2f-8c30-ce3f2dd27910 method=GET status=200 elapsed_ms=22.3
+[WebServer] INFO:     request_id=f1c2e1a1-04d8-4dc9-9ec3-7956c8c66fbb method=GET status=200 elapsed_ms=215.2
+[WebServer] INFO:     request_id=0a92f637-6135-4c8f-987b-986e50a7766f method=GET status=200 elapsed_ms=318.1
+[WebServer] INFO:     request_id=438a9955-92ca-4bf5-991b-4a884a7eff91 method=GET status=200 elapsed_ms=177.2
+[WebServer] INFO:     request_id=f48e1b92-b4a8-494c-961f-b2d388a63db3 method=GET status=200 elapsed_ms=37.6
+[WebServer] INFO:     request_id=cd21633b-b1b8-43c2-8ca7-764928e12ed6 method=GET status=200 elapsed_ms=168.6
+[WebServer] INFO:     request_id=48d47e9e-dcac-4723-b53d-95755426591b method=GET status=200 elapsed_ms=55.9
+[WebServer] INFO:     request_id=e774e2ec-3ea7-4d52-bdb2-7531c980e680 method=GET status=200 elapsed_ms=57.0
+[WebServer] INFO:     request_id=6ffdab93-3b79-4350-a058-5d8783e34bad method=GET status=200 elapsed_ms=153.6
+[WebServer] INFO:     request_id=e064fca0-4edf-47c1-a180-43e1bf8316c8 method=GET status=200 elapsed_ms=49.4
+[WebServer] INFO:     request_id=7630697c-f02b-4d9d-b007-d112e95c4fe8 method=GET status=200 elapsed_ms=102.6
+[WebServer] INFO:     request_id=c48207d0-5a1c-4dcc-a370-4e0f592ac2f9 method=GET status=200 elapsed_ms=158.7
+[WebServer] INFO:     request_id=8781f79c-6ff0-4af3-ab9b-18bc9653ed4f method=GET status=200 elapsed_ms=160.3
+[WebServer] INFO:     request_id=79f35019-52e4-4555-8751-e7120b7f6f66 method=GET status=200 elapsed_ms=143.2
+[WebServer] INFO:     request_id=02f9a7ed-59d0-4045-baf0-c130f355f70a method=GET status=200 elapsed_ms=160.3
+[WebServer] INFO:     request_id=e56168af-dce0-4cdd-85b6-a111c67b3f4f method=GET status=200 elapsed_ms=176.4
+[WebServer] INFO:     request_id=6c29b976-ccf6-4abf-a083-55a3b062e769 method=GET status=200 elapsed_ms=318.0
+[WebServer] INFO:     request_id=0a5f7855-5b11-434b-882f-b45dd1f8d009 method=GET status=200 elapsed_ms=202.1
+[WebServer] INFO:     request_id=d4e080fc-f549-4345-8325-a5f86f520ffb method=GET status=200 elapsed_ms=127.5
+[WebServer] INFO:     request_id=b64b5f74-3014-4811-8f67-29e0fad0f89f method=GET status=200 elapsed_ms=22.4
+[WebServer] INFO:     request_id=014bdf39-4717-4498-8f63-9dcf15bdaca8 method=GET status=200 elapsed_ms=183.3
+[WebServer] INFO:     request_id=a0e4337e-0b8e-4911-9f59-3bbb8d14d6da method=GET status=200 elapsed_ms=181.9
+[WebServer] INFO:     request_id=c0db91d5-f05c-4f86-a2fc-4ae520070f2d method=GET status=200 elapsed_ms=26.7
+[WebServer] INFO:     request_id=a31f7ad0-f531-4868-845f-d0fb551213eb method=GET status=200 elapsed_ms=164.2
+[WebServer] INFO:     request_id=4b5114cf-c77e-4f86-9569-05a62b90e589 method=GET status=200 elapsed_ms=191.8
+[WebServer] INFO:     request_id=690873f0-f714-49e8-8037-4ff71a980b3d method=GET status=200 elapsed_ms=204.2
+[WebServer] INFO:     request_id=b9edc28c-5998-4a52-a413-6e5f544bf65d method=GET status=200 elapsed_ms=131.0
+[WebServer] INFO:     request_id=95404b8f-8273-4409-ade7-202b9fddd708 method=GET status=200 elapsed_ms=148.6
+[WebServer] INFO:     request_id=1e6d7d48-b3a9-4153-a615-33437b61b590 method=GET status=200 elapsed_ms=206.2
+[WebServer] INFO:     request_id=fdaabf9e-fb31-4121-9f82-56af3d7a0f65 method=GET status=200 elapsed_ms=285.9
+[WebServer] INFO:     request_id=8d8fa808-9c96-4773-838b-30239f99fff9 method=GET status=200 elapsed_ms=37.8
+[WebServer] INFO:     request_id=aaa7fea0-1860-4f21-b9f7-b0ccb5601f14 method=GET status=200 elapsed_ms=110.9
+[WebServer] INFO:     request_id=1e77a432-9351-40ea-8674-f44ca4b32ae0 method=GET status=200 elapsed_ms=138.5
+[WebServer] INFO:     request_id=440bbd09-5c0d-4629-8b01-7b37e85e63ac method=GET status=200 elapsed_ms=243.1
+[WebServer] INFO:     request_id=8524fece-efdf-406f-a04b-2a27c7fa38a0 method=GET status=200 elapsed_ms=20.8
+[WebServer] INFO:     request_id=c715f7e6-356d-4c04-8611-c4e46b30d6f0 method=GET status=200 elapsed_ms=186.5
+[WebServer] INFO:     request_id=1d0effd1-dd54-4e84-9758-db9e0d201144 method=GET status=200 elapsed_ms=215.7
+[WebServer] INFO:     request_id=b0dee050-ccd4-4471-b92e-45303e927ccc method=GET status=200 elapsed_ms=217.3
+[WebServer] INFO:     request_id=deca54e8-1c3a-4ccd-a0c1-887e4eac5399 method=GET status=200 elapsed_ms=15.1
+[WebServer] INFO:     request_id=ecd77eb4-e739-4bad-9018-f67ba1cd030d method=GET status=200 elapsed_ms=39.1
+[WebServer] INFO:     request_id=ed1e0039-ea6b-4f6e-8e6f-e4589629d70d method=GET status=200 elapsed_ms=63.7
+[WebServer] INFO:     request_id=c81d10cc-1b62-4299-a292-6bcbd131bb2c method=GET status=200 elapsed_ms=178.1
+[WebServer] INFO:     request_id=e93391fb-c8ed-4ff9-a4ed-780485a3a2c5 method=GET status=200 elapsed_ms=22.6
+[WebServer] INFO:     request_id=597974f8-4528-4b06-be64-797399ab742a method=GET status=200 elapsed_ms=171.0
+[WebServer] INFO:     request_id=89380b0f-858e-4998-b579-c676a01340fe method=GET status=200 elapsed_ms=178.6
+[WebServer] INFO:     request_id=88d2e1c4-14e0-4849-ad4d-6f340dcc5854 method=GET status=200 elapsed_ms=212.4
+[WebServer] INFO:     request_id=3c60629b-0a62-4978-872f-e70620ac9d63 method=GET status=200 elapsed_ms=19.6
+[WebServer] INFO:     request_id=4332b706-246e-415f-8709-e46fb7751285 method=GET status=200 elapsed_ms=133.0
+[WebServer] INFO:     request_id=036f1ccd-a321-4348-8745-9ba242bc142c method=GET status=200 elapsed_ms=159.4
+[WebServer] INFO:     request_id=09589721-ff5b-4644-8e4c-7477e333b6d7 method=GET status=200 elapsed_ms=171.4
+[WebServer] INFO:     request_id=39ae5ced-5454-4f9e-9a69-dce22ec4ca1b method=GET status=200 elapsed_ms=41.3
+[WebServer] INFO:     request_id=7c99e67a-0c28-404c-82f2-669cd6ad46f6 method=GET status=200 elapsed_ms=74.2
+[WebServer] INFO:     request_id=d9a809f2-da8e-4d9f-bc81-56f0e89fa1ee method=GET status=200 elapsed_ms=59.7
+[WebServer] INFO:     request_id=cf3741ea-6ba4-480a-936c-5de01925e8f3 method=GET status=200 elapsed_ms=155.6
+[WebServer] INFO:     request_id=8b231031-f617-4472-a432-9f7f32d20a0b method=GET status=200 elapsed_ms=107.6
+[WebServer] INFO:     request_id=288edc46-d8de-45c5-b7ca-45cc4311d405 method=GET status=200 elapsed_ms=13.6
+[WebServer] INFO:     request_id=1789852f-77ea-46dd-91db-63697865bd33 method=GET status=200 elapsed_ms=32.6
+[WebServer] INFO:     request_id=c9c40ee5-066e-4624-a530-e85b2f42c050 method=GET status=200 elapsed_ms=163.2
+[WebServer] INFO:     request_id=c3dd1072-feab-4109-ac4e-9eff7f3be1eb method=GET status=200 elapsed_ms=292.8
+[WebServer] INFO:     request_id=17f99135-0923-47be-a2cb-7dc94c441f51 method=GET status=200 elapsed_ms=302.7
+[WebServer] INFO:     request_id=0357247b-0a13-43ef-bb20-0a88195d3ba6 method=GET status=200 elapsed_ms=29.8
+[WebServer] INFO:     request_id=160cf347-4d6e-45d7-b53f-c11becf03e35 method=GET status=200 elapsed_ms=151.4
+[WebServer] INFO:     request_id=e02b5b60-0416-4a0b-8a51-c385e8d4c572 method=GET status=200 elapsed_ms=164.2
+[WebServer] INFO:     request_id=38d7e083-59b9-4939-a748-45589a50d973 method=GET status=200 elapsed_ms=294.5
+[WebServer] INFO:     request_id=731934d9-7a03-40ce-bd85-81f05f1d672f method=GET status=200 elapsed_ms=57.6
+[WebServer] INFO:     request_id=e0c618ce-ae94-4524-bff8-ea9a973bf851 method=GET status=404 elapsed_ms=30.8
+[WebServer] INFO:     request_id=50b685fc-907c-4f7f-a960-f175f8e675da method=GET status=200 elapsed_ms=33.2
+[WebServer] INFO:     request_id=e3528c65-01b0-4974-bf4b-36a05b5521ba method=GET status=200 elapsed_ms=177.1
+[WebServer] INFO:     request_id=88d9756e-a12e-404b-98a8-b44a830c0928 method=GET status=200 elapsed_ms=34.8
+[WebServer] INFO:     request_id=ef5e4b3a-49e2-487c-a3f6-75cc49e9a39f method=GET status=200 elapsed_ms=12.9
+[WebServer] INFO:     request_id=793331a1-41c4-4c69-94a7-0c3d07ef96b2 method=GET status=200 elapsed_ms=218.1
+[WebServer] INFO:     request_id=332705f9-4b31-4735-91b1-e3654a910029 method=GET status=200 elapsed_ms=69.4
+[WebServer] INFO:     request_id=0efc07c4-1221-4e74-a9cb-b59c38c05770 method=GET status=200 elapsed_ms=42.6
+[WebServer] INFO:     request_id=2a3fb124-7437-4823-a8c5-34875a54e742 method=GET status=200 elapsed_ms=121.0
+[WebServer] INFO:     request_id=7c9236a4-dc2f-4446-97cb-4f74eca95273 method=GET status=200 elapsed_ms=14.8
+[WebServer] INFO:     request_id=65e22eae-930e-45d7-88c1-02f28e777033 method=GET status=200 elapsed_ms=15.6
+[WebServer] INFO:     request_id=f8050009-cf74-4e49-bbd5-36568b55aebd method=GET status=200 elapsed_ms=32.2
+[WebServer] INFO:     request_id=df17dbc6-4716-447d-9535-bbd44eb95472 method=GET status=200 elapsed_ms=34.9
+[WebServer] INFO:     request_id=7311c0e0-7adc-40ec-af71-8323bfad6feb method=GET status=200 elapsed_ms=35.3
+[WebServer] INFO:     request_id=02d5d22d-61c1-4334-8ebc-f11b9dda9c64 method=GET status=200 elapsed_ms=169.5
+[WebServer] INFO:     request_id=3212ece5-c347-4805-9945-23296207a4e3 method=GET status=200 elapsed_ms=185.7
+[WebServer] INFO:     request_id=15bb09a6-91a6-4a43-bf78-d642f7e0c81c method=GET status=200 elapsed_ms=307.8
+[WebServer] INFO:     request_id=33cf72fe-96fe-4647-adc5-b7c39a19c4e1 method=GET status=200 elapsed_ms=37.3
+[WebServer] INFO:     request_id=f1ae7239-7fa1-49c6-b29d-aa4f73c6a5c7 method=GET status=200 elapsed_ms=38.1
+[WebServer] INFO:     request_id=2d039386-e128-4dfe-a4fe-072b71ef8854 method=GET status=200 elapsed_ms=63.8
+[WebServer] INFO:     request_id=5652edeb-e384-4754-8883-e8627526851e method=GET status=200 elapsed_ms=50.8
+[WebServer] INFO:     request_id=d02df640-5d71-4c56-8aa4-81fb18e0c8bd method=GET status=200 elapsed_ms=19.8
+[WebServer] INFO:     request_id=b79f8228-e8f4-4b0e-b7c8-df3f201083d5 method=GET status=200 elapsed_ms=59.0
+[WebServer] INFO:     request_id=782003de-57e1-469a-83b7-4c9d518b9d0a method=GET status=200 elapsed_ms=130.2
+[WebServer] INFO:     request_id=fd93a183-af82-41d7-96cb-8092c6901346 method=GET status=200 elapsed_ms=168.0
+[WebServer] INFO:     request_id=7748d4f1-c180-469a-b3ea-b5ee37a03c7a method=GET status=200 elapsed_ms=64.6
+[WebServer] INFO:     request_id=e7f9c4d0-69f5-48db-b763-a519cc97e929 method=GET status=200 elapsed_ms=74.0
+[WebServer] INFO:     request_id=93b933c8-208c-46da-8ab5-5c327b61eb90 method=GET status=200 elapsed_ms=168.1
+[WebServer] INFO:     request_id=b0f2dde2-d68a-4c1c-8af1-9ba56c71e066 method=GET status=200 elapsed_ms=173.9
+[WebServer] INFO:     request_id=5830560d-9519-4b67-be11-a37664a48f82 method=GET status=200 elapsed_ms=143.6
+[WebServer] INFO:     request_id=2a9d40bd-0e84-405f-bd5d-175637fc5ec6 method=GET status=200 elapsed_ms=131.1
+[WebServer] INFO:     request_id=340fda5d-d223-4202-9ca1-39a72921fbac method=GET status=200 elapsed_ms=22.7
+[WebServer] INFO:     request_id=a869cbef-930a-4a94-bea1-de1c94d19508 method=GET status=200 elapsed_ms=24.6
+[WebServer] INFO:     request_id=fd4929e9-1713-43c2-91e4-a8a254ceef8d method=GET status=200 elapsed_ms=19.2
+[WebServer] INFO:     request_id=5353c324-4944-4a1b-97e8-d9767c6cf356 method=GET status=200 elapsed_ms=18.8
+[WebServer] INFO:     request_id=4aa391aa-cd4a-4739-95d7-6001ca40a718 method=GET status=200 elapsed_ms=0.8
+[WebServer] INFO:     request_id=7aa392a4-232c-487f-8570-3fecd0bdc89b method=GET status=200 elapsed_ms=318.1
+[WebServer] INFO:     request_id=6289ff2c-061b-40e9-b836-a3fe7df1e5a2 method=GET status=200 elapsed_ms=20.6
+[WebServer] INFO:     request_id=4faab8ca-219c-4281-a179-cafea8bb6188 method=POST status=201 elapsed_ms=87.3
+[WebServer] INFO:     request_id=76503fc6-0fd9-45f8-87fb-13c8feb401f5 method=GET status=200 elapsed_ms=13.9
+[WebServer] INFO:     request_id=945349d7-e6c4-4dfe-9ca2-117ec625eaad method=POST status=204 elapsed_ms=25.3
+[WebServer] INFO:     request_id=47000ec7-802c-406a-aaec-2aeab410e05e method=POST status=200 elapsed_ms=93.8
+[WebServer] INFO:     request_id=d3060ba5-c8b2-45c1-8697-b032db3865e7 method=GET status=200 elapsed_ms=4.9
+[WebServer] INFO:     request_id=a0d54491-90f3-452e-897c-89f5da464524 method=GET status=200 elapsed_ms=14.3
+[WebServer] INFO:     request_id=0aa0e305-1b1d-40f9-b395-17ea52ef0d2d method=GET status=200 elapsed_ms=19.9
+[WebServer] INFO:     request_id=a3100e60-1c3c-4f15-8418-aa7e94997ccf method=GET status=200 elapsed_ms=34.4
+[WebServer] INFO:     request_id=942af993-f709-4029-8165-943a12519697 method=GET status=200 elapsed_ms=43.4
+[WebServer] INFO:     request_id=70fafff2-7e2e-4dfc-82dc-e95956547d4c method=GET status=200 elapsed_ms=32.1
+  ok 1 tests\phase11.spec.ts:29:1 › Phase 11 live conveyor, controls, persisted counters, exports and authorization (1.5m)
+[WebServer] INFO:     request_id=7dee4494-d83e-4d29-a2fd-51af9d6b3974 method=POST status=200 elapsed_ms=82.6
+[WebServer] INFO:     request_id=01c4746a-3a00-4a17-adc9-e89ca8621875 method=GET status=200 elapsed_ms=5.8
+[WebServer] INFO:     request_id=f4b6ffa0-7cb1-41f8-9289-8a6820e8580c method=GET status=200 elapsed_ms=38.4
+[WebServer] INFO:     request_id=681ec4ba-efaa-49a1-977b-9932a934c01e method=GET status=200 elapsed_ms=53.4
+[WebServer] INFO:     request_id=20e7b434-7dfa-4dad-bdcb-09671560cfbf method=GET status=200 elapsed_ms=35.6
+[WebServer] INFO:     request_id=349dd7a1-b049-472d-ac5b-f3f8be4814ed method=GET status=200 elapsed_ms=94.0
+[WebServer] INFO:     request_id=4cadf8a5-3344-4361-8932-1986e2523444 method=GET status=200 elapsed_ms=86.8
+[WebServer] INFO:     request_id=07b09924-a767-46f1-b8d4-d0b990dac877 method=GET status=200 elapsed_ms=11.5
+[WebServer] INFO:     request_id=862574cf-7a70-498c-99da-fc128b24a4c2 method=GET status=200 elapsed_ms=51.2
+[WebServer] INFO:     request_id=c592265a-8103-48e7-9a64-d6b7017d7055 method=GET status=200 elapsed_ms=58.2
+[WebServer] INFO:     request_id=40456d05-07a0-4df0-aa50-1030859f1fd3 method=POST status=201 elapsed_ms=14.9
+[WebServer] INFO:     request_id=612e7765-5523-4fb3-a963-994601e2379a method=GET status=200 elapsed_ms=21.6
+[WebServer] INFO:     request_id=07585385-1b17-4cb6-b662-63c4c7d4558d method=GET status=200 elapsed_ms=69.0
+[WebServer] INFO:     request_id=c34bdd48-ee75-4d52-8351-4576ff46f449 method=GET status=200 elapsed_ms=31.9
+[WebServer] INFO:     request_id=fe391084-36ad-4641-8e4b-d998b2eb5980 method=GET status=200 elapsed_ms=53.7
+[WebServer] INFO:     request_id=b9f05195-1db7-482c-b964-742c36196a58 method=POST status=200 elapsed_ms=85.6
+[WebServer] INFO:     request_id=7cb6f44c-7c3c-432d-a43f-3b0049ea73d7 method=GET status=200 elapsed_ms=8.9
+[WebServer] INFO:     request_id=7e842114-7e2e-42ac-b317-33a41c9abdf2 method=GET status=200 elapsed_ms=14.6
+[WebServer] INFO:     request_id=ca403297-5ea1-4412-b385-a80a58acacfb method=POST status=200 elapsed_ms=45.8
+[WebServer] INFO:     request_id=3bb3dec0-6a35-4346-8a92-6186201cd00d method=GET status=200 elapsed_ms=11.4
+[WebServer] INFO:     request_id=27052bbf-1279-4ce9-a7f1-d8594ad367a1 method=GET status=200 elapsed_ms=15.6
+[WebServer] INFO:     request_id=2568a0a2-20cb-4fdb-b2c6-bb8e191612ad method=GET status=200 elapsed_ms=35.1
+[WebServer] INFO:     request_id=60dd2ac5-cc42-426f-b095-4c4a65b68222 method=GET status=200 elapsed_ms=13.4
+[WebServer] INFO:     request_id=fcd601a6-57f5-4ce1-a3d1-538ba7a06016 method=GET status=200 elapsed_ms=15.3
+[WebServer] 6:49:06 pm [vite] http proxy error: /api/v1/inspections/4a86415b-f9fb-4c12-b108-170f045abff2/artifacts/overlay
+[WebServer] Error: read ECONNRESET
+[WebServer]     at TCP.onStreamRead (node:internal/stream_base_commons:221:20)
+[WebServer] 6:49:06 pm [vite] http proxy error: /api/v1/inspections/4a86415b-f9fb-4c12-b108-170f045abff2/artifacts/original
+[WebServer] Error: read ECONNRESET
+[WebServer]     at TCP.onStreamRead (node:internal/stream_base_commons:221:20)
+[WebServer] 6:49:06 pm [vite] http proxy error: /api/v1/inspections/4a86415b-f9fb-4c12-b108-170f045abff2/artifacts/heatmap
+[WebServer] Error: read ECONNRESET
+[WebServer]     at TCP.onStreamRead (node:internal/stream_base_commons:221:20)
+[WebServer] 6:49:06 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:07 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:07 pm [vite] http proxy error: /api/v1/production/0d8c26bf-3515-42f0-867a-7d741030a947?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:07 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:07 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:08 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:08 pm [vite] http proxy error: /api/v1/production/0d8c26bf-3515-42f0-867a-7d741030a947?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:09 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:09 pm [vite] http proxy error: /api/v1/production/0d8c26bf-3515-42f0-867a-7d741030a947?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:10 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:10 pm [vite] http proxy error: /api/v1/production/0d8c26bf-3515-42f0-867a-7d741030a947?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:11 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:12 pm [vite] http proxy error: /api/v1/production/0d8c26bf-3515-42f0-867a-7d741030a947?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:12 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:13 pm [vite] http proxy error: /api/v1/production/0d8c26bf-3515-42f0-867a-7d741030a947?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:13 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:14 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:14 pm [vite] http proxy error: /api/v1/production/0d8c26bf-3515-42f0-867a-7d741030a947?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:15 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:15 pm [vite] http proxy error: /api/v1/production/0d8c26bf-3515-42f0-867a-7d741030a947?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:16 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:16 pm [vite] http proxy error: /api/v1/production/0d8c26bf-3515-42f0-867a-7d741030a947?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:17 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:18 pm [vite] http proxy error: /api/v1/production/0d8c26bf-3515-42f0-867a-7d741030a947?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:18 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:19 pm [vite] http proxy error: /api/v1/production/0d8c26bf-3515-42f0-867a-7d741030a947?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:19 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:20 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:20 pm [vite] http proxy error: /api/v1/production/0d8c26bf-3515-42f0-867a-7d741030a947?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:21 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:21 pm [vite] http proxy error: /api/v1/production/0d8c26bf-3515-42f0-867a-7d741030a947?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:22 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:22 pm [vite] http proxy error: /api/v1/production/0d8c26bf-3515-42f0-867a-7d741030a947?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:23 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:24 pm [vite] http proxy error: /api/v1/production/0d8c26bf-3515-42f0-867a-7d741030a947?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:24 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:25 pm [vite] http proxy error: /api/v1/production/0d8c26bf-3515-42f0-867a-7d741030a947?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:25 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:26 pm [vite] http proxy error: /api/v1/production/0d8c26bf-3515-42f0-867a-7d741030a947?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:26 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:27 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:27 pm [vite] http proxy error: /api/v1/production/0d8c26bf-3515-42f0-867a-7d741030a947?live=true
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:28 pm [vite] http proxy error: /ready
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:32 pm [vite] http proxy error: /api/v1/inspections/4a86415b-f9fb-4c12-b108-170f045abff2/artifacts/original
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:32 pm [vite] http proxy error: /api/v1/inspections/4a86415b-f9fb-4c12-b108-170f045abff2/artifacts/heatmap
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 6:49:32 pm [vite] http proxy error: /api/v1/inspections/4a86415b-f9fb-4c12-b108-170f045abff2/artifacts/overlay
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8036
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+  ok 2 tests\phase11.spec.ts:119:1 › Phase 11 process restart preserves linked results without resuming (31.4s)
+
+  2 passed (3.0m)

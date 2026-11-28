@@ -1,0 +1,65 @@
+{
+  "manifest_sha256": {
+    "dataset/manifests/test.csv": "ffe689324f809f8bbbdbf73600bd223f1a6b4766ecba96951a30b98750b1fcc0",
+    "dataset/manifests/train.csv": "8f19362848cbcee60d9475c5a6bed6215df5b61e4b3a50a77eb130dd2a0ff9e5",
+    "dataset/manifests/validation.csv": "4f54babaff2d63c78978d4de9b8cc9ae587f64023f27c56a999190614009ace1"
+  },
+  "heldout_manifest_only": true,
+  "backup": "fabinspect.pre-phase13-7534f0ce963e.sqlite3",
+  "restored": "runtime\\phase13-restore-20e2b68b20254a73bb1568d6c4ed48d4\\fabinspect.sqlite3",
+  "sqlite_integrity": "ok",
+  "foreign_key_errors": 0,
+  "schema_extensions": [
+    2,
+    3
+  ],
+  "tables": {
+    "users": {
+      "rows": 1,
+      "missing_or_changed": 0
+    },
+    "sessions": {
+      "rows": 5,
+      "missing_or_changed": 0
+    },
+    "inspections": {
+      "rows": 6,
+      "missing_or_changed": 0
+    },
+    "inspection_batches": {
+      "rows": 0,
+      "missing_or_changed": 0
+    },
+    "audit_logs": {
+      "rows": 18,
+      "missing_or_changed": 0
+    },
+    "system_events": {
+      "rows": 6,
+      "missing_or_changed": 0
+    },
+    "production_sessions": {
+      "rows": 1,
+      "missing_or_changed": 0
+    },
+    "production_inputs": {
+      "rows": 0,
+      "missing_or_changed": 0
+    },
+    "production_items": {
+      "rows": 0,
+      "missing_or_changed": 0
+    },
+    "production_events": {
+      "rows": 1,
+      "missing_or_changed": 0
+    }
+  },
+  "production_artifact_bytes": {
+    "original.png": 185618682,
+    "heatmap.png": 3175222,
+    "overlay.png": 39697351,
+    "raw.npy": 83888640
+  },
+  "production_artifact_inspection_count": 130
+}

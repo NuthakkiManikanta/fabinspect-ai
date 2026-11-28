@@ -1,0 +1,1819 @@
+{
+  "seed": 42,
+  "threads": 4,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.4226473867893219,
+      "train_accuracy": 0.9957982897758484,
+      "validation_loss": 0.40538138151168823,
+      "validation_accuracy": 0.96875,
+      "validation_macro_f1": 0.9548611111111112
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1766975373029709,
+      "train_accuracy": 0.9957982897758484,
+      "validation_loss": 0.19338750839233398,
+      "validation_accuracy": 0.96875,
+      "validation_macro_f1": 0.9548611111111112
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.10267479717731476,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.12187189608812332,
+      "validation_accuracy": 0.984375,
+      "validation_macro_f1": 0.9755639097744361
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.07162271440029144,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.08871377259492874,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.05400771647691727,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.06742490082979202,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0429140105843544,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.05728849396109581,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.03580938279628754,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.04710662364959717,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.03036535158753395,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.040745463222265244,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.026146238669753075,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.034764040261507034,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.022930849343538284,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.032283443957567215,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.02026738040149212,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.02667432837188244,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.017981860786676407,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.024188444018363953,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.01618061773478985,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.022035026922822,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.014644332230091095,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.02050243318080902,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.01330334972590208,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.018454233184456825,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.01215564925223589,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.017025982961058617,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.011176024563610554,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.016100037842988968,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.010349131189286709,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.014257999137043953,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.00961354747414589,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.013548814691603184,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.008936958387494087,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.013021864928305149,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.008366772904992104,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.011919461190700531,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.007853718474507332,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.010900966823101044,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.0073378486558794975,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.010741230100393295,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.006908460520207882,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.010039420798420906,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.006532242055982351,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.00942519586533308,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 26,
+      "train_loss": 0.006175128743052483,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.00883158016949892,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 27,
+      "train_loss": 0.005855083931237459,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.008694655261933804,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 28,
+      "train_loss": 0.005554807838052511,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.00814749114215374,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 29,
+      "train_loss": 0.005283063277602196,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.00776229752227664,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 30,
+      "train_loss": 0.005023874808102846,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.007568895351141691,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 31,
+      "train_loss": 0.004794104490429163,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.007144973613321781,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 32,
+      "train_loss": 0.004589819815009832,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.006902711931616068,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 33,
+      "train_loss": 0.004393927287310362,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.006499477196484804,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 34,
+      "train_loss": 0.0041993907652795315,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.006339755840599537,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 35,
+      "train_loss": 0.004027551971375942,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.006056985817849636,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 36,
+      "train_loss": 0.0038678827695548534,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.00584794208407402,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 37,
+      "train_loss": 0.0037207184359431267,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.005770611576735973,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 38,
+      "train_loss": 0.003574252827093005,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.00535710621625185,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 39,
+      "train_loss": 0.003441160311922431,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.005210383329540491,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 40,
+      "train_loss": 0.0033109253272414207,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.005089056212455034,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 41,
+      "train_loss": 0.003193525830283761,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.004881174769252539,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 42,
+      "train_loss": 0.0030890782363712788,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.004826418124139309,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 43,
+      "train_loss": 0.002985579427331686,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.004698816686868668,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 44,
+      "train_loss": 0.002883983077481389,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.004471387714147568,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 45,
+      "train_loss": 0.0027828048914670944,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.004332260694354773,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 46,
+      "train_loss": 0.0026905860286206007,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.004169146530330181,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 47,
+      "train_loss": 0.002612676005810499,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.0041383714415133,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 48,
+      "train_loss": 0.0025320868007838726,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.00394398532807827,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 49,
+      "train_loss": 0.002453853376209736,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.003872103523463011,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 50,
+      "train_loss": 0.0023855383042246103,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.0038318734150379896,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 51,
+      "train_loss": 0.002313600154593587,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.003713973332196474,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 52,
+      "train_loss": 0.0022478082682937384,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.003535516792908311,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 53,
+      "train_loss": 0.0021821395494043827,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.0035024844110012054,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 54,
+      "train_loss": 0.002124600112438202,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.003445583861321211,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 55,
+      "train_loss": 0.002065657638013363,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.003311043605208397,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 56,
+      "train_loss": 0.00200832961127162,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.0032031452283263206,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 57,
+      "train_loss": 0.0019576021004468203,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.003167583141475916,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 58,
+      "train_loss": 0.0019079463090747595,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.003007494146004319,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 59,
+      "train_loss": 0.0018548116786405444,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.0029978309758007526,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    },
+    {
+      "epoch": 60,
+      "train_loss": 0.0018106444040313363,
+      "train_accuracy": 1.0,
+      "validation_loss": 0.0029742701444774866,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0
+    }
+  ],
+  "best_epoch": 60,
+  "combined_extraction_and_training_seconds": 40.202944300021045,
+  "imagenet_backbone_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "training_class_weights": {
+    "Bad Edge": 0.8042009472846985,
+    "Scratch": 1.1133657693862915,
+    "Knot Yarn": 0.9090593457221985,
+    "Broken Warp": 1.457737922668457,
+    "Wrong Draw": 1.3228756189346313,
+    "Backfold": 0.9494814872741699,
+    "Repair Mark": 1.0307763814926147,
+    "Dirty": 0.8624094128608704
+  },
+  "validation": {
+    "Bad Edge": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Scratch": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 11.0
+    },
+    "Knot Yarn": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 9.0
+    },
+    "Broken Warp": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "Wrong Draw": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "Backfold": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 9.0
+    },
+    "Repair Mark": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "Dirty": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 64.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 64.0
+    },
+    "balanced_accuracy": 1.0,
+    "confusion_matrix": [
+      [
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        11,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10
+      ]
+    ]
+  },
+  "majority_class": "Bad Edge",
+  "majority": {
+    "Bad Edge": {
+      "precision": 0.1875,
+      "recall": 1.0,
+      "f1-score": 0.3157894736842105,
+      "support": 12.0
+    },
+    "Scratch": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 11.0
+    },
+    "Knot Yarn": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 9.0
+    },
+    "Broken Warp": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 4.0
+    },
+    "Wrong Draw": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 3.0
+    },
+    "Backfold": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 9.0
+    },
+    "Repair Mark": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 6.0
+    },
+    "Dirty": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 10.0
+    },
+    "accuracy": 0.1875,
+    "macro avg": {
+      "precision": 0.0234375,
+      "recall": 0.125,
+      "f1-score": 0.039473684210526314,
+      "support": 64.0
+    },
+    "weighted avg": {
+      "precision": 0.03515625,
+      "recall": 0.1875,
+      "f1-score": 0.05921052631578947,
+      "support": 64.0
+    },
+    "balanced_accuracy": 0.125,
+    "confusion_matrix": [
+      [
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        11,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "texture_only": {
+    "Bad Edge": {
+      "precision": 0.7058823529411765,
+      "recall": 1.0,
+      "f1-score": 0.8275862068965517,
+      "support": 12.0
+    },
+    "Scratch": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 11.0
+    },
+    "Knot Yarn": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 9.0
+    },
+    "Broken Warp": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "Wrong Draw": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "Backfold": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 9.0
+    },
+    "Repair Mark": {
+      "precision": 0.6,
+      "recall": 1.0,
+      "f1-score": 0.75,
+      "support": 6.0
+    },
+    "Dirty": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "accuracy": 0.859375,
+    "macro avg": {
+      "precision": 0.7882352941176471,
+      "recall": 0.875,
+      "f1-score": 0.822198275862069,
+      "support": 64.0
+    },
+    "weighted avg": {
+      "precision": 0.7667279411764706,
+      "recall": 0.859375,
+      "f1-score": 0.8036099137931034,
+      "support": 64.0
+    },
+    "balanced_accuracy": 0.875,
+    "confusion_matrix": [
+      [
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        11,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10
+      ]
+    ]
+  },
+  "mask_crop_diagnostic": {
+    "Bad Edge": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1-score": 0.8571428571428571,
+      "support": 12.0
+    },
+    "Scratch": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5454545454545454,
+      "f1-score": 0.41379310344827586,
+      "support": 11.0
+    },
+    "Knot Yarn": {
+      "precision": 0.1111111111111111,
+      "recall": 0.1111111111111111,
+      "f1-score": 0.1111111111111111,
+      "support": 9.0
+    },
+    "Broken Warp": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 4.0
+    },
+    "Wrong Draw": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "Backfold": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 9.0
+    },
+    "Repair Mark": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 6.0
+    },
+    "Dirty": {
+      "precision": 0.5555555555555556,
+      "recall": 1.0,
+      "f1-score": 0.7142857142857143,
+      "support": 10.0
+    },
+    "accuracy": 0.5,
+    "macro avg": {
+      "precision": 0.34375,
+      "recall": 0.45707070707070707,
+      "f1-score": 0.3870415982484948,
+      "support": 64.0
+    },
+    "weighted avg": {
+      "precision": 0.3472222222222222,
+      "recall": 0.5,
+      "f1-score": 0.405942118226601,
+      "support": 64.0
+    },
+    "balanced_accuracy": 0.45707070707070707,
+    "confusion_matrix": [
+      [
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        8
+      ],
+      [
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10
+      ]
+    ]
+  },
+  "swapped_wrong_draw_broken_warp_sensitivity": {
+    "Bad Edge": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Scratch": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 11.0
+    },
+    "Knot Yarn": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 9.0
+    },
+    "Broken Warp": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 3.0
+    },
+    "Wrong Draw": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 4.0
+    },
+    "Backfold": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 9.0
+    },
+    "Repair Mark": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "Dirty": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "accuracy": 0.890625,
+    "macro avg": {
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1-score": 0.75,
+      "support": 64.0
+    },
+    "weighted avg": {
+      "precision": 0.890625,
+      "recall": 0.890625,
+      "f1-score": 0.890625,
+      "support": 64.0
+    },
+    "balanced_accuracy": 0.75,
+    "confusion_matrix": [
+      [
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        11,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10
+      ]
+    ]
+  },
+  "abstention": {
+    "threshold": 0.9719939231872559,
+    "rule": "Highest coverage with at least 12 examples and >=80% observed development accuracy",
+    "accepted": 64,
+    "coverage": 1.0,
+    "accepted_accuracy": 1.0
+  },
+  "end_to_end_cpu_ms": {
+    "median": 71.38980002491735,
+    "p95": 76.88166997686494
+  },
+  "predictions": [
+    {
+      "sample_id": "T1-D12-032",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T1-D12-032.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T1-D12-032.txt",
+      "provisional_target": "Dirty",
+      "top_candidate": "Dirty",
+      "score": 0.9871511459350586,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T1-D12-035",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T1-D12-035.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T1-D12-035.txt",
+      "provisional_target": "Dirty",
+      "top_candidate": "Dirty",
+      "score": 0.9790943264961243,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T10-D3-001",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T10-D3-001.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T10-D3-001.txt",
+      "provisional_target": "Scratch",
+      "top_candidate": "Scratch",
+      "score": 0.9999555349349976,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T10-D3-020",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T10-D3-020.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T10-D3-020.txt",
+      "provisional_target": "Scratch",
+      "top_candidate": "Scratch",
+      "score": 0.9906084537506104,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T10-D3-021",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T10-D3-021.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T10-D3-021.txt",
+      "provisional_target": "Scratch",
+      "top_candidate": "Scratch",
+      "score": 0.9719939231872559,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T10-D3-031",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T10-D3-031.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T10-D3-031.txt",
+      "provisional_target": "Scratch",
+      "top_candidate": "Scratch",
+      "score": 0.9994506239891052,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T10-D3-036",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T10-D3-036.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T10-D3-036.txt",
+      "provisional_target": "Scratch",
+      "top_candidate": "Scratch",
+      "score": 0.9999861717224121,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T10-D3-038",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T10-D3-038.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T10-D3-038.txt",
+      "provisional_target": "Scratch",
+      "top_candidate": "Scratch",
+      "score": 0.9999673366546631,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T10-D3-039",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T10-D3-039.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T10-D3-039.txt",
+      "provisional_target": "Scratch",
+      "top_candidate": "Scratch",
+      "score": 0.9999884366989136,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T10-D3-044",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T10-D3-044.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T10-D3-044.txt",
+      "provisional_target": "Scratch",
+      "top_candidate": "Scratch",
+      "score": 0.9997695088386536,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T10-D3-045",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T10-D3-045.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T10-D3-045.txt",
+      "provisional_target": "Scratch",
+      "top_candidate": "Scratch",
+      "score": 0.9999417066574097,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T10-D3-052",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T10-D3-052.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T10-D3-052.txt",
+      "provisional_target": "Scratch",
+      "top_candidate": "Scratch",
+      "score": 0.9994933605194092,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T10-D3-059",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T10-D3-059.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T10-D3-059.txt",
+      "provisional_target": "Scratch",
+      "top_candidate": "Scratch",
+      "score": 0.9997325539588928,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T12-D2-005",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T12-D2-005.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T12-D2-005.txt",
+      "provisional_target": "Bad Edge",
+      "top_candidate": "Bad Edge",
+      "score": 0.9997382760047913,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T12-D2-015",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T12-D2-015.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T12-D2-015.txt",
+      "provisional_target": "Bad Edge",
+      "top_candidate": "Bad Edge",
+      "score": 0.9998912811279297,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T12-D2-016",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T12-D2-016.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T12-D2-016.txt",
+      "provisional_target": "Bad Edge",
+      "top_candidate": "Bad Edge",
+      "score": 0.9999254941940308,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T12-D2-027",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T12-D2-027.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T12-D2-027.txt",
+      "provisional_target": "Bad Edge",
+      "top_candidate": "Bad Edge",
+      "score": 0.999504804611206,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T12-D2-029",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T12-D2-029.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T12-D2-029.txt",
+      "provisional_target": "Bad Edge",
+      "top_candidate": "Bad Edge",
+      "score": 0.9993738532066345,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T12-D2-036",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T12-D2-036.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T12-D2-036.txt",
+      "provisional_target": "Bad Edge",
+      "top_candidate": "Bad Edge",
+      "score": 0.9996298551559448,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T12-D2-037",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T12-D2-037.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T12-D2-037.txt",
+      "provisional_target": "Bad Edge",
+      "top_candidate": "Bad Edge",
+      "score": 0.9998708963394165,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T12-D2-039",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T12-D2-039.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T12-D2-039.txt",
+      "provisional_target": "Bad Edge",
+      "top_candidate": "Bad Edge",
+      "score": 0.9999910593032837,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T14-D9-016",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T14-D9-016.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T14-D9-016.txt",
+      "provisional_target": "Backfold",
+      "top_candidate": "Backfold",
+      "score": 0.999713122844696,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T14-D9-017",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T14-D9-017.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T14-D9-017.txt",
+      "provisional_target": "Backfold",
+      "top_candidate": "Backfold",
+      "score": 0.9998692274093628,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T14-D9-018",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T14-D9-018.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T14-D9-018.txt",
+      "provisional_target": "Backfold",
+      "top_candidate": "Backfold",
+      "score": 0.9998730421066284,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T14-D9-028",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T14-D9-028.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T14-D9-028.txt",
+      "provisional_target": "Backfold",
+      "top_candidate": "Backfold",
+      "score": 0.99996018409729,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T14-D9-040",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T14-D9-040.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T14-D9-040.txt",
+      "provisional_target": "Backfold",
+      "top_candidate": "Backfold",
+      "score": 0.9998051524162292,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T14-D9-042",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T14-D9-042.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T14-D9-042.txt",
+      "provisional_target": "Backfold",
+      "top_candidate": "Backfold",
+      "score": 0.9997401833534241,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T14-D9-045",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T14-D9-045.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T14-D9-045.txt",
+      "provisional_target": "Backfold",
+      "top_candidate": "Backfold",
+      "score": 0.9999152421951294,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T14-D9-048",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T14-D9-048.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T14-D9-048.txt",
+      "provisional_target": "Backfold",
+      "top_candidate": "Backfold",
+      "score": 0.999951958656311,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T14-D9-057",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T14-D9-057.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T14-D9-057.txt",
+      "provisional_target": "Backfold",
+      "top_candidate": "Backfold",
+      "score": 0.9999799728393555,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T15-D6-008",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T15-D6-008.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T15-D6-008.txt",
+      "provisional_target": "Wrong Draw",
+      "top_candidate": "Wrong Draw",
+      "score": 0.9992824196815491,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T15-D6-013",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T15-D6-013.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T15-D6-013.txt",
+      "provisional_target": "Wrong Draw",
+      "top_candidate": "Wrong Draw",
+      "score": 0.9997498393058777,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T15-D6-021",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T15-D6-021.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T15-D6-021.txt",
+      "provisional_target": "Wrong Draw",
+      "top_candidate": "Wrong Draw",
+      "score": 0.9992029070854187,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T16-D5-001",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T16-D5-001.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T16-D5-001.txt",
+      "provisional_target": "Broken Warp",
+      "top_candidate": "Broken Warp",
+      "score": 0.9940314888954163,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T16-D5-018",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T16-D5-018.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T16-D5-018.txt",
+      "provisional_target": "Broken Warp",
+      "top_candidate": "Broken Warp",
+      "score": 0.9853991270065308,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T16-D5-024",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T16-D5-024.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T16-D5-024.txt",
+      "provisional_target": "Broken Warp",
+      "top_candidate": "Broken Warp",
+      "score": 0.9734662771224976,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T16-D5-027",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T16-D5-027.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T16-D5-027.txt",
+      "provisional_target": "Broken Warp",
+      "top_candidate": "Broken Warp",
+      "score": 0.9821601510047913,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T2-D12-005",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T2-D12-005.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T2-D12-005.txt",
+      "provisional_target": "Dirty",
+      "top_candidate": "Dirty",
+      "score": 0.9991896748542786,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T2-D12-021",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T2-D12-021.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T2-D12-021.txt",
+      "provisional_target": "Dirty",
+      "top_candidate": "Dirty",
+      "score": 0.9993139505386353,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T2-D12-023",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T2-D12-023.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T2-D12-023.txt",
+      "provisional_target": "Dirty",
+      "top_candidate": "Dirty",
+      "score": 0.9996837377548218,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T2-D12-031",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T2-D12-031.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T2-D12-031.txt",
+      "provisional_target": "Dirty",
+      "top_candidate": "Dirty",
+      "score": 0.998630940914154,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T2-D12-035",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T2-D12-035.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T2-D12-035.txt",
+      "provisional_target": "Dirty",
+      "top_candidate": "Dirty",
+      "score": 0.9999709129333496,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T2-D12-040",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T2-D12-040.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T2-D12-040.txt",
+      "provisional_target": "Dirty",
+      "top_candidate": "Dirty",
+      "score": 0.999987006187439,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T2-D12-043",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T2-D12-043.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T2-D12-043.txt",
+      "provisional_target": "Dirty",
+      "top_candidate": "Dirty",
+      "score": 0.999976396560669,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T2-D12-047",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T2-D12-047.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T2-D12-047.txt",
+      "provisional_target": "Dirty",
+      "top_candidate": "Dirty",
+      "score": 0.9996854066848755,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T7-D2-006",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T7-D2-006.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T7-D2-006.txt",
+      "provisional_target": "Bad Edge",
+      "top_candidate": "Bad Edge",
+      "score": 0.9998600482940674,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T7-D2-008",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T7-D2-008.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T7-D2-008.txt",
+      "provisional_target": "Bad Edge",
+      "top_candidate": "Bad Edge",
+      "score": 0.9997934699058533,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T7-D2-017",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T7-D2-017.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T7-D2-017.txt",
+      "provisional_target": "Bad Edge",
+      "top_candidate": "Bad Edge",
+      "score": 0.9997766613960266,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T7-D2-032",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T7-D2-032.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T7-D2-032.txt",
+      "provisional_target": "Bad Edge",
+      "top_candidate": "Bad Edge",
+      "score": 0.993739128112793,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T7-D4-002",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T7-D4-002.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T7-D4-002.txt",
+      "provisional_target": "Knot Yarn",
+      "top_candidate": "Knot Yarn",
+      "score": 0.9979668259620667,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T7-D4-005",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T7-D4-005.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T7-D4-005.txt",
+      "provisional_target": "Knot Yarn",
+      "top_candidate": "Knot Yarn",
+      "score": 0.9974188804626465,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T7-D4-007",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T7-D4-007.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T7-D4-007.txt",
+      "provisional_target": "Knot Yarn",
+      "top_candidate": "Knot Yarn",
+      "score": 0.9976740479469299,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T7-D4-010",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T7-D4-010.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T7-D4-010.txt",
+      "provisional_target": "Knot Yarn",
+      "top_candidate": "Knot Yarn",
+      "score": 0.9976041913032532,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T7-D4-016",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T7-D4-016.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T7-D4-016.txt",
+      "provisional_target": "Knot Yarn",
+      "top_candidate": "Knot Yarn",
+      "score": 0.9938299059867859,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T9-D10-003",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T9-D10-003.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T9-D10-003.txt",
+      "provisional_target": "Repair Mark",
+      "top_candidate": "Repair Mark",
+      "score": 0.9958083629608154,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T9-D10-015",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T9-D10-015.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T9-D10-015.txt",
+      "provisional_target": "Repair Mark",
+      "top_candidate": "Repair Mark",
+      "score": 0.9968991279602051,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T9-D10-016",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T9-D10-016.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T9-D10-016.txt",
+      "provisional_target": "Repair Mark",
+      "top_candidate": "Repair Mark",
+      "score": 0.9975466132164001,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T9-D10-024",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T9-D10-024.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T9-D10-024.txt",
+      "provisional_target": "Repair Mark",
+      "top_candidate": "Repair Mark",
+      "score": 0.9997804760932922,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T9-D10-029",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T9-D10-029.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T9-D10-029.txt",
+      "provisional_target": "Repair Mark",
+      "top_candidate": "Repair Mark",
+      "score": 0.9979567527770996,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T9-D10-040",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T9-D10-040.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T9-D10-040.txt",
+      "provisional_target": "Repair Mark",
+      "top_candidate": "Repair Mark",
+      "score": 0.9992901086807251,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T9-D4-001",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T9-D4-001.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T9-D4-001.txt",
+      "provisional_target": "Knot Yarn",
+      "top_candidate": "Knot Yarn",
+      "score": 0.9954389929771423,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T9-D4-003",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T9-D4-003.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T9-D4-003.txt",
+      "provisional_target": "Knot Yarn",
+      "top_candidate": "Knot Yarn",
+      "score": 0.9990653395652771,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T9-D4-009",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T9-D4-009.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T9-D4-009.txt",
+      "provisional_target": "Knot Yarn",
+      "top_candidate": "Knot Yarn",
+      "score": 0.9983079433441162,
+      "status": "CLASSIFIED"
+    },
+    {
+      "sample_id": "T9-D4-019",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T9-D4-019.jpg",
+      "caption_path": "dataset/raw/LangFabric/LangFabric/defect/T9-D4-019.txt",
+      "provisional_target": "Knot Yarn",
+      "top_candidate": "Knot Yarn",
+      "score": 0.9997710585594177,
+      "status": "CLASSIFIED"
+    }
+  ]
+}

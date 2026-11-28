@@ -1,0 +1,7 @@
+model,run_kind,seconds_as_recorded,epoch_count,training_or_reference_images,validation_images_if_recorded
+Custom CNN,supervised,423.3751769000082,3,4491,955
+Binary ResNet18,supervised,314.1443381999852,3,4491,955
+Multiclass ResNet18,supervised,40.202944300021045,60,241,64
+Standard PatchCore,normal-only fitting,179.53922720026458,,4073,
+PaDiM,normal-only fitting,181.32874660100788,,4073,
+Enhanced PatchCore,normal-only fitting,175.4747206000029,,4073,

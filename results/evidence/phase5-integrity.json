@@ -1,0 +1,21 @@
+{
+  "raw_paths": 13358,
+  "missing": [],
+  "extra": [],
+  "raw_metadata_newer_than_last_checksum": [],
+  "prior_full_sha256": "results/evidence/phase3-checksums.json",
+  "raw_bytes_rehashed": false,
+  "charter_sha256": "edf68583ca545a72862b54f9650e0e4a30abd20df4f59bad6bd4cc2d77d231e4",
+  "charter_matches": true,
+  "development_manifests_match": {
+    "dataset/manifests/train.csv": true,
+    "dataset/manifests/validation.csv": true
+  },
+  "frozen_artifacts_match": {
+    "cnn": true,
+    "resnet18": true,
+    "patchcore": true,
+    "padim": true
+  },
+  "held_out_image_contents_accessed": false
+}

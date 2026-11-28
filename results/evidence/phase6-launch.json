@@ -1,0 +1,13 @@
+{
+    "url":  "http://localhost:8501",
+    "health":  "ok",
+    "model":  "ResNet18",
+    "sample":  "T1-D0-005",
+    "decision":  "PASS",
+    "label":  "normal",
+    "score":  0.0628,
+    "threshold":  0.3253,
+    "inference_ms":  57.2,
+    "browser_upload_tested":  false,
+    "browser_download_tested":  false
+}

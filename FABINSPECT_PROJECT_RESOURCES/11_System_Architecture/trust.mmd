@@ -1,0 +1,12 @@
+flowchart TD
+    n0["Untrusted upload/browser input"]
+    n1["Loopback HTTP: content limits and authentication"]
+    n2["Server-authorised user/role and ownership"]
+    n3["Trusted checkpoint artifacts and model registry"]
+    n4["SQLite and protected stored result files"]
+    n5["Authorised artifact route returns allowed file"]
+    n0 --> n1
+    n1 --> n2
+    n3 --> n2
+    n2 --> n4
+    n4 --> n5

@@ -1,0 +1,34 @@
+test_augmentation_training_only (test_phase2_data.PartitionTests.test_augmentation_training_only) ... ok
+test_full_inventory_labels_and_partitions (test_phase2_data.PartitionTests.test_full_inventory_labels_and_partitions) ... ok
+test_grouping_keeps_exact_visual_and_tile_links (test_phase2_data.PartitionTests.test_grouping_keeps_exact_visual_and_tile_links) ... ok
+test_manifest_rejects_wrong_folder_label (test_phase2_data.PartitionTests.test_manifest_rejects_wrong_folder_label) ... ok
+test_missing_and_corrupt_images (test_phase2_data.PartitionTests.test_missing_and_corrupt_images) ... ok
+test_normal_only_reference (test_phase2_data.PartitionTests.test_normal_only_reference) ... ok
+test_reproducible_assignment (test_phase2_data.PartitionTests.test_reproducible_assignment) ... ok
+test_tensor_batch_labels_and_preservation (test_phase2_data.PartitionTests.test_tensor_batch_labels_and_preservation) ... ok
+test_weights_and_weighted_sampler (test_phase2_data.PartitionTests.test_weights_and_weighted_sampler) ... ok
+test_both_trained_checkpoints_and_prediction (test_phase3_supervised.SupervisedTests.test_both_trained_checkpoints_and_prediction) ... ok
+test_checkpoint_roundtrip_and_corrupt_image (test_phase3_supervised.SupervisedTests.test_checkpoint_roundtrip_and_corrupt_image) ... ok
+test_development_read_isolation_and_validation_preprocessing (test_phase3_supervised.SupervisedTests.test_development_read_isolation_and_validation_preprocessing) ... ok
+test_metrics_and_validation_threshold (test_phase3_supervised.SupervisedTests.test_metrics_and_validation_threshold) ... ok
+test_models_forward_loss_and_backward (test_phase3_supervised.SupervisedTests.test_models_forward_loss_and_backward) ... ok
+test_training_smoke_updates_parameters (test_phase3_supervised.SupervisedTests.test_training_smoke_updates_parameters) ... First training batch: 0.01s, projected epoch 0.0s
+ok
+test_artifact_save_and_reload_without_fitting (test_phase4_anomaly.AnomalyTests.test_artifact_save_and_reload_without_fitting) ... ok
+test_coreset_and_chunked_nearest_neighbour_oracle (test_phase4_anomaly.AnomalyTests.test_coreset_and_chunked_nearest_neighbour_oracle) ... ok
+test_fit_constructs_both_finite_references (test_phase4_anomaly.AnomalyTests.test_fit_constructs_both_finite_references) ... Reference batch 1/1: 0.02s elapsed, 0.0s projected
+ok
+test_fitted_artifacts_inference_and_heatmap_geometry (test_phase4_anomaly.AnomalyTests.test_fitted_artifacts_inference_and_heatmap_geometry) ... ok
+test_gaussian_regularisation_and_mahalanobis_oracle (test_phase4_anomaly.AnomalyTests.test_gaussian_regularisation_and_mahalanobis_oracle) ... ok
+test_only_normal_reference_and_development_manifest_access (test_phase4_anomaly.AnomalyTests.test_only_normal_reference_and_development_manifest_access) ... ok
+test_spatial_backbone_and_embeddings (test_phase4_anomaly.AnomalyTests.test_spatial_backbone_and_embeddings) ... ok
+test_corrupted (test_verify_dataset.DatasetVerificationTests.test_corrupted) ... ok
+test_duplicates (test_verify_dataset.DatasetVerificationTests.test_duplicates) ... ok
+test_mask_dimensions (test_verify_dataset.DatasetVerificationTests.test_mask_dimensions) ... ok
+test_missing_annotations (test_verify_dataset.DatasetVerificationTests.test_missing_annotations) ... ok
+test_valid_pair (test_verify_dataset.DatasetVerificationTests.test_valid_pair) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 22.164s
+
+OK

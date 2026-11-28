@@ -1,0 +1,11 @@
+sequenceDiagram
+    participant N0 as Browser
+    participant N1 as FastAPI auth
+    participant N2 as SQLite
+    N0->>N1: POST login with user credentials
+    N1->>N2: Read account and upsert session digest
+    N2->>N1: Transaction committed
+    N1->>N0: Issue opaque access token
+    N0->>N1: Protected request with bearer token
+    N1->>N2: Verify digest, expiry and active user
+    N1->>N0: Scoped response or denial

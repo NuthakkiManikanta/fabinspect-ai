@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "split_fractions": [0.70, 0.15, 0.15],
+  "transform": {
+    "size": [224, 224],
+    "mean": [0.485, 0.456, 0.406],
+    "std": [0.229, 0.224, 0.225],
+    "horizontal_flip_probability": 0.5,
+    "brightness_jitter": 0.1
+  },
+  "supervised_balance": "class_weighted_loss",
+  "development_only": true
+}

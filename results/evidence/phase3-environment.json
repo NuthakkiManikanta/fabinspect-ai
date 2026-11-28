@@ -1,0 +1,20 @@
+{
+  "python": "3.13.0",
+  "pip": "24.2",
+  "packages": {
+    "Pillow": "11.3.0",
+    "torch": "2.11.0+cpu",
+    "torchvision": "0.26.0+cpu",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  },
+  "cuda_build": null,
+  "cuda_available": false,
+  "cpu_smoke": [
+    1.0,
+    1.0
+  ],
+  "pretrained_url": "https://download.pytorch.org/models/resnet18-f37072fd.pth"
+}

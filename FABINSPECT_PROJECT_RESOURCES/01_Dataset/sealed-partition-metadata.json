@@ -1,0 +1,28 @@
+{
+  "manifest_reference": "dataset/manifests/test.csv",
+  "rows": 938,
+  "labels": {
+    "defective": 90,
+    "normal": 848
+  },
+  "texture_counts": {
+    "T1": 103,
+    "T10": 61,
+    "T11": 46,
+    "T12": 64,
+    "T13": 46,
+    "T14": 54,
+    "T15": 49,
+    "T16": 54,
+    "T2": 98,
+    "T3": 82,
+    "T5": 53,
+    "T6": 47,
+    "T7": 64,
+    "T8": 37,
+    "T9": 49,
+    "T4": 31
+  },
+  "sha256": "ffe689324f809f8bbbdbf73600bd223f1a6b4766ecba96951a30b98750b1fcc0",
+  "contents_accessed": false
+}

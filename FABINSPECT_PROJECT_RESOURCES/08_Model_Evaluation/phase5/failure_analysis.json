@@ -1,0 +1,627 @@
+{
+  "caption_reported_extent": {
+    "cnn": {
+      "tiny": {
+        "count": 9,
+        "missed": 2
+      },
+      "small": {
+        "count": 44,
+        "missed": 17
+      },
+      "medium": {
+        "count": 17,
+        "missed": 3
+      },
+      "large": {
+        "count": 12,
+        "missed": 0
+      },
+      "unparsed": {
+        "count": 0,
+        "missed": 0
+      }
+    },
+    "resnet18": {
+      "tiny": {
+        "count": 9,
+        "missed": 2
+      },
+      "small": {
+        "count": 44,
+        "missed": 1
+      },
+      "medium": {
+        "count": 17,
+        "missed": 0
+      },
+      "large": {
+        "count": 12,
+        "missed": 0
+      },
+      "unparsed": {
+        "count": 0,
+        "missed": 0
+      }
+    },
+    "patchcore": {
+      "tiny": {
+        "count": 9,
+        "missed": 9
+      },
+      "small": {
+        "count": 44,
+        "missed": 12
+      },
+      "medium": {
+        "count": 17,
+        "missed": 4
+      },
+      "large": {
+        "count": 12,
+        "missed": 0
+      },
+      "unparsed": {
+        "count": 0,
+        "missed": 0
+      }
+    },
+    "padim": {
+      "tiny": {
+        "count": 9,
+        "missed": 4
+      },
+      "small": {
+        "count": 44,
+        "missed": 10
+      },
+      "medium": {
+        "count": 17,
+        "missed": 6
+      },
+      "large": {
+        "count": 12,
+        "missed": 0
+      },
+      "unparsed": {
+        "count": 0,
+        "missed": 0
+      }
+    }
+  },
+  "border_probe": {
+    "patchcore": {
+      "pairs": [
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-005",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-007",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          }
+        },
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-018",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-012",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          }
+        },
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-059",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-054",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          }
+        },
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-061",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-058",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          }
+        },
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-107",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-067",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          }
+        },
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-116",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-086",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          }
+        },
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-170",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-101",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          }
+        },
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-178",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-108",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          }
+        },
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-194",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-113",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          }
+        },
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-225",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-135",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          }
+        },
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-236",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-161",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          }
+        },
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-246",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-172",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          }
+        },
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-255",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-182",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          }
+        },
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-259",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-186",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          }
+        },
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-263",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-189",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          }
+        },
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-266",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-196",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          }
+        }
+      ],
+      "pair_count": 16,
+      "false_positive_border_peaks": 16,
+      "true_negative_border_peaks": 16
+    },
+    "padim": {
+      "pairs": [
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-005",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-058",
+            "texture": "T1",
+            "peak_on_outer_band": false
+          }
+        },
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-007",
+            "texture": "T1",
+            "peak_on_outer_band": false
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-161",
+            "texture": "T1",
+            "peak_on_outer_band": false
+          }
+        },
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-012",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-186",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          }
+        },
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-018",
+            "texture": "T1",
+            "peak_on_outer_band": false
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-219",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          }
+        },
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-054",
+            "texture": "T1",
+            "peak_on_outer_band": false
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-225",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          }
+        },
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-059",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-234",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          }
+        },
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-061",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-254",
+            "texture": "T1",
+            "peak_on_outer_band": false
+          }
+        },
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-067",
+            "texture": "T1",
+            "peak_on_outer_band": false
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-261",
+            "texture": "T1",
+            "peak_on_outer_band": false
+          }
+        },
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-086",
+            "texture": "T1",
+            "peak_on_outer_band": false
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-422",
+            "texture": "T1",
+            "peak_on_outer_band": true
+          }
+        },
+        {
+          "false_positive": {
+            "sample_id": "T1-D0-101",
+            "texture": "T1",
+            "peak_on_outer_band": false
+          },
+          "true_negative": {
+            "sample_id": "T1-D0-467",
+            "texture": "T1",
+            "peak_on_outer_band": false
+          }
+        }
+      ],
+      "pair_count": 10,
+      "false_positive_border_peaks": 4,
+      "true_negative_border_peaks": 5
+    }
+  },
+  "localisation": [
+    {
+      "sample_id": "T1-D0-058",
+      "label": 0,
+      "model": "patchcore",
+      "checkpoint": "patchcore_baseline.pth",
+      "raw_anomaly_score": 1.9742597341537476,
+      "decision_threshold": 2.28940486907959,
+      "predicted_class": "normal",
+      "candidate_regions": [],
+      "inference_seconds": 0.06875320000108331
+    },
+    {
+      "sample_id": "T1-D0-058",
+      "label": 0,
+      "model": "padim",
+      "checkpoint": "padim_baseline.pth",
+      "raw_anomaly_score": 8.158079147338867,
+      "decision_threshold": 8.600720882415771,
+      "predicted_class": "normal",
+      "candidate_regions": [],
+      "inference_seconds": 0.06406740000238642
+    },
+    {
+      "sample_id": "T1-D0-005",
+      "label": 0,
+      "model": "patchcore",
+      "checkpoint": "patchcore_baseline.pth",
+      "raw_anomaly_score": 2.403170108795166,
+      "decision_threshold": 2.28940486907959,
+      "predicted_class": "defective",
+      "candidate_regions": [
+        {
+          "xyxy": [
+            940,
+            0,
+            1023,
+            154
+          ],
+          "pixels": 8368
+        },
+        {
+          "xyxy": [
+            986,
+            179,
+            1023,
+            386
+          ],
+          "pixels": 6206
+        },
+        {
+          "xyxy": [
+            0,
+            936,
+            52,
+            1023
+          ],
+          "pixels": 4063
+        },
+        {
+          "xyxy": [
+            981,
+            989,
+            1023,
+            1023
+          ],
+          "pixels": 1281
+        },
+        {
+          "xyxy": [
+            0,
+            0,
+            36,
+            31
+          ],
+          "pixels": 1054
+        }
+      ],
+      "inference_seconds": 0.07168019999517128
+    },
+    {
+      "sample_id": "T1-D0-005",
+      "label": 0,
+      "model": "padim",
+      "checkpoint": "padim_baseline.pth",
+      "raw_anomaly_score": 11.695981979370117,
+      "decision_threshold": 8.600720882415771,
+      "predicted_class": "defective",
+      "candidate_regions": [
+        {
+          "xyxy": [
+            877,
+            202,
+            1023,
+            392
+          ],
+          "pixels": 17261
+        },
+        {
+          "xyxy": [
+            151,
+            0,
+            200,
+            41
+          ],
+          "pixels": 1662
+        },
+        {
+          "xyxy": [
+            989,
+            0,
+            1023,
+            31
+          ],
+          "pixels": 1030
+        },
+        {
+          "xyxy": [
+            407,
+            779,
+            433,
+            822
+          ],
+          "pixels": 907
+        },
+        {
+          "xyxy": [
+            643,
+            701,
+            656,
+            712
+          ],
+          "pixels": 112
+        }
+      ],
+      "inference_seconds": 0.06119360000593588
+    },
+    {
+      "sample_id": "T1-D12-032",
+      "label": 1,
+      "model": "patchcore",
+      "checkpoint": "patchcore_baseline.pth",
+      "raw_anomaly_score": 2.1201016902923584,
+      "decision_threshold": 2.28940486907959,
+      "predicted_class": "normal",
+      "candidate_regions": [],
+      "inference_seconds": 0.0627978999982588
+    },
+    {
+      "sample_id": "T1-D12-032",
+      "label": 1,
+      "model": "padim",
+      "checkpoint": "padim_baseline.pth",
+      "raw_anomaly_score": 9.111506462097168,
+      "decision_threshold": 8.600720882415771,
+      "predicted_class": "defective",
+      "candidate_regions": [
+        {
+          "xyxy": [
+            474,
+            377,
+            545,
+            503
+          ],
+          "pixels": 5815
+        },
+        {
+          "xyxy": [
+            497,
+            506,
+            561,
+            621
+          ],
+          "pixels": 3910
+        },
+        {
+          "xyxy": [
+            984,
+            82,
+            1023,
+            170
+          ],
+          "pixels": 2836
+        },
+        {
+          "xyxy": [
+            0,
+            0,
+            61,
+            68
+          ],
+          "pixels": 2787
+        },
+        {
+          "xyxy": [
+            384,
+            258,
+            431,
+            296
+          ],
+          "pixels": 1283
+        }
+      ],
+      "inference_seconds": 0.06590990000404418
+    }
+  ],
+  "border_rule": "Raw map maxima in the outer 10% of grid, paired by texture. Convenience sample."
+}

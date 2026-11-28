@@ -1,0 +1,123 @@
+{
+  "always_normal": {
+    "accuracy": 0.9141361256544502,
+    "balanced_accuracy": 0.5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "specificity": 1.0,
+    "auroc": 0.5,
+    "average_precision": 0.08586387434554973,
+    "confusion_matrix": [
+      [
+        873,
+        0
+      ],
+      [
+        82,
+        0
+      ]
+    ],
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 1.0,
+    "ece_10": 0.08586387434554973
+  },
+  "demonstrations": [
+    {
+      "sample_id": "T1-D0-005",
+      "image_path": "dataset/raw/LangFabric/LangFabric/normal/T1-D0-005.jpg",
+      "actual_class": "normal",
+      "normal_probability": 0.9807086288928986,
+      "defective_probability": 0.01929137110710144,
+      "predicted_class": "normal",
+      "decision_threshold": 0.04941413551568985,
+      "inference_seconds": 0.03180719999363646,
+      "model": "cnn",
+      "checkpoint": "cnn_best.pth"
+    },
+    {
+      "sample_id": "T1-D2-008",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T1-D2-008.jpg",
+      "actual_class": "defective",
+      "normal_probability": 0.8685974925756454,
+      "defective_probability": 0.13140250742435455,
+      "predicted_class": "defective",
+      "decision_threshold": 0.04941413551568985,
+      "inference_seconds": 0.024331499997060746,
+      "model": "cnn",
+      "checkpoint": "cnn_best.pth"
+    },
+    {
+      "sample_id": "T1-D0-161",
+      "image_path": "dataset/raw/LangFabric/LangFabric/normal/T1-D0-161.jpg",
+      "actual_class": "normal",
+      "normal_probability": 0.9232780560851097,
+      "defective_probability": 0.07672194391489029,
+      "predicted_class": "defective",
+      "decision_threshold": 0.04941413551568985,
+      "inference_seconds": 0.025071300042327493,
+      "model": "cnn",
+      "checkpoint": "cnn_best.pth"
+    },
+    {
+      "sample_id": "T1-D12-032",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T1-D12-032.jpg",
+      "actual_class": "defective",
+      "normal_probability": 0.9849195256829262,
+      "defective_probability": 0.015080474317073822,
+      "predicted_class": "normal",
+      "decision_threshold": 0.04941413551568985,
+      "inference_seconds": 0.026459000015165657,
+      "model": "cnn",
+      "checkpoint": "cnn_best.pth"
+    },
+    {
+      "sample_id": "T1-D0-005",
+      "image_path": "dataset/raw/LangFabric/LangFabric/normal/T1-D0-005.jpg",
+      "actual_class": "normal",
+      "normal_probability": 0.93716861307621,
+      "defective_probability": 0.06283138692378998,
+      "predicted_class": "normal",
+      "decision_threshold": 0.32531997561454773,
+      "inference_seconds": 0.07427919999463484,
+      "model": "resnet18",
+      "checkpoint": "resnet18_best.pth"
+    },
+    {
+      "sample_id": "T1-D12-032",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T1-D12-032.jpg",
+      "actual_class": "defective",
+      "normal_probability": 0.6472659111022949,
+      "defective_probability": 0.3527340888977051,
+      "predicted_class": "defective",
+      "decision_threshold": 0.32531997561454773,
+      "inference_seconds": 0.07501190004404634,
+      "model": "resnet18",
+      "checkpoint": "resnet18_best.pth"
+    },
+    {
+      "sample_id": "T1-D0-135",
+      "image_path": "dataset/raw/LangFabric/LangFabric/normal/T1-D0-135.jpg",
+      "actual_class": "normal",
+      "normal_probability": 0.574216216802597,
+      "defective_probability": 0.42578378319740295,
+      "predicted_class": "defective",
+      "decision_threshold": 0.32531997561454773,
+      "inference_seconds": 0.075953199993819,
+      "model": "resnet18",
+      "checkpoint": "resnet18_best.pth"
+    },
+    {
+      "sample_id": "T2-D12-005",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T2-D12-005.jpg",
+      "actual_class": "defective",
+      "normal_probability": 0.7297956347465515,
+      "defective_probability": 0.2702043652534485,
+      "predicted_class": "normal",
+      "decision_threshold": 0.32531997561454773,
+      "inference_seconds": 0.07717780000530183,
+      "model": "resnet18",
+      "checkpoint": "resnet18_best.pth"
+    }
+  ]
+}

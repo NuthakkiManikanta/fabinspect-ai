@@ -1,0 +1,14 @@
+flowchart TD
+    n0["Create session with rate and cycles"]
+    n1["Queue validation demo or uploaded fabric images"]
+    n2["Start: persist one item per input and cycle"]
+    n3["Event-driven worker claims next due item"]
+    n4["Run complete inspection and commit result/link together"]
+    n5["React polls counters, virtual conveyor and trend data"]
+    n6["Complete, stop or recover; export persisted history"]
+    n0 --> n1
+    n1 --> n2
+    n2 --> n3
+    n3 --> n4
+    n4 --> n5
+    n5 --> n6

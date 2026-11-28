@@ -1,0 +1,162 @@
+
+> fabinspect-frontend@1.0.0 e2e
+> playwright test
+
+[WebServer] INFO:     Started server process [5176]
+[WebServer] INFO:     Waiting for application startup.
+[WebServer] INFO:     Application startup complete.
+[WebServer] INFO:     Uvicorn running on http://127.0.0.1:8024 (Press CTRL+C to quit)
+[WebServer] INFO:     request_id=d851b0a6-b075-44ae-94bb-eb68acea9db1 method=GET status=200 elapsed_ms=292.6
+[WebServer] (node:17904) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 1 test using 1 worker
+
+(node:23156) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] INFO:     request_id=d5cf3e06-7829-46b4-9aed-50ce3e4182b2 method=POST status=401 elapsed_ms=151.3
+[WebServer] INFO:     request_id=d6023ec1-19fd-4fe1-85b6-80f6c77e0104 method=POST status=200 elapsed_ms=54.3
+[WebServer] INFO:     request_id=703be751-809e-4352-9055-8f4e6a7d3581 method=GET status=200 elapsed_ms=10.3
+[WebServer] INFO:     request_id=2e6b951f-fdd3-4ba7-af92-ab9902a821c2 method=GET status=200 elapsed_ms=23.9
+[WebServer] INFO:     request_id=11cb847f-6541-4660-99d3-c2757dddcca1 method=GET status=200 elapsed_ms=30.8
+[WebServer] INFO:     request_id=46bfc76a-a4d5-4a44-9be1-cdf911a841de method=GET status=200 elapsed_ms=29.6
+[WebServer] INFO:     request_id=eb4ab99a-244b-43b7-b60f-b6cc09be8423 method=GET status=200 elapsed_ms=30.3
+[WebServer] INFO:     request_id=59b3d162-ce2e-47fb-93d5-aeec3224cc62 method=GET status=200 elapsed_ms=5.1
+[WebServer] INFO:     request_id=ed6e8790-f8dc-4b79-ad12-d7be885b2990 method=GET status=200 elapsed_ms=687.0
+[WebServer] INFO:     request_id=c263fc0b-46b9-448e-9583-55d902233bce method=GET status=200 elapsed_ms=465.4
+[WebServer] INFO:     request_id=c675d863-5948-4043-a09f-491d2374da71 method=POST status=201 elapsed_ms=87.3
+[WebServer] INFO:     request_id=3b037f22-eab1-4b87-8a9c-a7d8ca86ca61 method=POST status=201 elapsed_ms=96.9
+[WebServer] INFO:     request_id=734c03ec-792e-4e12-9567-d165c11399ba method=POST status=201 elapsed_ms=114.5
+[WebServer] INFO:     request_id=2d90ea11-08b9-43c3-b091-8c59a646e485 method=POST status=201 elapsed_ms=150.4
+[WebServer] INFO:     request_id=4aca2196-6d9c-49c1-9c2f-80217d5b6167 method=POST status=201 elapsed_ms=377.5
+[WebServer] INFO:     request_id=f4e59416-f75b-4b92-a327-a60e753e5b1b method=GET status=200 elapsed_ms=29.3
+[WebServer] INFO:     request_id=bfbe053f-7947-475d-ad9b-22f162b26dea method=GET status=200 elapsed_ms=43.0
+[WebServer] INFO:     request_id=8e708b77-e419-444a-a8c9-74e0f388aa94 method=POST status=201 elapsed_ms=390.8
+[WebServer] INFO:     request_id=e6f52b40-010d-408e-9ae9-b981c4227202 method=GET status=200 elapsed_ms=22.3
+[WebServer] INFO:     request_id=d20e0cb2-f1e2-42f4-90a4-f1b4c863ce84 method=GET status=200 elapsed_ms=40.6
+[WebServer] INFO:     request_id=f2c5260c-bfff-4aad-abef-ed6d0a81534b method=POST status=201 elapsed_ms=376.5
+[WebServer] INFO:     request_id=fbc4b340-7401-4743-9ad3-d0640b700925 method=GET status=200 elapsed_ms=43.4
+[WebServer] INFO:     request_id=77170574-1027-4c12-a3b9-31613b70dbfe method=GET status=200 elapsed_ms=56.7
+[WebServer] INFO:     request_id=afe135e3-e493-4d74-bb31-2836d9cb0b53 method=POST status=201 elapsed_ms=411.9
+[WebServer] INFO:     request_id=f1f19456-3809-428a-b2de-d118e83078b9 method=GET status=200 elapsed_ms=43.0
+[WebServer] INFO:     request_id=7c57ed8d-d103-4895-b07d-2ea246359557 method=GET status=200 elapsed_ms=58.6
+[WebServer] INFO:     request_id=3bffb642-0144-49b2-94ff-046f8377ea6c method=POST status=201 elapsed_ms=369.7
+[WebServer] INFO:     request_id=8e5fa21c-aa1f-4e72-94e7-eea3daf98bf4 method=GET status=200 elapsed_ms=27.2
+[WebServer] INFO:     request_id=8a9ba4b8-16ae-4907-9cc3-9bf908f66386 method=GET status=200 elapsed_ms=36.8
+[WebServer] INFO:     request_id=ab468d61-61d3-46d1-92b7-719206975266 method=POST status=201 elapsed_ms=512.4
+[WebServer] INFO:     request_id=e08a945c-5682-4726-807f-a64d27bee3d0 method=GET status=200 elapsed_ms=38.5
+[WebServer] INFO:     request_id=69597b97-611c-430a-b1c1-d4b91a0acd62 method=GET status=200 elapsed_ms=46.1
+[WebServer] INFO:     request_id=625a68ac-259c-401c-b46e-2c64b5e7d3e2 method=POST status=201 elapsed_ms=519.8
+[WebServer] INFO:     request_id=74ef7e0a-417b-4bb6-8709-fe5c01013a1a method=GET status=200 elapsed_ms=30.3
+[WebServer] INFO:     request_id=d3f615c3-58a3-477c-a3bb-0ce945e1cc15 method=GET status=200 elapsed_ms=39.5
+[WebServer] INFO:     request_id=b86aa999-9464-462d-8681-ceff05cc039d method=POST status=201 elapsed_ms=371.1
+[WebServer] INFO:     request_id=6688ae1e-b74f-4afa-af28-b603eb1cc334 method=GET status=200 elapsed_ms=19.7
+[WebServer] INFO:     request_id=528d8297-e657-4897-be1c-047d3745c299 method=GET status=200 elapsed_ms=37.3
+[WebServer] Inspection failed for model enhanced_patchcore
+[WebServer] Traceback (most recent call last):
+[WebServer]   File "C:/Users/[local-user]\Documents\fabinspect-ai\ai_engine\inference\inspection.py", line 53, in decode_image
+[WebServer]     with Image.open(BytesIO(data), formats=("JPEG", "PNG")) as image:
+[WebServer]          ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]   File "C:/Users/[local-user]\Documents\fabinspect-ai\.venv\Lib\site-packages\PIL\Image.py", line 3730, in open
+[WebServer]     raise UnidentifiedImageError(msg)
+[WebServer] PIL.UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x00000174E04736A0>
+[WebServer] 
+[WebServer] The above exception was the direct cause of the following exception:
+[WebServer] 
+[WebServer] Traceback (most recent call last):
+[WebServer]   File "C:/Users/[local-user]\Documents\fabinspect-ai\ai_engine\inference\inspection.py", line 71, in inspect_fabric
+[WebServer]     preview = decode_image(data)
+[WebServer]   File "C:/Users/[local-user]\Documents\fabinspect-ai\ai_engine\inference\inspection.py", line 62, in decode_image
+[WebServer]     raise ValueError("The file could not be decoded as a complete JPEG or PNG.") from error
+[WebServer] ValueError: The file could not be decoded as a complete JPEG or PNG.
+[WebServer] INFO:     request_id=fe2ac7b0-3526-41bc-95e1-93b5dfee09a5 method=POST status=201 elapsed_ms=13.2
+[WebServer] INFO:     request_id=4dc9e221-d472-4ee2-9c7b-663b6b580f2e method=GET status=200 elapsed_ms=5.3
+[WebServer] INFO:     request_id=c33d8c1b-81e8-4ab9-b400-0624c352a485 method=GET status=200 elapsed_ms=11.5
+[WebServer] Inspection failed for model resnet18
+[WebServer] Traceback (most recent call last):
+[WebServer]   File "C:/Users/[local-user]\Documents\fabinspect-ai\ai_engine\inference\inspection.py", line 53, in decode_image
+[WebServer]     with Image.open(BytesIO(data), formats=("JPEG", "PNG")) as image:
+[WebServer]          ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[WebServer]   File "C:/Users/[local-user]\Documents\fabinspect-ai\.venv\Lib\site-packages\PIL\Image.py", line 3730, in open
+[WebServer]     raise UnidentifiedImageError(msg)
+[WebServer] PIL.UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x00000174E0470E00>
+[WebServer] 
+[WebServer] The above exception was the direct cause of the following exception:
+[WebServer] 
+[WebServer] Traceback (most recent call last):
+[WebServer]   File "C:/Users/[local-user]\Documents\fabinspect-ai\ai_engine\inference\inspection.py", line 71, in inspect_fabric
+[WebServer]     preview = decode_image(data)
+[WebServer]   File "C:/Users/[local-user]\Documents\fabinspect-ai\ai_engine\inference\inspection.py", line 62, in decode_image
+[WebServer]     raise ValueError("The file could not be decoded as a complete JPEG or PNG.") from error
+[WebServer] ValueError: The file could not be decoded as a complete JPEG or PNG.
+[WebServer] INFO:     request_id=21f802eb-ded3-44a5-a2a5-ed5543b84e2d method=POST status=201 elapsed_ms=274.0
+[WebServer] INFO:     request_id=e5de3dc2-2994-468b-a28f-2930dd1d74a4 method=GET status=200 elapsed_ms=8.6
+[WebServer] INFO:     request_id=112ceb6d-c556-4f50-b365-da589aae5325 method=GET status=200 elapsed_ms=11.8
+[WebServer] INFO:     request_id=a7c8332e-2f1d-4336-bf08-e947cf5428e6 method=GET status=200 elapsed_ms=19.4
+[WebServer] INFO:     request_id=feea76cf-f838-47cb-b2ad-cbe42cdeec3f method=GET status=200 elapsed_ms=4.3
+[WebServer] INFO:     request_id=44a56e8d-15ea-4ae2-a7ec-4afa7edc9695 method=GET status=200 elapsed_ms=6.3
+[WebServer] INFO:     request_id=2bef2aba-b54e-405a-a7f6-af3c1ab22c2b method=GET status=200 elapsed_ms=11.0
+[WebServer] INFO:     request_id=a5ed11c7-2317-4b7e-b9c1-cbc8e3e9bd0e method=GET status=200 elapsed_ms=5.4
+[WebServer] INFO:     request_id=0a90be79-5779-44a6-9713-c2ffc783d1e6 method=GET status=200 elapsed_ms=11.5
+[WebServer] INFO:     request_id=3e7dfb13-023a-46c0-b6ad-d7b28c8ee071 method=GET status=200 elapsed_ms=11.0
+[WebServer] INFO:     request_id=586456eb-47c0-4693-88be-79ff0cff59b6 method=GET status=200 elapsed_ms=22.9
+[WebServer] INFO:     request_id=303d9f92-00a3-4d9d-ac9a-151a88ce98a9 method=GET status=200 elapsed_ms=27.4
+[WebServer] INFO:     request_id=cc00af4e-12ad-4cbc-87e9-52107915a34c method=GET status=200 elapsed_ms=25.5
+[WebServer] INFO:     request_id=5ba8495a-3568-4cb5-b32b-4a0db8bd4554 method=GET status=200 elapsed_ms=43.4
+[WebServer] INFO:     request_id=86fa476e-56f6-4697-bd26-c0eb0b22079a method=GET status=200 elapsed_ms=30.6
+[WebServer] INFO:     request_id=0adf3266-4d6f-4e7a-a45a-0f83796791a8 method=GET status=200 elapsed_ms=6.4
+[WebServer] INFO:     request_id=04523857-0743-4f60-b3e3-d30745d3041d method=GET status=200 elapsed_ms=16.3
+[WebServer] INFO:     request_id=2a1e766b-eaee-422a-9cc9-1b535661ab33 method=GET status=200 elapsed_ms=17.8
+[WebServer] INFO:     request_id=b39123a0-e8c1-499e-b43c-2b2f9a604907 method=GET status=200 elapsed_ms=15.2
+[WebServer] INFO:     request_id=ac037d30-4f61-492a-9c7f-2ba4dd687250 method=GET status=200 elapsed_ms=39.8
+[WebServer] INFO:     request_id=ff5e96f3-da06-46fd-9794-6d915e2f9d97 method=GET status=200 elapsed_ms=4.5
+[WebServer] INFO:     request_id=f8863880-8585-4a43-b039-08202fe5e831 method=GET status=200 elapsed_ms=10.4
+[WebServer] INFO:     request_id=c6ce5c20-eee6-485e-832b-287d8af04d97 method=GET status=200 elapsed_ms=10.5
+[WebServer] INFO:     request_id=dbf5603c-266d-45af-9409-54d875775a42 method=GET status=200 elapsed_ms=18.8
+[WebServer] INFO:     request_id=c5f22e8e-070b-49b9-823b-5f74f33bc2d6 method=GET status=200 elapsed_ms=8.9
+[WebServer] INFO:     request_id=0b4f0776-6f19-45c2-a749-1a59c7be8049 method=GET status=200 elapsed_ms=5.4
+[WebServer] INFO:     request_id=37c54bab-5714-4a5e-a5b8-fad0a6d2d68d method=GET status=200 elapsed_ms=13.1
+[WebServer] INFO:     request_id=230e8dd7-4337-46c8-831e-e207e3517f50 method=GET status=200 elapsed_ms=19.7
+[WebServer] INFO:     request_id=321bfc53-a7ff-4f94-bbcc-6a5e4f06e9af method=GET status=200 elapsed_ms=21.7
+[WebServer] INFO:     request_id=5d767183-691b-4dcc-9c5a-e5dd89841aec method=GET status=200 elapsed_ms=29.6
+[WebServer] INFO:     request_id=308fb4ff-a13f-4301-ace0-66d2cad35eb9 method=GET status=200 elapsed_ms=8.4
+[WebServer] INFO:     request_id=dffc4d11-01a7-43ce-ab43-a566efc4b284 method=POST status=201 elapsed_ms=44.1
+[WebServer] INFO:     request_id=5fde1c1f-5b23-414f-b5c0-5437f273fc84 method=GET status=200 elapsed_ms=3.6
+[WebServer] INFO:     request_id=911ec4c8-b61b-4b70-8ce9-34c93e1286a1 method=POST status=204 elapsed_ms=9.5
+[WebServer] INFO:     request_id=d7d81334-348c-4dde-939d-febcfa7aa0cc method=POST status=200 elapsed_ms=43.8
+[WebServer] INFO:     request_id=64412a87-420e-45b8-b3ec-0965c25f5689 method=GET status=200 elapsed_ms=2.4
+[WebServer] INFO:     request_id=7227c7d5-c18f-407e-9959-36fe15504aa9 method=GET status=200 elapsed_ms=8.0
+[WebServer] INFO:     request_id=5bdf2dc7-5ae0-45c7-9821-f7b847ad65e0 method=GET status=200 elapsed_ms=11.5
+[WebServer] INFO:     request_id=0c20c18f-7a31-4349-88b6-9cc7c554dfcd method=GET status=200 elapsed_ms=19.9
+[WebServer] INFO:     request_id=6279d7f0-68e8-4e27-89ab-9d4a285d9d3a method=GET status=200 elapsed_ms=19.9
+[WebServer] INFO:     request_id=e8f1fcd9-f3df-4263-9fc9-7c59cfa8d562 method=GET status=200 elapsed_ms=33.9
+[WebServer] INFO:     request_id=9aeb947f-1cd4-49f2-bd08-7c1f7934ba5c method=GET status=401 elapsed_ms=12.5
+[WebServer] INFO:     request_id=b2556cd8-89a8-420e-ac39-9c096d15e054 method=GET status=401 elapsed_ms=10.1
+[WebServer] INFO:     request_id=2c712dc8-e902-4200-b27d-f94f9d5c5ba0 method=GET status=401 elapsed_ms=8.7
+[WebServer] INFO:     request_id=7552cb35-839e-4349-b633-6f5726739bc5 method=GET status=401 elapsed_ms=10.4
+[WebServer] INFO:     request_id=401dd156-1514-41d5-be30-3ebde14079e4 method=GET status=401 elapsed_ms=10.3
+[WebServer] INFO:     request_id=24615bf3-c6e6-4384-baea-4b1fc53df343 method=POST status=200 elapsed_ms=45.4
+[WebServer] INFO:     request_id=ea1ae84a-1df0-47d2-8ee6-796d97c976be method=GET status=200 elapsed_ms=2.3
+[WebServer] INFO:     request_id=a45b0fcb-f1ab-4686-bf35-ea50fbf97b78 method=GET status=200 elapsed_ms=10.6
+[WebServer] INFO:     request_id=7f0db8cf-c382-4337-ba96-326048c65982 method=GET status=200 elapsed_ms=6.2
+[WebServer] INFO:     request_id=81866dd4-4a1f-4abf-a3ac-4c45cbce7040 method=GET status=200 elapsed_ms=13.1
+[WebServer] INFO:     request_id=9b264a9d-a198-4b06-95e8-f5539171f7bf method=GET status=200 elapsed_ms=18.1
+[WebServer] INFO:     request_id=888c2ba2-a278-4074-829b-21fcabc7d300 method=GET status=200 elapsed_ms=28.1
+[WebServer] 1:35:49 pm [vite] http proxy error: /api/v1/research/figures/roc
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8024
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 1:35:49 pm [vite] http proxy error: /api/v1/research/figures/precision_recall
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8024
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 1:35:49 pm [vite] http proxy error: /api/v1/research/figures/confusion
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8024
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 1:35:49 pm [vite] http proxy error: /api/v1/models
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8024
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[WebServer] 1:35:49 pm [vite] http proxy error: /api/v1/research
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8024
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+  ok 1 tests\console.spec.ts:25:1 › real APIs, five-model uploads, localisation, batch, history, responsive layouts and roles (15.0s)
+
+  1 passed (31.6s)

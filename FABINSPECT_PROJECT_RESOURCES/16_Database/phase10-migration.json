@@ -1,0 +1,39 @@
+{
+  "base_schema_version": 1,
+  "inspection_extension_version": 2,
+  "integrity": "ok",
+  "backup_integrity": "ok",
+  "backup": "runtime\\fabinspect.pre-phase10-7824bf1a96c1.sqlite3",
+  "records": {
+    "users": {
+      "before": 1,
+      "after": 1,
+      "changed_or_missing": 0
+    },
+    "sessions": {
+      "before": 3,
+      "after": 3,
+      "changed_or_missing": 0
+    },
+    "inspections": {
+      "before": 6,
+      "after": 6,
+      "changed_or_missing": 0
+    },
+    "inspection_batches": {
+      "before": 0,
+      "after": 0,
+      "changed_or_missing": 0
+    },
+    "audit_logs": {
+      "before": 15,
+      "after": 15,
+      "changed_or_missing": 0
+    },
+    "system_events": {
+      "before": 6,
+      "after": 6,
+      "changed_or_missing": 0
+    }
+  }
+}

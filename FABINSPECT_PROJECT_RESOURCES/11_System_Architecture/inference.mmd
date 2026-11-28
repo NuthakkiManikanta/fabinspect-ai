@@ -1,0 +1,12 @@
+flowchart TD
+    n0["Authenticated upload and file validation"]
+    n1["Registry selects an available, compatible checkpoint"]
+    n2["Decode and apply the model-specific transform"]
+    n3["Classifier score or raw anomaly score"]
+    n4["Compare to the stored model-specific threshold"]
+    n5["Return inspection status and optional model artifacts"]
+    n0 --> n1
+    n1 --> n2
+    n2 --> n3
+    n3 --> n4
+    n4 --> n5

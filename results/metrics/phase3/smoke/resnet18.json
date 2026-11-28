@@ -1,0 +1,115 @@
+{
+  "format_version": 1,
+  "architecture": "resnet18",
+  "preprocessing": {
+    "size": [
+      224,
+      224
+    ],
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "horizontal_flip_probability": 0.5,
+    "brightness_jitter": 0.1
+  },
+  "training_config": {
+    "seed": 42,
+    "device": "cpu",
+    "threads": 6,
+    "workers": 0,
+    "epochs": 1,
+    "batch_size": 16,
+    "patience": 2,
+    "learning_rate": 0.003,
+    "train_limit": null,
+    "augment": false,
+    "cache_features": true,
+    "fine_tune": false
+  },
+  "classes": {
+    "normal": 0,
+    "defective": 1
+  },
+  "training_sample_count": 32,
+  "training_positive_count": 16,
+  "positive_loss_weight": 1.0,
+  "manifest_sha256": {
+    "train": "8f19362848cbcee60d9475c5a6bed6215df5b61e4b3a50a77eb130dd2a0ff9e5",
+    "validation": "4f54babaff2d63c78978d4de9b8cc9ae587f64023f27c56a999190614009ace1"
+  },
+  "seed": 42,
+  "training_ids_sha256": "2cc17d351f0e7d42c6debfe7a79702cb6e565075cfb6471eb8f93781c163ea01",
+  "total_parameters": 11177025,
+  "trainable_parameters": 513,
+  "pretrained_weights": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+  "smoke": true,
+  "pretrained_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7501658797264099,
+      "train_accuracy": 0.46875,
+      "validation_loss": 0.6701104044914246,
+      "validation": {
+        "accuracy": 0.53125,
+        "balanced_accuracy": 0.53125,
+        "precision": 0.5161290322580645,
+        "recall": 1.0,
+        "f1": 0.6808510638297872,
+        "specificity": 0.0625,
+        "auroc": 0.69140625,
+        "average_precision": 0.717243663156619,
+        "confusion_matrix": [
+          [
+            1,
+            15
+          ],
+          [
+            0,
+            16
+          ]
+        ],
+        "false_positive_rate": 0.9375,
+        "false_negative_rate": 0.0,
+        "ece_10": 0.19689927250146866
+      },
+      "seconds": 0.04375419998541474
+    }
+  ],
+  "completed_epochs": 1,
+  "best_epoch": 1,
+  "threshold": 0.6403631567955017,
+  "validation": {
+    "accuracy": 0.71875,
+    "balanced_accuracy": 0.71875,
+    "precision": 0.8888888888888888,
+    "recall": 0.5,
+    "f1": 0.64,
+    "specificity": 0.9375,
+    "auroc": 0.69140625,
+    "average_precision": 0.717243663156619,
+    "confusion_matrix": [
+      [
+        15,
+        1
+      ],
+      [
+        8,
+        8
+      ]
+    ],
+    "false_positive_rate": 0.0625,
+    "false_negative_rate": 0.5,
+    "ece_10": 0.19689927250146866
+  },
+  "training_seconds": 4.639196500007529,
+  "checkpoint_bytes": 44790027,
+  "validation_samples": 32
+}

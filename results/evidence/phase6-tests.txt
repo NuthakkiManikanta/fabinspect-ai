@@ -1,0 +1,52 @@
+First training batch: 0.01s, projected epoch 0.0s
+Reference batch 1/1: 0.01s elapsed, 0.0s projected
+test_augmentation_training_only (test_phase2_data.PartitionTests.test_augmentation_training_only) ... ok
+test_full_inventory_labels_and_partitions (test_phase2_data.PartitionTests.test_full_inventory_labels_and_partitions) ... ok
+test_grouping_keeps_exact_visual_and_tile_links (test_phase2_data.PartitionTests.test_grouping_keeps_exact_visual_and_tile_links) ... ok
+test_manifest_rejects_wrong_folder_label (test_phase2_data.PartitionTests.test_manifest_rejects_wrong_folder_label) ... ok
+test_missing_and_corrupt_images (test_phase2_data.PartitionTests.test_missing_and_corrupt_images) ... ok
+test_normal_only_reference (test_phase2_data.PartitionTests.test_normal_only_reference) ... ok
+test_reproducible_assignment (test_phase2_data.PartitionTests.test_reproducible_assignment) ... ok
+test_tensor_batch_labels_and_preservation (test_phase2_data.PartitionTests.test_tensor_batch_labels_and_preservation) ... ok
+test_weights_and_weighted_sampler (test_phase2_data.PartitionTests.test_weights_and_weighted_sampler) ... ok
+test_both_trained_checkpoints_and_prediction (test_phase3_supervised.SupervisedTests.test_both_trained_checkpoints_and_prediction) ... ok
+test_checkpoint_roundtrip_and_corrupt_image (test_phase3_supervised.SupervisedTests.test_checkpoint_roundtrip_and_corrupt_image) ... ok
+test_development_read_isolation_and_validation_preprocessing (test_phase3_supervised.SupervisedTests.test_development_read_isolation_and_validation_preprocessing) ... ok
+test_metrics_and_validation_threshold (test_phase3_supervised.SupervisedTests.test_metrics_and_validation_threshold) ... ok
+test_models_forward_loss_and_backward (test_phase3_supervised.SupervisedTests.test_models_forward_loss_and_backward) ... ok
+test_training_smoke_updates_parameters (test_phase3_supervised.SupervisedTests.test_training_smoke_updates_parameters) ... ok
+test_artifact_save_and_reload_without_fitting (test_phase4_anomaly.AnomalyTests.test_artifact_save_and_reload_without_fitting) ... ok
+test_coreset_and_chunked_nearest_neighbour_oracle (test_phase4_anomaly.AnomalyTests.test_coreset_and_chunked_nearest_neighbour_oracle) ... ok
+test_fit_constructs_both_finite_references (test_phase4_anomaly.AnomalyTests.test_fit_constructs_both_finite_references) ... ok
+test_fitted_artifacts_inference_and_heatmap_geometry (test_phase4_anomaly.AnomalyTests.test_fitted_artifacts_inference_and_heatmap_geometry) ... ok
+test_gaussian_regularisation_and_mahalanobis_oracle (test_phase4_anomaly.AnomalyTests.test_gaussian_regularisation_and_mahalanobis_oracle) ... ok
+test_only_normal_reference_and_development_manifest_access (test_phase4_anomaly.AnomalyTests.test_only_normal_reference_and_development_manifest_access) ... ok
+test_spatial_backbone_and_embeddings (test_phase4_anomaly.AnomalyTests.test_spatial_backbone_and_embeddings) ... ok
+test_all_four_real_inferences_and_heatmap_availability (test_phase5_cp1.CP1Tests.test_all_four_real_inferences_and_heatmap_availability) ... ok
+test_batch_csv_and_hold_on_invalid_or_missing_artifact (test_phase5_cp1.CP1Tests.test_batch_csv_and_hold_on_invalid_or_missing_artifact) ... ok
+test_benchmark_summary_and_invalid_inputs (test_phase5_cp1.CP1Tests.test_benchmark_summary_and_invalid_inputs) ... ok
+test_grouped_bootstrap_is_paired_and_reproducible (test_phase5_cp1.CP1Tests.test_grouped_bootstrap_is_paired_and_reproducible) ... ok
+test_localisation_requires_explicit_protocol (test_phase5_cp1.CP1Tests.test_localisation_requires_explicit_protocol) ... ok
+test_streamlit_import_and_live_validation_inspection (test_phase5_cp1.CP1Tests.test_streamlit_import_and_live_validation_inspection) ... 2026-11-27 02:08:58.707 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_unified_recompute_and_frozen_artifact_integrity (test_phase5_cp1.CP1Tests.test_unified_recompute_and_frozen_artifact_integrity) ... ok
+test_artifact_roundtrip_heatmaps_and_batch_hold (test_phase6_enhanced.EnhancedTests.test_artifact_roundtrip_heatmaps_and_batch_hold) ... ok
+test_calibrator_uses_calibration_indices_only (test_phase6_enhanced.EnhancedTests.test_calibrator_uses_calibration_indices_only) ... ok
+test_five_model_application_runs_enhanced_inspection (test_phase6_enhanced.EnhancedTests.test_five_model_application_runs_enhanced_inspection) ... 2026-11-27 02:09:01.791 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_frozen_hashes_and_evidence_isolation (test_phase6_enhanced.EnhancedTests.test_frozen_hashes_and_evidence_isolation) ... ok
+test_fusion_training_scaling_and_aggregation (test_phase6_enhanced.EnhancedTests.test_fusion_training_scaling_and_aggregation) ... ok
+test_lbp_and_directional_gabor (test_phase6_enhanced.EnhancedTests.test_lbp_and_directional_gabor) ... ok
+test_multiscale_alignment_and_reflected_border (test_phase6_enhanced.EnhancedTests.test_multiscale_alignment_and_reflected_border) ... ok
+test_normal_only_and_group_isolation (test_phase6_enhanced.EnhancedTests.test_normal_only_and_group_isolation) ... ok
+test_selector_registry_excludes_missing_corrupt_and_mismatched_models (test_phase6_enhanced.EnhancedTests.test_selector_registry_excludes_missing_corrupt_and_mismatched_models) ... ok
+test_corrupted (test_verify_dataset.DatasetVerificationTests.test_corrupted) ... ok
+test_duplicates (test_verify_dataset.DatasetVerificationTests.test_duplicates) ... ok
+test_mask_dimensions (test_verify_dataset.DatasetVerificationTests.test_mask_dimensions) ... ok
+test_missing_annotations (test_verify_dataset.DatasetVerificationTests.test_missing_annotations) ... ok
+test_valid_pair (test_verify_dataset.DatasetVerificationTests.test_valid_pair) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 31.909s
+
+OK

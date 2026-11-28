@@ -1,0 +1,1 @@
+{'patchcore': {'false_rejects': 27, 'border_peaks': 27, 'original_resolution_verified': 30}, 'enhanced_patchcore': {'false_rejects': 27, 'border_peaks': 27, 'original_resolution_verified': 30}}

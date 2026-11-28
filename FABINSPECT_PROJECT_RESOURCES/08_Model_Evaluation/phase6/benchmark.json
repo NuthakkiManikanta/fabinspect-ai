@@ -1,0 +1,1427 @@
+{
+  "cnn": {
+    "mean_ms": 12.848653322240958,
+    "trials": 30,
+    "p50_ms": 12.784849968738854,
+    "p95_ms": 16.16815496236086,
+    "p99_ms": 16.393194972188212,
+    "mean_preprocess_ms": 10.428603333033001,
+    "mean_model_ms": 2.349589995962257,
+    "mean_postprocess_ms": 0.017280005461846788,
+    "peak_sampled_working_set_bytes": 438874112,
+    "cpu_one_core_percent": 603.9867737137419,
+    "load_ms": 11.039300006814301,
+    "observations": [
+      {
+        "sample_id": "T1-D0-007",
+        "end_to_end_ms": 11.372099979780614,
+        "process_cpu_ms": 93.75,
+        "working_set_bytes": 438071296,
+        "preprocess_ms": 8.98020004387945,
+        "model_ms": 2.330699993763119,
+        "postprocess_ms": 0.015099998563528061
+      },
+      {
+        "sample_id": "T1-D0-390",
+        "end_to_end_ms": 10.63220005016774,
+        "process_cpu_ms": 0.0,
+        "working_set_bytes": 438120448,
+        "preprocess_ms": 8.559999987483025,
+        "model_ms": 2.016300044488162,
+        "postprocess_ms": 0.01379998866468668
+      },
+      {
+        "sample_id": "T10-D0-129",
+        "end_to_end_ms": 10.419900005217642,
+        "process_cpu_ms": 93.75,
+        "working_set_bytes": 438157312,
+        "preprocess_ms": 8.399999991524965,
+        "model_ms": 1.9653000053949654,
+        "postprocess_ms": 0.014199991710484028
+      },
+      {
+        "sample_id": "T11-D0-240",
+        "end_to_end_ms": 10.962000000290573,
+        "process_cpu_ms": 93.75,
+        "working_set_bytes": 438190080,
+        "preprocess_ms": 8.532999956514686,
+        "model_ms": 2.368799992837012,
+        "postprocess_ms": 0.015500001609325409
+      },
+      {
+        "sample_id": "T12-D0-259",
+        "end_to_end_ms": 10.417399986181408,
+        "process_cpu_ms": 0.0,
+        "working_set_bytes": 438214656,
+        "preprocess_ms": 8.20509996265173,
+        "model_ms": 2.1572000114247203,
+        "postprocess_ms": 0.013499986380338669
+      },
+      {
+        "sample_id": "T14-D0-059",
+        "end_to_end_ms": 11.412399995606393,
+        "process_cpu_ms": 93.75,
+        "working_set_bytes": 438394880,
+        "preprocess_ms": 9.104800003115088,
+        "model_ms": 2.2462999913841486,
+        "postprocess_ms": 0.017300015315413475
+      },
+      {
+        "sample_id": "T15-D0-150",
+        "end_to_end_ms": 12.6276999944821,
+        "process_cpu_ms": 93.75,
+        "working_set_bytes": 438411264,
+        "preprocess_ms": 9.94879996869713,
+        "model_ms": 2.6050000451505184,
+        "postprocess_ms": 0.019899976905435324
+      },
+      {
+        "sample_id": "T16-D0-145",
+        "end_to_end_ms": 15.94039995688945,
+        "process_cpu_ms": 93.75,
+        "working_set_bytes": 438419456,
+        "preprocess_ms": 12.960599968209863,
+        "model_ms": 2.9021999798715115,
+        "postprocess_ms": 0.019700033590197563
+      },
+      {
+        "sample_id": "T2-D0-215",
+        "end_to_end_ms": 15.734999964479357,
+        "process_cpu_ms": 93.75,
+        "working_set_bytes": 438423552,
+        "preprocess_ms": 12.726199987810105,
+        "model_ms": 2.9286000062711537,
+        "postprocess_ms": 0.018700025975704193
+      },
+      {
+        "sample_id": "T2-D0-592",
+        "end_to_end_ms": 13.974900008179247,
+        "process_cpu_ms": 93.75,
+        "working_set_bytes": 438497280,
+        "preprocess_ms": 11.761600035242736,
+        "model_ms": 2.14529997901991,
+        "postprocess_ms": 0.016300007700920105
+      },
+      {
+        "sample_id": "T3-D0-439",
+        "end_to_end_ms": 13.765699986834079,
+        "process_cpu_ms": 93.75,
+        "working_set_bytes": 438501376,
+        "preprocess_ms": 11.496099992655218,
+        "model_ms": 2.2057999740354717,
+        "postprocess_ms": 0.01610000617802143
+      },
+      {
+        "sample_id": "T5-D0-134",
+        "end_to_end_ms": 12.514100002590567,
+        "process_cpu_ms": 62.5,
+        "working_set_bytes": 438505472,
+        "preprocess_ms": 10.427400004118681,
+        "model_ms": 2.022499975282699,
+        "postprocess_ms": 0.015900004655122757
+      },
+      {
+        "sample_id": "T6-D0-093",
+        "end_to_end_ms": 11.102000018581748,
+        "process_cpu_ms": 31.25,
+        "working_set_bytes": 438509568,
+        "preprocess_ms": 9.027099993545562,
+        "model_ms": 2.015200036112219,
+        "postprocess_ms": 0.014299992471933365
+      },
+      {
+        "sample_id": "T7-D0-235",
+        "end_to_end_ms": 10.659199964720756,
+        "process_cpu_ms": 93.75,
+        "working_set_bytes": 438517760,
+        "preprocess_ms": 8.604800037574023,
+        "model_ms": 1.999199972487986,
+        "postprocess_ms": 0.013200042303651571
+      },
+      {
+        "sample_id": "T9-D0-254",
+        "end_to_end_ms": 10.043999995104969,
+        "process_cpu_ms": 93.75,
+        "working_set_bytes": 438525952,
+        "preprocess_ms": 8.146599982865155,
+        "model_ms": 1.8420999986119568,
+        "postprocess_ms": 0.014499993994832039
+      },
+      {
+        "sample_id": "T1-D12-032",
+        "end_to_end_ms": 11.637200019322336,
+        "process_cpu_ms": 0.0,
+        "working_set_bytes": 438538240,
+        "preprocess_ms": 9.29280003765598,
+        "model_ms": 2.285199996549636,
+        "postprocess_ms": 0.015900004655122757
+      },
+      {
+        "sample_id": "T1-D2-002",
+        "end_to_end_ms": 12.969599978532642,
+        "process_cpu_ms": 93.75,
+        "working_set_bytes": 438575104,
+        "preprocess_ms": 10.82470000255853,
+        "model_ms": 2.0812999573536217,
+        "postprocess_ms": 0.017000013031065464
+      },
+      {
+        "sample_id": "T10-D3-021",
+        "end_to_end_ms": 12.307699944358319,
+        "process_cpu_ms": 93.75,
+        "working_set_bytes": 438579200,
+        "preprocess_ms": 10.137500008568168,
+        "model_ms": 2.106199972331524,
+        "postprocess_ms": 0.015900004655122757
+      },
+      {
+        "sample_id": "T10-D3-045",
+        "end_to_end_ms": 13.485800009220839,
+        "process_cpu_ms": 78.125,
+        "working_set_bytes": 438763520,
+        "preprocess_ms": 10.804400022607297,
+        "model_ms": 2.6117999805137515,
+        "postprocess_ms": 0.019200029782950878
+      },
+      {
+        "sample_id": "T12-D2-015",
+        "end_to_end_ms": 14.709100010804832,
+        "process_cpu_ms": 93.75,
+        "working_set_bytes": 438767616,
+        "preprocess_ms": 12.041700014378875,
+        "model_ms": 2.5038999738171697,
+        "postprocess_ms": 0.018900027498602867
+      },
+      {
+        "sample_id": "T14-D9-028",
+        "end_to_end_ms": 15.023400017526,
+        "process_cpu_ms": 93.75,
+        "working_set_bytes": 438779904,
+        "preprocess_ms": 12.349699973128736,
+        "model_ms": 2.5947000249288976,
+        "postprocess_ms": 0.019899976905435324
+      },
+      {
+        "sample_id": "T14-D9-040",
+        "end_to_end_ms": 16.408999974373728,
+        "process_cpu_ms": 93.75,
+        "working_set_bytes": 438804480,
+        "preprocess_ms": 13.451400038320571,
+        "model_ms": 2.8767999610863626,
+        "postprocess_ms": 0.020000035874545574
+      },
+      {
+        "sample_id": "T15-D6-008",
+        "end_to_end_ms": 15.464600000996143,
+        "process_cpu_ms": 93.75,
+        "working_set_bytes": 438812672,
+        "preprocess_ms": 12.551199994049966,
+        "model_ms": 2.8344999882392585,
+        "postprocess_ms": 0.0198000343516469
+      },
+      {
+        "sample_id": "T2-D12-035",
+        "end_to_end_ms": 16.354499966837466,
+        "process_cpu_ms": 93.75,
+        "working_set_bytes": 438820864,
+        "preprocess_ms": 12.986899993848056,
+        "model_ms": 3.2868999987840652,
+        "postprocess_ms": 0.019300030544400215
+      },
+      {
+        "sample_id": "T2-D12-043",
+        "end_to_end_ms": 15.896899974904954,
+        "process_cpu_ms": 93.75,
+        "working_set_bytes": 438829056,
+        "preprocess_ms": 13.165099953766912,
+        "model_ms": 2.6375000015832484,
+        "postprocess_ms": 0.03390002530068159
+      },
+      {
+        "sample_id": "T3-D8-028",
+        "end_to_end_ms": 13.083499972708523,
+        "process_cpu_ms": 93.75,
+        "working_set_bytes": 438841344,
+        "preprocess_ms": 10.670199990272522,
+        "model_ms": 2.34100001398474,
+        "postprocess_ms": 0.018599967006593943
+      },
+      {
+        "sample_id": "T7-D2-008",
+        "end_to_end_ms": 12.95069995103404,
+        "process_cpu_ms": 93.75,
+        "working_set_bytes": 438845440,
+        "preprocess_ms": 10.481200006324798,
+        "model_ms": 2.39880004664883,
+        "postprocess_ms": 0.017199956346303225
+      },
+      {
+        "sample_id": "T7-D2-032",
+        "end_to_end_ms": 12.941999942995608,
+        "process_cpu_ms": 0.0,
+        "working_set_bytes": 438857728,
+        "preprocess_ms": 10.566300014033914,
+        "model_ms": 2.305799978785217,
+        "postprocess_ms": 0.014999997802078724
+      },
+      {
+        "sample_id": "T9-D10-003",
+        "end_to_end_ms": 10.360400017816573,
+        "process_cpu_ms": 93.75,
+        "working_set_bytes": 438865920,
+        "preprocess_ms": 8.194099995307624,
+        "model_ms": 2.1028000046499074,
+        "postprocess_ms": 0.015900004655122757
+      },
+      {
+        "sample_id": "T9-D4-009",
+        "end_to_end_ms": 10.286199976690114,
+        "process_cpu_ms": 93.75,
+        "working_set_bytes": 438874112,
+        "preprocess_ms": 8.45860003028065,
+        "model_ms": 1.769999973475933,
+        "postprocess_ms": 0.013899989426136017
+      }
+    ]
+  },
+  "resnet18": {
+    "mean_ms": 37.89761666169701,
+    "trials": 30,
+    "p50_ms": 36.77994999452494,
+    "p95_ms": 43.27566998836119,
+    "p99_ms": 44.40732300281525,
+    "mean_preprocess_ms": 10.87727666987727,
+    "mean_model_ms": 26.936633335814502,
+    "mean_postprocess_ms": 0.02055000125740965,
+    "peak_sampled_working_set_bytes": 542765056,
+    "cpu_one_core_percent": 600.5764655293098,
+    "load_ms": 156.52360004605725,
+    "observations": [
+      {
+        "sample_id": "T1-D0-007",
+        "end_to_end_ms": 36.508899996988475,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 542146560,
+        "preprocess_ms": 10.898299980908632,
+        "model_ms": 25.531499995850027,
+        "postprocess_ms": 0.020600040443241596
+      },
+      {
+        "sample_id": "T1-D0-390",
+        "end_to_end_ms": 37.544699967838824,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 542212096,
+        "preprocess_ms": 9.974299988243729,
+        "model_ms": 27.49409998068586,
+        "postprocess_ms": 0.018300022929906845
+      },
+      {
+        "sample_id": "T10-D0-129",
+        "end_to_end_ms": 35.55799997411668,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 542236672,
+        "preprocess_ms": 9.320499957539141,
+        "model_ms": 26.16050001233816,
+        "postprocess_ms": 0.018200022168457508
+      },
+      {
+        "sample_id": "T11-D0-240",
+        "end_to_end_ms": 36.2011999823153,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 542486528,
+        "preprocess_ms": 9.92969999788329,
+        "model_ms": 26.193900033831596,
+        "postprocess_ms": 0.017799960914999247
+      },
+      {
+        "sample_id": "T12-D0-259",
+        "end_to_end_ms": 36.46100003970787,
+        "process_cpu_ms": 265.625,
+        "working_set_bytes": 542519296,
+        "preprocess_ms": 10.476700030267239,
+        "model_ms": 25.911099975928664,
+        "postprocess_ms": 0.01680001150816679
+      },
+      {
+        "sample_id": "T14-D0-059",
+        "end_to_end_ms": 35.57760000694543,
+        "process_cpu_ms": 203.125,
+        "working_set_bytes": 542531584,
+        "preprocess_ms": 10.38620003964752,
+        "model_ms": 25.11599997524172,
+        "postprocess_ms": 0.018400023691356182
+      },
+      {
+        "sample_id": "T15-D0-150",
+        "end_to_end_ms": 36.503100011032075,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 542556160,
+        "preprocess_ms": 10.266900004353374,
+        "model_ms": 26.14709996851161,
+        "postprocess_ms": 0.01950003206729889
+      },
+      {
+        "sample_id": "T16-D0-145",
+        "end_to_end_ms": 37.050999992061406,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 542588928,
+        "preprocess_ms": 10.752700036391616,
+        "model_ms": 26.220300002023578,
+        "postprocess_ms": 0.01869996776804328
+      },
+      {
+        "sample_id": "T2-D0-215",
+        "end_to_end_ms": 42.778799950610846,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 542629888,
+        "preprocess_ms": 11.491100012790412,
+        "model_ms": 31.2011000351049,
+        "postprocess_ms": 0.021799991372972727
+      },
+      {
+        "sample_id": "T2-D0-592",
+        "end_to_end_ms": 35.85230000317097,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 542642176,
+        "preprocess_ms": 11.811900010798126,
+        "model_ms": 23.96210003644228,
+        "postprocess_ms": 0.019099970813840628
+      },
+      {
+        "sample_id": "T3-D0-439",
+        "end_to_end_ms": 38.41630002716556,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 542646272,
+        "preprocess_ms": 11.604600003920496,
+        "model_ms": 26.730499987024814,
+        "postprocess_ms": 0.020000035874545574
+      },
+      {
+        "sample_id": "T5-D0-134",
+        "end_to_end_ms": 39.282599987927824,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 542650368,
+        "preprocess_ms": 11.67660002829507,
+        "model_ms": 27.515999972820282,
+        "postprocess_ms": 0.02269999822601676
+      },
+      {
+        "sample_id": "T6-D0-093",
+        "end_to_end_ms": 44.703499996103346,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 542687232,
+        "preprocess_ms": 14.950000040698797,
+        "model_ms": 29.647599963936955,
+        "postprocess_ms": 0.022799998987466097
+      },
+      {
+        "sample_id": "T7-D0-235",
+        "end_to_end_ms": 40.59350001625717,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 542724096,
+        "preprocess_ms": 11.935199960134923,
+        "model_ms": 28.575300006195903,
+        "postprocess_ms": 0.0198000343516469
+      },
+      {
+        "sample_id": "T9-D0-254",
+        "end_to_end_ms": 43.68220001924783,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 542740480,
+        "preprocess_ms": 13.40250001521781,
+        "model_ms": 30.192799982614815,
+        "postprocess_ms": 0.02039998071268201
+      },
+      {
+        "sample_id": "T1-D12-032",
+        "end_to_end_ms": 42.24809998413548,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 542740480,
+        "preprocess_ms": 13.731900020502508,
+        "model_ms": 28.437200002372265,
+        "postprocess_ms": 0.01650000922381878
+      },
+      {
+        "sample_id": "T1-D2-002",
+        "end_to_end_ms": 36.503200011793524,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 542740480,
+        "preprocess_ms": 9.410900005605072,
+        "model_ms": 27.011800033506006,
+        "postprocess_ms": 0.020299979951232672
+      },
+      {
+        "sample_id": "T10-D3-021",
+        "end_to_end_ms": 39.53090001596138,
+        "process_cpu_ms": 171.875,
+        "working_set_bytes": 542740480,
+        "preprocess_ms": 11.835400015115738,
+        "model_ms": 27.61419996386394,
+        "postprocess_ms": 0.020200037397444248
+      },
+      {
+        "sample_id": "T10-D3-045",
+        "end_to_end_ms": 39.7823000093922,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 542740480,
+        "preprocess_ms": 11.75050000892952,
+        "model_ms": 27.94469997752458,
+        "postprocess_ms": 0.021599989850074053
+      },
+      {
+        "sample_id": "T12-D2-015",
+        "end_to_end_ms": 37.126599985640496,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 542744576,
+        "preprocess_ms": 12.053299986291677,
+        "model_ms": 24.992800026666373,
+        "postprocess_ms": 0.017400016076862812
+      },
+      {
+        "sample_id": "T14-D9-028",
+        "end_to_end_ms": 32.024200016167015,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 542744576,
+        "preprocess_ms": 8.383599983062595,
+        "model_ms": 23.515000008046627,
+        "postprocess_ms": 0.05129998316988349
+      },
+      {
+        "sample_id": "T14-D9-040",
+        "end_to_end_ms": 34.53609999269247,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 542765056,
+        "preprocess_ms": 8.823500014841557,
+        "model_ms": 25.6408000132069,
+        "postprocess_ms": 0.015899946447461843
+      },
+      {
+        "sample_id": "T15-D6-008",
+        "end_to_end_ms": 36.114499962423,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 542765056,
+        "preprocess_ms": 9.001999977044761,
+        "model_ms": 27.03340002335608,
+        "postprocess_ms": 0.01999997766688466
+      },
+      {
+        "sample_id": "T2-D12-035",
+        "end_to_end_ms": 41.94100003223866,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 536543232,
+        "preprocess_ms": 13.395999965723604,
+        "model_ms": 28.462000016588718,
+        "postprocess_ms": 0.019400031305849552
+      },
+      {
+        "sample_id": "T2-D12-043",
+        "end_to_end_ms": 36.33049997733906,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 540856320,
+        "preprocess_ms": 9.852899995166808,
+        "model_ms": 26.35160001227632,
+        "postprocess_ms": 0.030800001695752144
+      },
+      {
+        "sample_id": "T3-D8-028",
+        "end_to_end_ms": 39.03599997283891,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 541257728,
+        "preprocess_ms": 10.255400033202022,
+        "model_ms": 28.696599998511374,
+        "postprocess_ms": 0.01780001912266016
+      },
+      {
+        "sample_id": "T7-D2-008",
+        "end_to_end_ms": 36.44350002286956,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 541343744,
+        "preprocess_ms": 10.25120000122115,
+        "model_ms": 26.11800003796816,
+        "postprocess_ms": 0.017300015315413475
+      },
+      {
+        "sample_id": "T7-D2-032",
+        "end_to_end_ms": 32.950199965853244,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 541388800,
+        "preprocess_ms": 8.953399956226349,
+        "model_ms": 23.925500048790127,
+        "postprocess_ms": 0.01629994949325919
+      },
+      {
+        "sample_id": "T9-D10-003",
+        "end_to_end_ms": 35.80129996407777,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 541417472,
+        "preprocess_ms": 8.896000043023378,
+        "model_ms": 26.835199969355017,
+        "postprocess_ms": 0.01780001912266016
+      },
+      {
+        "sample_id": "T9-D4-009",
+        "end_to_end_ms": 39.845399965997785,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 541437952,
+        "preprocess_ms": 10.845099983271211,
+        "model_ms": 28.920300013851374,
+        "postprocess_ms": 0.01899997005239129
+      }
+    ]
+  },
+  "patchcore": {
+    "mean_ms": 39.886866663194574,
+    "trials": 30,
+    "p50_ms": 39.843249978730455,
+    "p95_ms": 43.205334967933595,
+    "p99_ms": 45.11262198444456,
+    "mean_preprocess_ms": 11.079466668888927,
+    "mean_model_ms": 28.67284666475219,
+    "mean_postprocess_ms": 0.04529999957109491,
+    "peak_sampled_working_set_bytes": 556179456,
+    "cpu_one_core_percent": 596.7398626299367,
+    "load_ms": 155.1704999874346,
+    "observations": [
+      {
+        "sample_id": "T1-D0-007",
+        "end_to_end_ms": 39.703199989162385,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 556032000,
+        "preprocess_ms": 11.235399986617267,
+        "model_ms": 28.342499979771674,
+        "postprocess_ms": 0.04350004019215703
+      },
+      {
+        "sample_id": "T1-D0-390",
+        "end_to_end_ms": 39.51889998279512,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 556072960,
+        "preprocess_ms": 10.711400012951344,
+        "model_ms": 28.686099976766855,
+        "postprocess_ms": 0.04429998807609081
+      },
+      {
+        "sample_id": "T10-D0-129",
+        "end_to_end_ms": 41.522799991071224,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 556081152,
+        "preprocess_ms": 9.73859999794513,
+        "model_ms": 31.667500035837293,
+        "postprocess_ms": 0.04369998350739479
+      },
+      {
+        "sample_id": "T11-D0-240",
+        "end_to_end_ms": 40.085499989800155,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 556085248,
+        "preprocess_ms": 12.122999993152916,
+        "model_ms": 27.82460005255416,
+        "postprocess_ms": 0.052499992307275534
+      },
+      {
+        "sample_id": "T12-D0-259",
+        "end_to_end_ms": 40.082499966956675,
+        "process_cpu_ms": 250.0,
+        "working_set_bytes": 556101632,
+        "preprocess_ms": 11.907899985089898,
+        "model_ms": 28.054700000211596,
+        "postprocess_ms": 0.04199997056275606
+      },
+      {
+        "sample_id": "T14-D0-059",
+        "end_to_end_ms": 36.91180003806949,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 556105728,
+        "preprocess_ms": 10.619400010909885,
+        "model_ms": 26.175000006332994,
+        "postprocess_ms": 0.0420999713242054
+      },
+      {
+        "sample_id": "T15-D0-150",
+        "end_to_end_ms": 43.31049998290837,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 556105728,
+        "preprocess_ms": 12.048600008711219,
+        "model_ms": 31.116099969949573,
+        "postprocess_ms": 0.04880002234131098
+      },
+      {
+        "sample_id": "T16-D0-145",
+        "end_to_end_ms": 38.01469999598339,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 556105728,
+        "preprocess_ms": 11.663299985229969,
+        "model_ms": 26.22429997427389,
+        "postprocess_ms": 0.04480005009099841
+      },
+      {
+        "sample_id": "T2-D0-215",
+        "end_to_end_ms": 38.87109999777749,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 556105728,
+        "preprocess_ms": 11.642199999187142,
+        "model_ms": 27.11660001659766,
+        "postprocess_ms": 0.040599959902465343
+      },
+      {
+        "sample_id": "T2-D0-592",
+        "end_to_end_ms": 43.076799949631095,
+        "process_cpu_ms": 265.625,
+        "working_set_bytes": 556105728,
+        "preprocess_ms": 11.609600041992962,
+        "model_ms": 31.335199950262904,
+        "postprocess_ms": 0.05000003147870302
+      },
+      {
+        "sample_id": "T3-D0-439",
+        "end_to_end_ms": 42.23479999927804,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 556179456,
+        "preprocess_ms": 14.760699996259063,
+        "model_ms": 27.32679998734966,
+        "postprocess_ms": 0.049799971748143435
+      },
+      {
+        "sample_id": "T5-D0-134",
+        "end_to_end_ms": 40.115199983119965,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 549588992,
+        "preprocess_ms": 10.840500006452203,
+        "model_ms": 29.156200005672872,
+        "postprocess_ms": 0.04110002191737294
+      },
+      {
+        "sample_id": "T6-D0-093",
+        "end_to_end_ms": 45.84869998507202,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 555130880,
+        "preprocess_ms": 10.348299983888865,
+        "model_ms": 35.37960001267493,
+        "postprocess_ms": 0.04529999569058418
+      },
+      {
+        "sample_id": "T7-D0-235",
+        "end_to_end_ms": 40.65070004435256,
+        "process_cpu_ms": 265.625,
+        "working_set_bytes": 555229184,
+        "preprocess_ms": 10.726000007707626,
+        "model_ms": 29.7846999601461,
+        "postprocess_ms": 0.053499999921768904
+      },
+      {
+        "sample_id": "T9-D0-254",
+        "end_to_end_ms": 42.92619996704161,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 555270144,
+        "preprocess_ms": 13.44860001699999,
+        "model_ms": 29.308700002729893,
+        "postprocess_ms": 0.0447999918833375
+      },
+      {
+        "sample_id": "T1-D12-032",
+        "end_to_end_ms": 38.3737999945879,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 555315200,
+        "preprocess_ms": 9.524900000542402,
+        "model_ms": 28.732100035995245,
+        "postprocess_ms": 0.04339998122304678
+      },
+      {
+        "sample_id": "T1-D2-002",
+        "end_to_end_ms": 37.091400008648634,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 555380736,
+        "preprocess_ms": 10.147400025743991,
+        "model_ms": 26.795299956575036,
+        "postprocess_ms": 0.042700034100562334
+      },
+      {
+        "sample_id": "T10-D3-021",
+        "end_to_end_ms": 39.983299968298525,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 555425792,
+        "preprocess_ms": 10.992399998940527,
+        "model_ms": 28.874500014353544,
+        "postprocess_ms": 0.04199997056275606
+      },
+      {
+        "sample_id": "T10-D3-045",
+        "end_to_end_ms": 37.955000007059425,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 555466752,
+        "preprocess_ms": 9.193999983835965,
+        "model_ms": 28.613000002224,
+        "postprocess_ms": 0.04369998350739479
+      },
+      {
+        "sample_id": "T12-D2-015",
+        "end_to_end_ms": 38.048299960792065,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 555474944,
+        "preprocess_ms": 10.43940003728494,
+        "model_ms": 27.488899999298155,
+        "postprocess_ms": 0.04429998807609081
+      },
+      {
+        "sample_id": "T14-D9-028",
+        "end_to_end_ms": 40.541900030802935,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 555483136,
+        "preprocess_ms": 12.82340002944693,
+        "model_ms": 27.55790000082925,
+        "postprocess_ms": 0.04729995271191001
+      },
+      {
+        "sample_id": "T14-D9-040",
+        "end_to_end_ms": 37.401100038550794,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 555524096,
+        "preprocess_ms": 10.820499970577657,
+        "model_ms": 26.466800016351044,
+        "postprocess_ms": 0.04160002572461963
+      },
+      {
+        "sample_id": "T15-D6-008",
+        "end_to_end_ms": 39.255700015928596,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 555556864,
+        "preprocess_ms": 9.023600025102496,
+        "model_ms": 30.081999953836203,
+        "postprocess_ms": 0.041700026486068964
+      },
+      {
+        "sample_id": "T2-D12-035",
+        "end_to_end_ms": 37.94790001120418,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 555589632,
+        "preprocess_ms": 10.215199959930032,
+        "model_ms": 27.60380000108853,
+        "postprocess_ms": 0.049200025387108326
+      },
+      {
+        "sample_id": "T2-D12-043",
+        "end_to_end_ms": 40.72769999038428,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 555610112,
+        "preprocess_ms": 10.51950000692159,
+        "model_ms": 30.05140001187101,
+        "postprocess_ms": 0.03979995381087065
+      },
+      {
+        "sample_id": "T3-D8-028",
+        "end_to_end_ms": 39.223100000526756,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 555626496,
+        "preprocess_ms": 10.308399971108884,
+        "model_ms": 28.789800009690225,
+        "postprocess_ms": 0.04930002614855766
+      },
+      {
+        "sample_id": "T7-D2-008",
+        "end_to_end_ms": 41.303600009996444,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 555634688,
+        "preprocess_ms": 11.610299989115447,
+        "model_ms": 29.52530002221465,
+        "postprocess_ms": 0.047600013203918934
+      },
+      {
+        "sample_id": "T7-D2-032",
+        "end_to_end_ms": 36.29620000720024,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 555671552,
+        "preprocess_ms": 10.725500003900379,
+        "model_ms": 25.446899991948158,
+        "postprocess_ms": 0.04680000711232424
+      },
+      {
+        "sample_id": "T9-D10-003",
+        "end_to_end_ms": 38.49170001922175,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 555843584,
+        "preprocess_ms": 10.609299992211163,
+        "model_ms": 27.707200031727552,
+        "postprocess_ms": 0.04249997437000275
+      },
+      {
+        "sample_id": "T9-D4-009",
+        "end_to_end_ms": 41.09189996961504,
+        "process_cpu_ms": 265.625,
+        "working_set_bytes": 555864064,
+        "preprocess_ms": 12.006700038909912,
+        "model_ms": 28.95189996343106,
+        "postprocess_ms": 0.05030003376305103
+      }
+    ]
+  },
+  "padim": {
+    "mean_ms": 36.48596333805472,
+    "trials": 30,
+    "p50_ms": 36.19495002203621,
+    "p95_ms": 42.26326502976008,
+    "p99_ms": 42.91618301765993,
+    "mean_preprocess_ms": 10.739383324592685,
+    "mean_model_ms": 25.625013338867575,
+    "mean_postprocess_ms": 0.04414666327647865,
+    "peak_sampled_working_set_bytes": 559226880,
+    "cpu_one_core_percent": 598.1181438042353,
+    "load_ms": 155.91869998024777,
+    "observations": [
+      {
+        "sample_id": "T1-D0-007",
+        "end_to_end_ms": 36.32289997767657,
+        "process_cpu_ms": 203.125,
+        "working_set_bytes": 558956544,
+        "preprocess_ms": 10.372899996582419,
+        "model_ms": 25.84229997592047,
+        "postprocess_ms": 0.0391000066883862
+      },
+      {
+        "sample_id": "T1-D0-390",
+        "end_to_end_ms": 36.183000018354505,
+        "process_cpu_ms": 265.625,
+        "working_set_bytes": 558137344,
+        "preprocess_ms": 10.799999989103526,
+        "model_ms": 25.278500048443675,
+        "postprocess_ms": 0.036299985367804766
+      },
+      {
+        "sample_id": "T10-D0-129",
+        "end_to_end_ms": 34.10459996666759,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 558215168,
+        "preprocess_ms": 8.758599986322224,
+        "model_ms": 25.23470000596717,
+        "postprocess_ms": 0.04080001963302493
+      },
+      {
+        "sample_id": "T11-D0-240",
+        "end_to_end_ms": 33.04589999606833,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 558280704,
+        "preprocess_ms": 9.404799959156662,
+        "model_ms": 23.51180004188791,
+        "postprocess_ms": 0.04549999721348286
+      },
+      {
+        "sample_id": "T12-D0-259",
+        "end_to_end_ms": 32.01319999061525,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 558325760,
+        "preprocess_ms": 10.97429997753352,
+        "model_ms": 20.92620002804324,
+        "postprocess_ms": 0.03840000135824084
+      },
+      {
+        "sample_id": "T14-D0-059",
+        "end_to_end_ms": 34.23720004502684,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 558342144,
+        "preprocess_ms": 10.073700046632439,
+        "model_ms": 24.059199960902333,
+        "postprocess_ms": 0.03739999374374747
+      },
+      {
+        "sample_id": "T15-D0-150",
+        "end_to_end_ms": 32.19050000188872,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 558379008,
+        "preprocess_ms": 9.422699979040772,
+        "model_ms": 22.664499992970377,
+        "postprocess_ms": 0.03630004357546568
+      },
+      {
+        "sample_id": "T16-D0-145",
+        "end_to_end_ms": 34.759200003463775,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 558419968,
+        "preprocess_ms": 9.223399974871427,
+        "model_ms": 25.41080000810325,
+        "postprocess_ms": 0.04810001701116562
+      },
+      {
+        "sample_id": "T2-D0-215",
+        "end_to_end_ms": 37.28039999259636,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 558735360,
+        "preprocess_ms": 12.258399976417422,
+        "model_ms": 24.9148000148125,
+        "postprocess_ms": 0.03539997851476073
+      },
+      {
+        "sample_id": "T2-D0-592",
+        "end_to_end_ms": 36.966699990443885,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 558809088,
+        "preprocess_ms": 9.562599996570498,
+        "model_ms": 27.286400028970093,
+        "postprocess_ms": 0.043899985030293465
+      },
+      {
+        "sample_id": "T3-D0-439",
+        "end_to_end_ms": 43.00820000935346,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 558882816,
+        "preprocess_ms": 15.895700023975223,
+        "model_ms": 27.000999951269478,
+        "postprocess_ms": 0.03739999374374747
+      },
+      {
+        "sample_id": "T5-D0-134",
+        "end_to_end_ms": 36.83880000608042,
+        "process_cpu_ms": 203.125,
+        "working_set_bytes": 558923776,
+        "preprocess_ms": 11.834599950816482,
+        "model_ms": 24.887500039767474,
+        "postprocess_ms": 0.043199979700148106
+      },
+      {
+        "sample_id": "T6-D0-093",
+        "end_to_end_ms": 41.740600019693375,
+        "process_cpu_ms": 265.625,
+        "working_set_bytes": 558960640,
+        "preprocess_ms": 12.30609999038279,
+        "model_ms": 29.304200026672333,
+        "postprocess_ms": 0.04539999645203352
+      },
+      {
+        "sample_id": "T7-D0-235",
+        "end_to_end_ms": 36.206900025717914,
+        "process_cpu_ms": 234.375,
+        "working_set_bytes": 559017984,
+        "preprocess_ms": 12.106700043659657,
+        "model_ms": 23.965500004123896,
+        "postprocess_ms": 0.0439999857917428
+      },
+      {
+        "sample_id": "T9-D0-254",
+        "end_to_end_ms": 34.06219999305904,
+        "process_cpu_ms": 234.375,
+        "working_set_bytes": 559046656,
+        "preprocess_ms": 10.359699954278767,
+        "model_ms": 23.549600038677454,
+        "postprocess_ms": 0.04469999112188816
+      },
+      {
+        "sample_id": "T1-D12-032",
+        "end_to_end_ms": 38.01650000968948,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 559071232,
+        "preprocess_ms": 10.9888999722898,
+        "model_ms": 26.886300009209663,
+        "postprocess_ms": 0.0447999918833375
+      },
+      {
+        "sample_id": "T1-D2-002",
+        "end_to_end_ms": 42.69090003799647,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 559136768,
+        "preprocess_ms": 13.061199977528304,
+        "model_ms": 29.425700020510703,
+        "postprocess_ms": 0.11639995500445366
+      },
+      {
+        "sample_id": "T10-D3-021",
+        "end_to_end_ms": 36.01949999574572,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 559144960,
+        "preprocess_ms": 9.736299980431795,
+        "model_ms": 26.15910000167787,
+        "postprocess_ms": 0.04710000939667225
+      },
+      {
+        "sample_id": "T10-D3-045",
+        "end_to_end_ms": 36.079500045161694,
+        "process_cpu_ms": 234.375,
+        "working_set_bytes": 559153152,
+        "preprocess_ms": 10.008000012021512,
+        "model_ms": 25.956999976187944,
+        "postprocess_ms": 0.03950000973418355
+      },
+      {
+        "sample_id": "T12-D2-015",
+        "end_to_end_ms": 35.62099998816848,
+        "process_cpu_ms": 234.375,
+        "working_set_bytes": 559157248,
+        "preprocess_ms": 9.332899993751198,
+        "model_ms": 26.16980002494529,
+        "postprocess_ms": 0.04309997893869877
+      },
+      {
+        "sample_id": "T14-D9-028",
+        "end_to_end_ms": 37.45190001791343,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 559157248,
+        "preprocess_ms": 10.888000018894672,
+        "model_ms": 26.455199986230582,
+        "postprocess_ms": 0.03759999526664615
+      },
+      {
+        "sample_id": "T14-D9-040",
+        "end_to_end_ms": 37.29020000901073,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 559198208,
+        "preprocess_ms": 10.51950000692159,
+        "model_ms": 26.645599980838597,
+        "postprocess_ms": 0.04569999873638153
+      },
+      {
+        "sample_id": "T15-D6-008",
+        "end_to_end_ms": 34.87719997065142,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 559202304,
+        "preprocess_ms": 9.904799982905388,
+        "model_ms": 24.85829999204725,
+        "postprocess_ms": 0.04050001734867692
+      },
+      {
+        "sample_id": "T2-D12-035",
+        "end_to_end_ms": 35.74329998809844,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 559202304,
+        "preprocess_ms": 10.539799986872822,
+        "model_ms": 25.088299997150898,
+        "postprocess_ms": 0.04269997589290142
+      },
+      {
+        "sample_id": "T2-D12-043",
+        "end_to_end_ms": 34.58259999752045,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 559206400,
+        "preprocess_ms": 9.756799961905926,
+        "model_ms": 24.715400009881705,
+        "postprocess_ms": 0.03809999907389283
+      },
+      {
+        "sample_id": "T3-D8-028",
+        "end_to_end_ms": 34.24989996710792,
+        "process_cpu_ms": 218.75,
+        "working_set_bytes": 559210496,
+        "preprocess_ms": 9.126100048888475,
+        "model_ms": 25.005199946463108,
+        "postprocess_ms": 0.04150002496317029
+      },
+      {
+        "sample_id": "T7-D2-008",
+        "end_to_end_ms": 38.52020000340417,
+        "process_cpu_ms": 234.375,
+        "working_set_bytes": 559218688,
+        "preprocess_ms": 9.804299974348396,
+        "model_ms": 28.593900031410158,
+        "postprocess_ms": 0.04439998883754015
+      },
+      {
+        "sample_id": "T7-D2-032",
+        "end_to_end_ms": 38.64820004673675,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 559226880,
+        "preprocess_ms": 13.107999984640628,
+        "model_ms": 25.418700010050088,
+        "postprocess_ms": 0.04299997817724943
+      },
+      {
+        "sample_id": "T9-D10-003",
+        "end_to_end_ms": 39.5466000190936,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 552878080,
+        "preprocess_ms": 12.283499992918223,
+        "model_ms": 27.146400010678917,
+        "postprocess_ms": 0.03779999678954482
+      },
+      {
+        "sample_id": "T9-D4-009",
+        "end_to_end_ms": 36.28110000863671,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 558399488,
+        "preprocess_ms": 9.769199998117983,
+        "model_ms": 26.388500002212822,
+        "postprocess_ms": 0.04630000330507755
+      }
+    ]
+  },
+  "enhanced_patchcore": {
+    "mean_ms": 53.27301333697202,
+    "trials": 30,
+    "p50_ms": 43.782750028185546,
+    "p95_ms": 85.55459002091081,
+    "p99_ms": 97.06670200277587,
+    "mean_preprocess_ms": 14.490860004055625,
+    "mean_model_ms": 38.58375667089907,
+    "mean_postprocess_ms": 0.10576999823873241,
+    "peak_sampled_working_set_bytes": 541126656,
+    "cpu_one_core_percent": 582.6902726586226,
+    "load_ms": 158.224800019525,
+    "observations": [
+      {
+        "sample_id": "T1-D0-007",
+        "end_to_end_ms": 38.528200006112456,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 538374144,
+        "preprocess_ms": 11.074399983044714,
+        "model_ms": 27.305700001306832,
+        "postprocess_ms": 0.08030002936720848
+      },
+      {
+        "sample_id": "T1-D0-390",
+        "end_to_end_ms": 40.37960001733154,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 538406912,
+        "preprocess_ms": 12.098600040189922,
+        "model_ms": 28.09400000842288,
+        "postprocess_ms": 0.10639999527484179
+      },
+      {
+        "sample_id": "T10-D0-129",
+        "end_to_end_ms": 39.315100002568215,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 538456064,
+        "preprocess_ms": 10.638299980200827,
+        "model_ms": 28.509400028269738,
+        "postprocess_ms": 0.08600001456215978
+      },
+      {
+        "sample_id": "T11-D0-240",
+        "end_to_end_ms": 43.17339998669922,
+        "process_cpu_ms": 265.625,
+        "working_set_bytes": 538472448,
+        "preprocess_ms": 13.080800010357052,
+        "model_ms": 29.88390001701191,
+        "postprocess_ms": 0.12250000145286322
+      },
+      {
+        "sample_id": "T12-D0-259",
+        "end_to_end_ms": 49.47100003482774,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 538492928,
+        "preprocess_ms": 14.757200027815998,
+        "model_ms": 34.51839997433126,
+        "postprocess_ms": 0.1029000268317759
+      },
+      {
+        "sample_id": "T14-D0-059",
+        "end_to_end_ms": 45.55779998190701,
+        "process_cpu_ms": 265.625,
+        "working_set_bytes": 538525696,
+        "preprocess_ms": 13.29139998415485,
+        "model_ms": 32.062800019048154,
+        "postprocess_ms": 0.11629995424300432
+      },
+      {
+        "sample_id": "T15-D0-150",
+        "end_to_end_ms": 47.480400011409074,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 538546176,
+        "preprocess_ms": 16.428600007202476,
+        "model_ms": 30.86910001002252,
+        "postprocess_ms": 0.09390001650899649
+      },
+      {
+        "sample_id": "T16-D0-145",
+        "end_to_end_ms": 43.711000005714595,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 538566656,
+        "preprocess_ms": 13.147099991329014,
+        "model_ms": 30.384299985598773,
+        "postprocess_ms": 0.0885000335983932
+      },
+      {
+        "sample_id": "T2-D0-215",
+        "end_to_end_ms": 47.333599999547005,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 538587136,
+        "preprocess_ms": 14.310400001704693,
+        "model_ms": 32.84840000560507,
+        "postprocess_ms": 0.09499996667727828
+      },
+      {
+        "sample_id": "T2-D0-592",
+        "end_to_end_ms": 41.43919999478385,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 538656768,
+        "preprocess_ms": 13.203800015617162,
+        "model_ms": 28.096500027459115,
+        "postprocess_ms": 0.07039995398372412
+      },
+      {
+        "sample_id": "T3-D0-439",
+        "end_to_end_ms": 38.171300024259835,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 538742784,
+        "preprocess_ms": 10.866799973882735,
+        "model_ms": 27.172300033271313,
+        "postprocess_ms": 0.07299997378140688
+      },
+      {
+        "sample_id": "T5-D0-134",
+        "end_to_end_ms": 38.646799977868795,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 538759168,
+        "preprocess_ms": 10.257499990984797,
+        "model_ms": 28.2469000085257,
+        "postprocess_ms": 0.07910002022981644
+      },
+      {
+        "sample_id": "T6-D0-093",
+        "end_to_end_ms": 35.00089998124167,
+        "process_cpu_ms": 218.75,
+        "working_set_bytes": 538775552,
+        "preprocess_ms": 10.002399969380349,
+        "model_ms": 24.860500008799136,
+        "postprocess_ms": 0.07459998596459627
+      },
+      {
+        "sample_id": "T7-D0-235",
+        "end_to_end_ms": 35.07419995730743,
+        "process_cpu_ms": 250.0,
+        "working_set_bytes": 538800128,
+        "preprocess_ms": 10.03499998478219,
+        "model_ms": 24.90570000372827,
+        "postprocess_ms": 0.07320003351196647
+      },
+      {
+        "sample_id": "T9-D0-254",
+        "end_to_end_ms": 37.40339999785647,
+        "process_cpu_ms": 187.5,
+        "working_set_bytes": 538808320,
+        "preprocess_ms": 9.44509997498244,
+        "model_ms": 27.82309998292476,
+        "postprocess_ms": 0.07360003655776381
+      },
+      {
+        "sample_id": "T1-D12-032",
+        "end_to_end_ms": 38.79040002357215,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 538808320,
+        "preprocess_ms": 10.669800045434386,
+        "model_ms": 27.936699974816293,
+        "postprocess_ms": 0.10730000212788582
+      },
+      {
+        "sample_id": "T1-D2-002",
+        "end_to_end_ms": 43.8545000506565,
+        "process_cpu_ms": 218.75,
+        "working_set_bytes": 532570112,
+        "preprocess_ms": 12.127900030463934,
+        "model_ms": 31.547099992167205,
+        "postprocess_ms": 0.09429996134713292
+      },
+      {
+        "sample_id": "T10-D3-021",
+        "end_to_end_ms": 42.759799980558455,
+        "process_cpu_ms": 234.375,
+        "working_set_bytes": 537993216,
+        "preprocess_ms": 14.345400035381317,
+        "model_ms": 28.226599970366806,
+        "postprocess_ms": 0.10440003825351596
+      },
+      {
+        "sample_id": "T10-D3-045",
+        "end_to_end_ms": 43.53199998149648,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 538075136,
+        "preprocess_ms": 13.679300027433783,
+        "model_ms": 29.68099998543039,
+        "postprocess_ms": 0.0914999982342124
+      },
+      {
+        "sample_id": "T12-D2-015",
+        "end_to_end_ms": 40.979100042022765,
+        "process_cpu_ms": 281.25,
+        "working_set_bytes": 538107904,
+        "preprocess_ms": 10.744799976237118,
+        "model_ms": 30.06940003251657,
+        "postprocess_ms": 0.09089999366551638
+      },
+      {
+        "sample_id": "T14-D9-028",
+        "end_to_end_ms": 64.70399996032938,
+        "process_cpu_ms": 375.0,
+        "working_set_bytes": 538136576,
+        "preprocess_ms": 12.371000018902123,
+        "model_ms": 52.13510000612587,
+        "postprocess_ms": 0.11169997742399573
+      },
+      {
+        "sample_id": "T14-D9-040",
+        "end_to_end_ms": 70.06699999328703,
+        "process_cpu_ms": 375.0,
+        "working_set_bytes": 539783168,
+        "preprocess_ms": 14.056599989999086,
+        "model_ms": 55.70989998523146,
+        "postprocess_ms": 0.16589998267591
+      },
+      {
+        "sample_id": "T15-D6-008",
+        "end_to_end_ms": 71.20150001719594,
+        "process_cpu_ms": 468.75,
+        "working_set_bytes": 539811840,
+        "preprocess_ms": 19.469399994704872,
+        "model_ms": 51.514699996914715,
+        "postprocess_ms": 0.10260002454742789
+      },
+      {
+        "sample_id": "T2-D12-035",
+        "end_to_end_ms": 69.24089998938143,
+        "process_cpu_ms": 359.375,
+        "working_set_bytes": 540889088,
+        "preprocess_ms": 14.943099988158792,
+        "model_ms": 54.0739000425674,
+        "postprocess_ms": 0.12619997141882777
+      },
+      {
+        "sample_id": "T2-D12-043",
+        "end_to_end_ms": 74.97580000199378,
+        "process_cpu_ms": 468.75,
+        "working_set_bytes": 540921856,
+        "preprocess_ms": 19.68740002484992,
+        "model_ms": 55.041100014932454,
+        "postprocess_ms": 0.1047999830916524
+      },
+      {
+        "sample_id": "T3-D8-028",
+        "end_to_end_ms": 71.00680004805326,
+        "process_cpu_ms": 468.75,
+        "working_set_bytes": 540950528,
+        "preprocess_ms": 16.266899998299778,
+        "model_ms": 54.489600006490946,
+        "postprocess_ms": 0.12559996685013175
+      },
+      {
+        "sample_id": "T7-D2-008",
+        "end_to_end_ms": 80.59260004665703,
+        "process_cpu_ms": 390.625,
+        "working_set_bytes": 541036544,
+        "preprocess_ms": 18.803499988280237,
+        "model_ms": 61.48410000605509,
+        "postprocess_ms": 0.15839998377487063
+      },
+      {
+        "sample_id": "T7-D2-032",
+        "end_to_end_ms": 89.61439999984577,
+        "process_cpu_ms": 453.125,
+        "working_set_bytes": 541085696,
+        "preprocess_ms": 27.36100001493469,
+        "model_ms": 62.0098999934271,
+        "postprocess_ms": 0.12209999840706587
+      },
+      {
+        "sample_id": "T9-D10-003",
+        "end_to_end_ms": 76.07509999070317,
+        "process_cpu_ms": 421.875,
+        "working_set_bytes": 541114368,
+        "preprocess_ms": 17.61640002951026,
+        "model_ms": 58.1561999861151,
+        "postprocess_ms": 0.1708000199869275
+      },
+      {
+        "sample_id": "T9-D4-009",
+        "end_to_end_ms": 100.11060000397265,
+        "process_cpu_ms": 515.625,
+        "working_set_bytes": 541126656,
+        "preprocess_ms": 29.945900023449212,
+        "model_ms": 69.85640001948923,
+        "postprocess_ms": 0.16090000281110406
+      }
+    ]
+  }
+}

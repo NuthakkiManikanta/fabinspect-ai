@@ -1,0 +1,12 @@
+project: fabinspect-ai
+phase: 1
+compute:
+  default_device: cpu
+  allow_cuda_if_available: true
+dataset:
+  raw: dataset/raw
+  layout: langfabric_jpg_png_txt
+  scope_approval: pending
+verification:
+  output: results/dataset_verification
+  charter: documentation/CAPSTONE_CHARTER.md

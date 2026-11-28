@@ -1,0 +1,160 @@
+{
+  "cnn": {
+    "sha256": "5d0f494a360dd5ba3cac30588f81e4f7c3ad84bc3afd32aef7af169d09f6f4bf",
+    "threshold": 0.04941413551568985,
+    "preprocess": {
+      "size": [
+        224,
+        224
+      ],
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "horizontal_flip_probability": 0.5,
+      "brightness_jitter": 0.1
+    },
+    "checkpoint": "checkpoints/cnn_best.pth",
+    "size_bytes": 108481,
+    "runtime_version": "5d0f494a360dd5ba3cac30588f81e4f7c3ad84bc3afd32aef7af169d09f6f4bf"
+  },
+  "resnet18": {
+    "sha256": "e6782e3d08d3805579a7a885749e66967a8f2932d3ed270a7cbdcc5640a0c6b5",
+    "threshold": 0.32531997561454773,
+    "preprocess": {
+      "size": [
+        224,
+        224
+      ],
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "horizontal_flip_probability": 0.5,
+      "brightness_jitter": 0.1
+    },
+    "checkpoint": "checkpoints/resnet18_best.pth",
+    "size_bytes": 44790027,
+    "runtime_version": "e6782e3d08d3805579a7a885749e66967a8f2932d3ed270a7cbdcc5640a0c6b5"
+  },
+  "patchcore": {
+    "sha256": "3bc3d640a6b9a8679995c5175c22d805473939cc2e89e551558322b5c24e5333",
+    "threshold": 2.28940486907959,
+    "preprocess": {
+      "size": [
+        224,
+        224
+      ],
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "horizontal_flip_probability": 0.5,
+      "brightness_jitter": 0.1
+    },
+    "checkpoint": "checkpoints/patchcore_baseline.pth",
+    "size_bytes": 14685261,
+    "runtime_version": "3bc3d640a6b9a8679995c5175c22d805473939cc2e89e551558322b5c24e5333"
+  },
+  "padim": {
+    "sha256": "68b553764413a9b725ce9c775fca8765bc6c5909779ac256d27cd3decc32414d",
+    "threshold": 8.600720882415771,
+    "preprocess": {
+      "size": [
+        224,
+        224
+      ],
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "horizontal_flip_probability": 0.5,
+      "brightness_jitter": 0.1
+    },
+    "checkpoint": "checkpoints/padim_baseline.pth",
+    "size_bytes": 40766081,
+    "runtime_version": "68b553764413a9b725ce9c775fca8765bc6c5909779ac256d27cd3decc32414d"
+  },
+  "enhanced_patchcore": {
+    "sha256": "0fa3f24b2082800c48c038afaee8d9097d0dbb1e9fa5771a074aca6030272d79",
+    "threshold": 1.4078719019889832,
+    "preprocess": {
+      "size": [
+        224,
+        224
+      ],
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "horizontal_flip_probability": 0.5,
+      "brightness_jitter": 0.1
+    },
+    "checkpoint": "checkpoints/enhanced_patchcore.pth",
+    "size_bytes": 11589805,
+    "runtime_version": "0fa3f24b2082800c48c038afaee8d9097d0dbb1e9fa5771a074aca6030272d79"
+  },
+  "multiclass": {
+    "sha256": "cfa6817801afb7383176a4c1a22489f31159b13c7fd54eb2b49874d135c13490",
+    "threshold": 0.9719939231872559,
+    "preprocess": {
+      "size": [
+        224,
+        224
+      ],
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "classes": [
+      "Bad Edge",
+      "Scratch",
+      "Knot Yarn",
+      "Broken Warp",
+      "Wrong Draw",
+      "Backfold",
+      "Repair Mark",
+      "Dirty"
+    ],
+    "checkpoint": "checkpoints/resnet18_defect_type_best.pth",
+    "size_bytes": 44799755,
+    "runtime_version": "phase9-provisional-v1"
+  }
+}

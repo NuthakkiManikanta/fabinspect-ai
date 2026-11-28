@@ -1,0 +1,32 @@
+[
+  {
+    "KPI": "KPI-1",
+    "Status": "Exploratory target not achieved",
+    "Evidence": "AUROC 0.862, paired score difference -0.029. Formal acceptance pending."
+  },
+  {
+    "KPI": "KPI-2",
+    "Status": "Blocked",
+    "Evidence": "Approved RGB mask interpretation and pixel protocol pending."
+  },
+  {
+    "KPI": "KPI-3",
+    "Status": "Exploratory target not achieved",
+    "Evidence": "p95 85.55 ms, fixed cap 33.76 ms. Quality check uses paired AUROC, recall and tiny-subgroup detections without regression."
+  },
+  {
+    "KPI": "KPI-4",
+    "Status": "Blocked",
+    "Evidence": "Approved critical defects and operating conditions pending."
+  },
+  {
+    "KPI": "KPI-5",
+    "Status": "Blocked",
+    "Evidence": "Independent condition lineage and agreed condition-gap contract pending."
+  },
+  {
+    "KPI": "KPI-6",
+    "Status": "Exploratory target not achieved",
+    "Evidence": "ECE 0.035 vs separately calibrated frozen reference 0.024; formal acceptance pending."
+  }
+]

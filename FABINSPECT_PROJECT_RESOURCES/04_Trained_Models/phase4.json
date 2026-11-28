@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "threads": 6,
+  "workers": 0,
+  "batch_size": 16,
+  "reference_limit": null,
+  "latency_trials": 30,
+  "patchcore": {"candidates_per_image": 8, "coreset_size": 2048, "projection_dim": 32, "query_chunk": 512, "bank_chunk": 2048, "sigma": 1.0},
+  "padim": {"embedding_dims": 48, "regularisation": 0.01, "sigma": 1.0}
+}

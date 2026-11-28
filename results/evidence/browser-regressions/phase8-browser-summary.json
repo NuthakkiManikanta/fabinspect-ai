@@ -1,0 +1,25 @@
+{
+  "layouts": [
+    {
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "overflow": false
+    }
+  ],
+  "axe": [],
+  "errors": [],
+  "batch": {
+    "counts": {
+      "PASS": 1,
+      "REJECT": 1,
+      "HOLD": 1
+    },
+    "successful": 2
+  },
+  "hold": true,
+  "csv": true,
+  "roleGuard": true
+}

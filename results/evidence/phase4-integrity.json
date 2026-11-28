@@ -1,0 +1,12 @@
+{
+  "raw_paths": 13358,
+  "missing": [],
+  "extra": [],
+  "raw_metadata_newer_than_last_checksum": [],
+  "prior_raw_verification": "results/evidence/phase3-checksums.json",
+  "charter_sha256": "edf68583ca545a72862b54f9650e0e4a30abd20df4f59bad6bd4cc2d77d231e4",
+  "charter_matches": true,
+  "development_manifest_matches": true,
+  "test_manifest_opened": false,
+  "raw_file_contents_rehashed": false
+}

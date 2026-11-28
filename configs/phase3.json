@@ -1,0 +1,11 @@
+{
+  "seed": 42,
+  "device": "cpu",
+  "threads": 6,
+  "workers": 0,
+  "epochs": 3,
+  "batch_size": 16,
+  "patience": 2,
+  "cnn": {"learning_rate": 0.001, "train_limit": null, "augment": true},
+  "resnet18": {"learning_rate": 0.003, "train_limit": null, "augment": false, "cache_features": true, "fine_tune": false}
+}

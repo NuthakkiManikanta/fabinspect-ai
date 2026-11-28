@@ -1,0 +1,112 @@
+{
+  "format_version": 1,
+  "architecture": "cnn",
+  "preprocessing": {
+    "size": [
+      224,
+      224
+    ],
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "horizontal_flip_probability": 0.5,
+    "brightness_jitter": 0.1
+  },
+  "training_config": {
+    "seed": 42,
+    "device": "cpu",
+    "threads": 6,
+    "workers": 0,
+    "epochs": 1,
+    "batch_size": 16,
+    "patience": 2,
+    "learning_rate": 0.001,
+    "train_limit": null,
+    "augment": true
+  },
+  "classes": {
+    "normal": 0,
+    "defective": 1
+  },
+  "training_sample_count": 32,
+  "training_positive_count": 16,
+  "positive_loss_weight": 1.0,
+  "manifest_sha256": {
+    "train": "8f19362848cbcee60d9475c5a6bed6215df5b61e4b3a50a77eb130dd2a0ff9e5",
+    "validation": "4f54babaff2d63c78978d4de9b8cc9ae587f64023f27c56a999190614009ace1"
+  },
+  "seed": 42,
+  "training_ids_sha256": "2cc17d351f0e7d42c6debfe7a79702cb6e565075cfb6471eb8f93781c163ea01",
+  "total_parameters": 24721,
+  "trainable_parameters": 24721,
+  "pretrained_weights": null,
+  "smoke": true,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.8361376225948334,
+      "train_accuracy": 0.40625,
+      "validation_loss": 0.6935471296310425,
+      "validation": {
+        "accuracy": 0.5625,
+        "balanced_accuracy": 0.5625,
+        "precision": 0.5833333333333334,
+        "recall": 0.4375,
+        "f1": 0.5,
+        "specificity": 0.6875,
+        "auroc": 0.4375,
+        "average_precision": 0.5109696154739258,
+        "confusion_matrix": [
+          [
+            11,
+            5
+          ],
+          [
+            9,
+            7
+          ]
+        ],
+        "false_positive_rate": 0.3125,
+        "false_negative_rate": 0.5625,
+        "ece_10": 0.058834332972765
+      },
+      "seconds": 2.8165144000086
+    }
+  ],
+  "completed_epochs": 1,
+  "best_epoch": 1,
+  "threshold": 0.5005779266357422,
+  "validation": {
+    "accuracy": 0.59375,
+    "balanced_accuracy": 0.59375,
+    "precision": 0.6363636363636364,
+    "recall": 0.4375,
+    "f1": 0.5185185185185185,
+    "specificity": 0.75,
+    "auroc": 0.4375,
+    "average_precision": 0.5109696154739258,
+    "confusion_matrix": [
+      [
+        12,
+        4
+      ],
+      [
+        9,
+        7
+      ]
+    ],
+    "false_positive_rate": 0.25,
+    "false_negative_rate": 0.5625,
+    "ece_10": 0.058834332972765
+  },
+  "training_seconds": 2.853310299979057,
+  "checkpoint_bytes": 108481,
+  "validation_samples": 32
+}

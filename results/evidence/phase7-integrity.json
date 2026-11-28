@@ -1,0 +1,24 @@
+{
+  "raw_file_count": 13358,
+  "missing": [],
+  "extra": [],
+  "raw_metadata_newer_than_prior_hash": [],
+  "raw_contents_rehashed": false,
+  "prior_sha256": "results/evidence/phase3-checksums.json",
+  "charter_matches": true,
+  "manifest_hashes_match": {
+    "dataset/manifests/test.csv": true,
+    "dataset/manifests/train.csv": true,
+    "dataset/manifests/validation.csv": true,
+    "dataset/manifests/anomaly_train.csv": true
+  },
+  "artifact_identity_digest_and_threshold_verified": {
+    "cnn": true,
+    "resnet18": true,
+    "patchcore": true,
+    "padim": true,
+    "enhanced_patchcore": true
+  },
+  "main_database_seeded_users": 0,
+  "main_database_inspections": 0
+}

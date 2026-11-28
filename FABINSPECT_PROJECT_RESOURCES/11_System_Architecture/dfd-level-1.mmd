@@ -1,0 +1,12 @@
+flowchart TD
+    n0["Authorised browser submits upload"]
+    n1["Auth validates session against SQLite"]
+    n2["Inspection service decodes and runs prediction"]
+    n3["Trusted checkpoint store supplies weights and thresholds"]
+    n4["Write result to SQLite and protected maps to local disk"]
+    n5["Return decision and authenticated artifact links"]
+    n0 --> n1
+    n1 --> n2
+    n3 --> n2
+    n2 --> n4
+    n4 --> n5

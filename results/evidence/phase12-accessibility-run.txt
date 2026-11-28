@@ -1,0 +1,32 @@
+
+> fabinspect-frontend@1.0.0 e2e
+> node tests/run-browser.mjs --grep Phase 12
+
+[WebServer] INFO:     Started server process [17888]
+[WebServer] INFO:     Waiting for application startup.
+[WebServer] INFO:     Application startup complete.
+[WebServer] INFO:     Uvicorn running on http://127.0.0.1:8038 (Press CTRL+C to quit)
+[WebServer] INFO:     request_id=3c155f3f-7598-43d6-a277-b87dd71d756a method=GET status=200 elapsed_ms=611.9
+[WebServer] (node:20176) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 1 test using 1 worker
+
+(node:6768) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] INFO:     request_id=106160e0-ce69-442a-b37a-8b6597058de0 method=GET status=401 elapsed_ms=205.7
+[WebServer] INFO:     request_id=777fe50d-9d6c-489e-af91-d97e56420b27 method=POST status=200 elapsed_ms=103.1
+[WebServer] INFO:     request_id=02c417f3-76a4-4e1a-b1f0-5f408d7514d2 method=GET status=200 elapsed_ms=10.9
+[WebServer] INFO:     request_id=f0359f0a-18aa-49ca-a227-12f621b475bf method=GET status=200 elapsed_ms=26.5
+[WebServer] INFO:     request_id=a73d7f0b-0f69-4c7b-bfa1-e5248fa73347 method=GET status=200 elapsed_ms=80.6
+[WebServer] INFO:     request_id=82f2c3fe-eeb3-41a1-9489-26868fda02e3 method=GET status=200 elapsed_ms=78.4
+[WebServer] INFO:     request_id=b8382214-4b8f-46c0-a54d-6aa74b51d94a method=GET status=200 elapsed_ms=75.7
+[WebServer] INFO:     request_id=d3025e79-7527-4579-a47c-8a7baa32bb90 method=GET status=200 elapsed_ms=8.0
+[WebServer] INFO:     request_id=6c455a5f-2791-4382-9c85-2c6a7dfeea48 method=GET status=200 elapsed_ms=1793.0
+[WebServer] INFO:     request_id=61405a1b-48d7-4a6e-85b1-95df842d7b15 method=GET status=200 elapsed_ms=968.4
+[WebServer] INFO:     request_id=a9821598-1f25-48ff-ad81-c30c6bca6349 method=GET status=200 elapsed_ms=5.8
+[WebServer] INFO:     request_id=d6e1bc71-0c6f-4dce-aea9-ca116e34c54f method=GET status=200 elapsed_ms=15.3
+[WebServer] INFO:     request_id=c683e7cf-d773-492a-8002-f297d8d6d964 method=GET status=200 elapsed_ms=12.4
+  ok 1 tests\phase12.spec.ts:6:1 › Phase 12 keyboard, protected routes and responsive accessibility (6.7s)
+
+  1 passed (39.3s)

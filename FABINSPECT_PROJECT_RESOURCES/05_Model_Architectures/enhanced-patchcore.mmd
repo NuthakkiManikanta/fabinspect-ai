@@ -1,0 +1,16 @@
+flowchart TD
+    n0["Letterboxed RGB 3×224×224"]
+    n1["Frozen ResNet18 layer2/layer3; bounded 28×28 grid"]
+    n2["Projected 96-dimensional deep descriptor"]
+    n3["112-side grayscale Gabor responses: scales 4/8, four orientations"]
+    n4["Normalise and fuse descriptors; texture weight .35"]
+    n5["Fit 768-vector candidate coreset on normal training only"]
+    n6["Chunked nearest distances → spatial grid and maximum raw score"]
+    n7["Saved threshold; optional calibrated output, exploratory localisation"]
+    n0 --> n1
+    n1 --> n2
+    n2 --> n3
+    n3 --> n4
+    n4 --> n5
+    n5 --> n6
+    n6 --> n7

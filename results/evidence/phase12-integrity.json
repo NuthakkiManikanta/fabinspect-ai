@@ -1,0 +1,34 @@
+{
+  "checkpoints": {
+    "cnn": {
+      "hash": "5d0f494a360dd5ba3cac30588f81e4f7c3ad84bc3afd32aef7af169d09f6f4bf",
+      "saved_threshold_identical_bytes": 0.04941413551568985
+    },
+    "resnet18": {
+      "hash": "e6782e3d08d3805579a7a885749e66967a8f2932d3ed270a7cbdcc5640a0c6b5",
+      "saved_threshold_identical_bytes": 0.32531997561454773
+    },
+    "patchcore": {
+      "hash": "3bc3d640a6b9a8679995c5175c22d805473939cc2e89e551558322b5c24e5333",
+      "saved_threshold_identical_bytes": 2.28940486907959
+    },
+    "padim": {
+      "hash": "68b553764413a9b725ce9c775fca8765bc6c5909779ac256d27cd3decc32414d",
+      "saved_threshold_identical_bytes": 8.600720882415771
+    },
+    "enhanced_patchcore": {
+      "hash": "0fa3f24b2082800c48c038afaee8d9097d0dbb1e9fa5771a074aca6030272d79",
+      "saved_threshold_identical_bytes": 1.4078719019889832
+    },
+    "multiclass": {
+      "hash": "cfa6817801afb7383176a4c1a22489f31159b13c7fd54eb2b49874d135c13490",
+      "saved_threshold_identical_bytes": 0.9719939231872559
+    }
+  },
+  "unchanged_source_artifacts": {
+    "documentation/CAPSTONE_CHARTER.md": "edf68583ca545a72862b54f9650e0e4a30abd20df4f59bad6bd4cc2d77d231e4",
+    "dataset/manifests/anomaly_train.csv": "b19a592f46b589b7d3d028f18cbd52bd6721eceac3498736b2e2fd5c007aa0f3",
+    "dataset/manifests/train.csv": "8f19362848cbcee60d9475c5a6bed6215df5b61e4b3a50a77eb130dd2a0ff9e5",
+    "dataset/manifests/validation.csv": "4f54babaff2d63c78978d4de9b8cc9ae587f64023f27c56a999190614009ace1"
+  }
+}

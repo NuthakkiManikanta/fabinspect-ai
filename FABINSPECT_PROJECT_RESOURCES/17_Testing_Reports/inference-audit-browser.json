@@ -1,0 +1,20 @@
+{
+    "url":  "http://localhost:8501",
+    "health":  "ok",
+    "browser_model":  "resnet18",
+    "browser_uploads":  [
+                            "JPEG",
+                            "PNG",
+                            "invalid JPEG"
+                        ],
+    "browser_decisions":  [
+                              "PASS",
+                              "REJECT",
+                              "HOLD"
+                          ],
+    "browser_csv_control_visible":  true,
+    "browser_csv_download_tested":  false,
+    "valid_matrix_predictions":  60,
+    "matrix_holds":  0,
+    "automated_tests_passed":  47
+}

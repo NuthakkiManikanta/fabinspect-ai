@@ -1,0 +1,16 @@
+{
+  "scopes": [
+    "Complete Fabric Inspection desktop",
+    "Production Line empty state at 390px"
+  ],
+  "keyboard": true,
+  "requestedReducedMotion": true,
+  "desktop": [],
+  "mobile": [],
+  "developmentServerNavigation": [
+    {
+      "duration_ms": 405.19999998807907,
+      "dom_interactive_ms": 39.5
+    }
+  ]
+}

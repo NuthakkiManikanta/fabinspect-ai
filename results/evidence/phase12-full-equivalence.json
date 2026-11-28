@@ -1,0 +1,13 @@
+{
+  "count": 955,
+  "decision_counts": {
+    "defective/REJECT": 79,
+    "defective/PASS": 3,
+    "normal/PASS": 791,
+    "normal/REJECT": 82
+  },
+  "differences": [],
+  "max_binary_score_delta": 0.0,
+  "max_type_score_delta": 0.0,
+  "frozen_evaluation": "phase10-evaluation.json"
+}

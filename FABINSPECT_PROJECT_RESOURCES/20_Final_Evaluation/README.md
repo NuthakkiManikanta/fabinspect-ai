@@ -1,0 +1,3 @@
+# Phase 13 evaluation evidence
+
+This section contains the frozen protocol, all final development metrics and per-image predictions, matching checkpoints and thresholds, raw benchmarks, automated reports, the updated traceability matrix, and representative screenshots. The 938 held-out image, caption and mask contents remained sealed. Formal pixel scoring and independent acceptance are pending. The controlled research comparison did not meet KPI-1, KPI-3 or KPI-6. KPI-2, KPI-4 and KPI-5 remain blocked. See the original engineering crosswalk for the approval, scope, annotation and reproduction limitations.

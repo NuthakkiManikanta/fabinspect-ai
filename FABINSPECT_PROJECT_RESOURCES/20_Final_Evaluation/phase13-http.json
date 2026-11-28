@@ -1,0 +1,199 @@
+{
+  "ready_seconds": 10.02451940003084,
+  "first_defective_request": {
+    "sample": "T1-D12-032.jpg",
+    "seconds": 0.5615232000127435,
+    "decision": "REJECT",
+    "database_seconds": 0.0025904999929480255
+  },
+  "warm_uploads": [
+    {
+      "sample": "T1-D0-005.jpg",
+      "seconds": 0.04660350002814084,
+      "decision": "PASS",
+      "database_seconds": 0.0009939000010490417
+    },
+    {
+      "sample": "T1-D0-007.jpg",
+      "seconds": 0.045226799964439124,
+      "decision": "PASS",
+      "database_seconds": 0.001136499980930239
+    },
+    {
+      "sample": "T1-D0-012.jpg",
+      "seconds": 0.0444671000004746,
+      "decision": "PASS",
+      "database_seconds": 0.0009680999792180955
+    },
+    {
+      "sample": "T1-D0-018.jpg",
+      "seconds": 0.04403779999120161,
+      "decision": "PASS",
+      "database_seconds": 0.0010264000156894326
+    },
+    {
+      "sample": "T1-D0-054.jpg",
+      "seconds": 0.04496130003826693,
+      "decision": "PASS",
+      "database_seconds": 0.0009841000428423285
+    },
+    {
+      "sample": "T1-D0-058.jpg",
+      "seconds": 0.04383199999574572,
+      "decision": "PASS",
+      "database_seconds": 0.0010091000003740191
+    },
+    {
+      "sample": "T1-D0-059.jpg",
+      "seconds": 0.04603080003289506,
+      "decision": "PASS",
+      "database_seconds": 0.0010923999943770468
+    },
+    {
+      "sample": "T1-D0-061.jpg",
+      "seconds": 0.0623321000020951,
+      "decision": "PASS",
+      "database_seconds": 0.0011453000479377806
+    },
+    {
+      "sample": "T1-D0-067.jpg",
+      "seconds": 0.04460970003856346,
+      "decision": "PASS",
+      "database_seconds": 0.0009920000447891653
+    },
+    {
+      "sample": "T1-D0-086.jpg",
+      "seconds": 0.05254369997419417,
+      "decision": "PASS",
+      "database_seconds": 0.00103859999217093
+    },
+    {
+      "sample": "T1-D0-101.jpg",
+      "seconds": 0.04364910000003874,
+      "decision": "PASS",
+      "database_seconds": 0.0009900000295601785
+    },
+    {
+      "sample": "T1-D0-107.jpg",
+      "seconds": 0.04239630000665784,
+      "decision": "PASS",
+      "database_seconds": 0.0009778999956324697
+    },
+    {
+      "sample": "T1-D0-108.jpg",
+      "seconds": 0.04389259999152273,
+      "decision": "PASS",
+      "database_seconds": 0.001006399979814887
+    },
+    {
+      "sample": "T1-D0-113.jpg",
+      "seconds": 0.053394999995362014,
+      "decision": "PASS",
+      "database_seconds": 0.001030400046147406
+    },
+    {
+      "sample": "T1-D0-116.jpg",
+      "seconds": 0.04457080003339797,
+      "decision": "PASS",
+      "database_seconds": 0.001001099997665733
+    },
+    {
+      "sample": "T1-D12-032.jpg",
+      "seconds": 0.2064840000239201,
+      "decision": "REJECT",
+      "database_seconds": 0.0009926999919116497
+    },
+    {
+      "sample": "T1-D12-035.jpg",
+      "seconds": 0.22520530002657324,
+      "decision": "REJECT",
+      "database_seconds": 0.0012438999838195741
+    },
+    {
+      "sample": "T1-D2-002.jpg",
+      "seconds": 0.24538760003633797,
+      "decision": "REJECT",
+      "database_seconds": 0.001132100005634129
+    },
+    {
+      "sample": "T1-D2-008.jpg",
+      "seconds": 0.2391959000378847,
+      "decision": "REJECT",
+      "database_seconds": 0.0011476000072434545
+    },
+    {
+      "sample": "T1-D2-018.jpg",
+      "seconds": 0.20987339998828247,
+      "decision": "REJECT",
+      "database_seconds": 0.001000199990812689
+    },
+    {
+      "sample": "T1-D2-027.jpg",
+      "seconds": 0.23054090002551675,
+      "decision": "REJECT",
+      "database_seconds": 0.0010389999952167273
+    },
+    {
+      "sample": "T1-D8-003.jpg",
+      "seconds": 0.22294250002596527,
+      "decision": "REJECT",
+      "database_seconds": 0.0011252999538555741
+    },
+    {
+      "sample": "T1-D8-006.jpg",
+      "seconds": 0.23469150002347305,
+      "decision": "REJECT",
+      "database_seconds": 0.0011264999629929662
+    },
+    {
+      "sample": "T1-D8-008.jpg",
+      "seconds": 0.22118210000917315,
+      "decision": "REJECT",
+      "database_seconds": 0.0011190999648533762
+    },
+    {
+      "sample": "T10-D3-001.jpg",
+      "seconds": 0.23616329999640584,
+      "decision": "REJECT",
+      "database_seconds": 0.001361900009214878
+    },
+    {
+      "sample": "T10-D3-020.jpg",
+      "seconds": 0.21342799998819828,
+      "decision": "REJECT",
+      "database_seconds": 0.0010369999799877405
+    },
+    {
+      "sample": "T10-D3-021.jpg",
+      "seconds": 0.2135621000197716,
+      "decision": "REJECT",
+      "database_seconds": 0.0011826000409200788
+    },
+    {
+      "sample": "T10-D3-031.jpg",
+      "seconds": 0.22560870001325384,
+      "decision": "REJECT",
+      "database_seconds": 0.0015095999697223306
+    },
+    {
+      "sample": "T10-D3-036.jpg",
+      "seconds": 0.2114415999967605,
+      "decision": "REJECT",
+      "database_seconds": 0.0012393000070005655
+    },
+    {
+      "sample": "T10-D3-038.jpg",
+      "seconds": 0.3403472999925725,
+      "decision": "REJECT",
+      "database_seconds": 0.0014998000115156174
+    }
+  ],
+  "warm_summary": {
+    "n": 30,
+    "median_ms": 134.4080500130076,
+    "p95_ms": 242.60133503703398
+  },
+  "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "logical_cpus": 16,
+  "host_memory_bytes": 16785178624
+}

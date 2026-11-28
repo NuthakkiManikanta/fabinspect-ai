@@ -1,0 +1,13 @@
+
+> fabinspect-frontend@1.0.0 test
+> vitest run
+
+
+ RUN  v4.1.12 C:/Users/[local-user]/Documents/fabinspect-ai/frontend
+
+
+ Test Files  1 passed (1)
+      Tests  10 passed (10)
+   Start at  13:34:59
+   Duration  3.59s (transform 336ms, setup 0ms, import 1.89s, tests 226ms, environment 1.19s)
+

@@ -1,0 +1,16 @@
+flowchart TD
+    n0["Frozen training / development-only manifests"]
+    n1["Ingest verified binary or provisional caption targets"]
+    n2["CNN / binary ResNet18 supervised training"]
+    n3["Normal-only PatchCore / PaDiM / Enhanced fitting"]
+    n4["Frozen-feature Multiclass ResNet18 head training"]
+    n5["Validation model selection and stored thresholds"]
+    n6["Immutable checkpoints, scores and run records"]
+    n0 --> n1
+    n1 --> n2
+    n0 --> n3
+    n1 --> n4
+    n2 --> n5
+    n3 --> n5
+    n4 --> n5
+    n5 --> n6

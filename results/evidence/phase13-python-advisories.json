@@ -1,0 +1,599 @@
+[
+  {
+    "name": "altair",
+    "installed": "6.3.0",
+    "queried_release": "6.3.0",
+    "url": "https://pypi.org/pypi/altair/6.3.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "annotated-doc",
+    "installed": "0.0.7",
+    "queried_release": "0.0.7",
+    "url": "https://pypi.org/pypi/annotated-doc/0.0.7/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "annotated-types",
+    "installed": "0.8.0",
+    "queried_release": "0.8.0",
+    "url": "https://pypi.org/pypi/annotated-types/0.8.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "anyio",
+    "installed": "4.16.0",
+    "queried_release": "4.16.0",
+    "url": "https://pypi.org/pypi/anyio/4.16.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "argon2-cffi",
+    "installed": "25.1.0",
+    "queried_release": "25.1.0",
+    "url": "https://pypi.org/pypi/argon2-cffi/25.1.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "argon2-cffi-bindings",
+    "installed": "26.2.0",
+    "queried_release": "26.2.0",
+    "url": "https://pypi.org/pypi/argon2-cffi-bindings/26.2.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "attrs",
+    "installed": "26.1.0",
+    "queried_release": "26.1.0",
+    "url": "https://pypi.org/pypi/attrs/26.1.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "certifi",
+    "installed": "2026.11.20",
+    "queried_release": "2026.11.20",
+    "url": "https://pypi.org/pypi/certifi/2026.11.20/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "cffi",
+    "installed": "2.1.1",
+    "queried_release": "2.1.1",
+    "url": "https://pypi.org/pypi/cffi/2.1.1/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "charset-normalizer",
+    "installed": "3.5.3",
+    "queried_release": "3.5.3",
+    "url": "https://pypi.org/pypi/charset-normalizer/3.5.3/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "click",
+    "installed": "8.5.1",
+    "queried_release": "8.5.1",
+    "url": "https://pypi.org/pypi/click/8.5.1/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "cloudpickle",
+    "installed": "3.1.3",
+    "queried_release": "3.1.3",
+    "url": "https://pypi.org/pypi/cloudpickle/3.1.3/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "contourpy",
+    "installed": "1.4.0",
+    "queried_release": "1.4.0",
+    "url": "https://pypi.org/pypi/contourpy/1.4.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "cycler",
+    "installed": "0.12.1",
+    "queried_release": "0.12.1",
+    "url": "https://pypi.org/pypi/cycler/0.12.1/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "fastapi",
+    "installed": "0.165.0",
+    "queried_release": "0.165.0",
+    "url": "https://pypi.org/pypi/fastapi/0.165.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "filelock",
+    "installed": "4.3.1",
+    "queried_release": "4.3.1",
+    "url": "https://pypi.org/pypi/filelock/4.3.1/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "fonttools",
+    "installed": "4.69.1",
+    "queried_release": "4.69.1",
+    "url": "https://pypi.org/pypi/fonttools/4.69.1/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "fsspec",
+    "installed": "2026.9.0",
+    "queried_release": "2026.9.0",
+    "url": "https://pypi.org/pypi/fsspec/2026.9.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "h11",
+    "installed": "0.16.0",
+    "queried_release": "0.16.0",
+    "url": "https://pypi.org/pypi/h11/0.16.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "httpcore",
+    "installed": "1.0.9",
+    "queried_release": "1.0.9",
+    "url": "https://pypi.org/pypi/httpcore/1.0.9/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "httpx",
+    "installed": "0.29.0",
+    "queried_release": "0.29.0",
+    "url": "https://pypi.org/pypi/httpx/0.29.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "idna",
+    "installed": "3.20",
+    "queried_release": "3.20",
+    "url": "https://pypi.org/pypi/idna/3.20/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "itsdangerous",
+    "installed": "2.2.0",
+    "queried_release": "2.2.0",
+    "url": "https://pypi.org/pypi/itsdangerous/2.2.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "Jinja2",
+    "installed": "3.1.6",
+    "queried_release": "3.1.6",
+    "url": "https://pypi.org/pypi/Jinja2/3.1.6/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "joblib",
+    "installed": "1.6.0",
+    "queried_release": "1.6.0",
+    "url": "https://pypi.org/pypi/joblib/1.6.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "jsonschema",
+    "installed": "4.26.0",
+    "queried_release": "4.26.0",
+    "url": "https://pypi.org/pypi/jsonschema/4.26.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "jsonschema-specifications",
+    "installed": "2025.9.1",
+    "queried_release": "2025.9.1",
+    "url": "https://pypi.org/pypi/jsonschema-specifications/2025.9.1/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "kiwisolver",
+    "installed": "1.5.1",
+    "queried_release": "1.5.1",
+    "url": "https://pypi.org/pypi/kiwisolver/1.5.1/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "MarkupSafe",
+    "installed": "3.0.4",
+    "queried_release": "3.0.4",
+    "url": "https://pypi.org/pypi/MarkupSafe/3.0.4/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "matplotlib",
+    "installed": "3.11.2",
+    "queried_release": "3.11.2",
+    "url": "https://pypi.org/pypi/matplotlib/3.11.2/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "mpmath",
+    "installed": "1.3.0",
+    "queried_release": "1.3.0",
+    "url": "https://pypi.org/pypi/mpmath/1.3.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "narwhals",
+    "installed": "2.29.0",
+    "queried_release": "2.29.0",
+    "url": "https://pypi.org/pypi/narwhals/2.29.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "networkx",
+    "installed": "3.7",
+    "queried_release": "3.7",
+    "url": "https://pypi.org/pypi/networkx/3.7/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "numpy",
+    "installed": "2.5.5",
+    "queried_release": "2.5.5",
+    "url": "https://pypi.org/pypi/numpy/2.5.5/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "opentelemetry-api",
+    "installed": "1.45.2",
+    "queried_release": "1.45.2",
+    "url": "https://pypi.org/pypi/opentelemetry-api/1.45.2/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "packaging",
+    "installed": "26.4",
+    "queried_release": "26.4",
+    "url": "https://pypi.org/pypi/packaging/26.4/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "pandas",
+    "installed": "3.1.1",
+    "queried_release": "3.1.1",
+    "url": "https://pypi.org/pypi/pandas/3.1.1/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "pillow",
+    "installed": "13.0.0",
+    "queried_release": "13.0.0",
+    "url": "https://pypi.org/pypi/pillow/13.0.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "pip",
+    "installed": "26.3",
+    "queried_release": "26.3",
+    "url": "https://pypi.org/pypi/pip/26.3/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "protobuf",
+    "installed": "7.36.2",
+    "queried_release": "7.36.2",
+    "url": "https://pypi.org/pypi/protobuf/7.36.2/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "psutil",
+    "installed": "7.2.2",
+    "queried_release": "7.2.2",
+    "url": "https://pypi.org/pypi/psutil/7.2.2/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "pyarrow",
+    "installed": "26.0.1",
+    "queried_release": "26.0.1",
+    "url": "https://pypi.org/pypi/pyarrow/26.0.1/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "pycparser",
+    "installed": "3.12",
+    "queried_release": "3.12",
+    "url": "https://pypi.org/pypi/pycparser/3.12/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "pydantic",
+    "installed": "2.14.4",
+    "queried_release": "2.14.4",
+    "url": "https://pypi.org/pypi/pydantic/2.14.4/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "pydantic_core",
+    "installed": "2.50.5",
+    "queried_release": "2.50.5",
+    "url": "https://pypi.org/pypi/pydantic_core/2.50.5/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "pydeck",
+    "installed": "0.9.3",
+    "queried_release": "0.9.3",
+    "url": "https://pypi.org/pypi/pydeck/0.9.3/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "pyparsing",
+    "installed": "3.3.3",
+    "queried_release": "3.3.3",
+    "url": "https://pypi.org/pypi/pyparsing/3.3.3/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "python-dateutil",
+    "installed": "4.0.0",
+    "queried_release": "4.0.0",
+    "url": "https://pypi.org/pypi/python-dateutil/4.0.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "python-multipart",
+    "installed": "0.0.34",
+    "queried_release": "0.0.34",
+    "url": "https://pypi.org/pypi/python-multipart/0.0.34/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "referencing",
+    "installed": "0.37.0",
+    "queried_release": "0.37.0",
+    "url": "https://pypi.org/pypi/referencing/0.37.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "requests",
+    "installed": "2.34.2",
+    "queried_release": "2.34.2",
+    "url": "https://pypi.org/pypi/requests/2.34.2/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "rpds-py",
+    "installed": "2026.9.1",
+    "queried_release": "2026.9.1",
+    "url": "https://pypi.org/pypi/rpds-py/2026.9.1/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "scikit-learn",
+    "installed": "1.9.1",
+    "queried_release": "1.9.1",
+    "url": "https://pypi.org/pypi/scikit-learn/1.9.1/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "scipy",
+    "installed": "1.18.1",
+    "queried_release": "1.18.1",
+    "url": "https://pypi.org/pypi/scipy/1.18.1/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "setuptools",
+    "installed": "81.0.0",
+    "queried_release": "81.0.0",
+    "url": "https://pypi.org/pypi/setuptools/81.0.0/json",
+    "status": "checked",
+    "advisories": [
+      {
+        "id": "PYSEC-2026-3447",
+        "aliases": [
+          "CVE-2026-59890",
+          "GHSA-h35f-9h28-mq5c"
+        ],
+        "fixed_in": [
+          "83.0.0"
+        ],
+        "link": "https://osv.dev/vulnerability/PYSEC-2026-3447"
+      },
+      {
+        "id": "GHSA-h35f-9h28-mq5c",
+        "aliases": [
+          "BIT-setuptools-2026-59890",
+          "CVE-2026-59890",
+          "PYSEC-2026-3447"
+        ],
+        "fixed_in": [
+          "83.0.0"
+        ],
+        "link": "https://osv.dev/vulnerability/GHSA-h35f-9h28-mq5c"
+      },
+      {
+        "id": "GHSA-xmj3-9gf7-h52w",
+        "aliases": [],
+        "fixed_in": [
+          "84.1.0"
+        ],
+        "link": "https://osv.dev/vulnerability/GHSA-xmj3-9gf7-h52w"
+      }
+    ]
+  },
+  {
+    "name": "SQLAlchemy",
+    "installed": "2.1.9",
+    "queried_release": "2.1.9",
+    "url": "https://pypi.org/pypi/SQLAlchemy/2.1.9/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "starlette",
+    "installed": "1.10.0",
+    "queried_release": "1.10.0",
+    "url": "https://pypi.org/pypi/starlette/1.10.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "streamlit",
+    "installed": "1.67.0",
+    "queried_release": "1.67.0",
+    "url": "https://pypi.org/pypi/streamlit/1.67.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "sympy",
+    "installed": "1.14.0",
+    "queried_release": "1.14.0",
+    "url": "https://pypi.org/pypi/sympy/1.14.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "threadpoolctl",
+    "installed": "3.8.0",
+    "queried_release": "3.8.0",
+    "url": "https://pypi.org/pypi/threadpoolctl/3.8.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "torch",
+    "installed": "2.11.0+cpu",
+    "queried_release": "2.11.0",
+    "url": "https://pypi.org/pypi/torch/2.11.0/json",
+    "status": "upstream_base_release_only",
+    "advisories": [
+      {
+        "id": "GHSA-rrmf-rvhw-rf47",
+        "aliases": [
+          "BIT-pytorch-2025-3000",
+          "CVE-2025-3000",
+          "PYSEC-2025-194"
+        ],
+        "fixed_in": [
+          "2.13.0"
+        ],
+        "link": "https://osv.dev/vulnerability/GHSA-rrmf-rvhw-rf47"
+      }
+    ]
+  },
+  {
+    "name": "torchvision",
+    "installed": "0.26.0+cpu",
+    "queried_release": "0.26.0",
+    "url": "https://pypi.org/pypi/torchvision/0.26.0/json",
+    "status": "upstream_base_release_only",
+    "advisories": []
+  },
+  {
+    "name": "typing-inspection",
+    "installed": "0.4.5",
+    "queried_release": "0.4.5",
+    "url": "https://pypi.org/pypi/typing-inspection/0.4.5/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "typing_extensions",
+    "installed": "4.16.0",
+    "queried_release": "4.16.0",
+    "url": "https://pypi.org/pypi/typing_extensions/4.16.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "tzdata",
+    "installed": "2026.6",
+    "queried_release": "2026.6",
+    "url": "https://pypi.org/pypi/tzdata/2026.6/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "urllib3",
+    "installed": "2.8.0",
+    "queried_release": "2.8.0",
+    "url": "https://pypi.org/pypi/urllib3/2.8.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "uvicorn",
+    "installed": "0.54.0",
+    "queried_release": "0.54.0",
+    "url": "https://pypi.org/pypi/uvicorn/0.54.0/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "watchdog",
+    "installed": "7.1.1",
+    "queried_release": "7.1.1",
+    "url": "https://pypi.org/pypi/watchdog/7.1.1/json",
+    "status": "checked",
+    "advisories": []
+  },
+  {
+    "name": "websockets",
+    "installed": "17.4",
+    "queried_release": "17.4",
+    "url": "https://pypi.org/pypi/websockets/17.4/json",
+    "status": "checked",
+    "advisories": []
+  }
+]

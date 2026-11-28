@@ -1,0 +1,10 @@
+{
+  "anonymous_production": 401,
+  "url": "http://127.0.0.1:5173",
+  "status": 200,
+  "framing": [
+    "DENY"
+  ],
+  "readiness": "ready",
+  "scheduler_patch": "2026-11-27T19:05:23.4910266+05:30"
+}

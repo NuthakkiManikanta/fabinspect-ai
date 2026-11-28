@@ -1,0 +1,358 @@
+{
+  "samples": 6384,
+  "labels": {
+    "defective": 590,
+    "normal": 5794
+  },
+  "defective_fraction": 0.09241854636591479,
+  "reported_defect_names": {
+    "dirty": 105,
+    "line": 63,
+    "scratch": 75,
+    "oil stain": 3,
+    "bad edge": 99,
+    "loose weft": 15,
+    "backfold": 60,
+    "wrong draw": 24,
+    "broken warp": 30,
+    "knot yarn": 64,
+    "warp direction defect": 10,
+    "repair mark": 42
+  },
+  "defects_by_texture": {
+    "T1": {
+      "dirty": 36,
+      "line": 28
+    },
+    "T2": {
+      "dirty": 52
+    },
+    "T3": {
+      "dirty": 17,
+      "line": 35
+    },
+    "T4": {
+      "knot yarn": 9
+    },
+    "T5": {
+      "warp direction defect": 10
+    },
+    "T6": {
+      "loose weft": 12
+    },
+    "T7": {
+      "bad edge": 45,
+      "knot yarn": 18
+    },
+    "T8": {
+      "knot yarn": 13
+    },
+    "T9": {
+      "repair mark": 42,
+      "knot yarn": 24
+    },
+    "T10": {
+      "scratch": 75
+    },
+    "T11": {
+      "oil stain": 3
+    },
+    "T12": {
+      "bad edge": 54
+    },
+    "T13": {
+      "loose weft": 3
+    },
+    "T14": {
+      "backfold": 60
+    },
+    "T15": {
+      "wrong draw": 24
+    },
+    "T16": {
+      "broken warp": 30
+    }
+  },
+  "image_sizes": {
+    "1024x1024": 6384
+  },
+  "luminance_64x64": {
+    "defective": {
+      "count": 590,
+      "mean_luminance": 157.71054190942797,
+      "mean_within_image_luminance_sd": 24.13973440118665
+    },
+    "normal": {
+      "count": 5794,
+      "mean_luminance": 160.5473121271736,
+      "mean_within_image_luminance_sd": 14.621176693379587
+    }
+  },
+  "partitions": {
+    "train": {
+      "total": 4491,
+      "labels": {
+        "normal": 4073,
+        "defective": 418
+      },
+      "textures": {
+        "T1": {
+          "normal": 436,
+          "defective": 45
+        },
+        "T2": {
+          "normal": 420,
+          "defective": 36
+        },
+        "T3": {
+          "normal": 343,
+          "defective": 36
+        },
+        "T4": {
+          "normal": 230,
+          "defective": 9
+        },
+        "T5": {
+          "normal": 237,
+          "defective": 7
+        },
+        "T6": {
+          "normal": 208,
+          "defective": 8
+        },
+        "T7": {
+          "normal": 252,
+          "defective": 44
+        },
+        "T8": {
+          "normal": 218,
+          "defective": 12
+        },
+        "T9": {
+          "normal": 179,
+          "defective": 46
+        },
+        "T10": {
+          "normal": 231,
+          "defective": 53
+        },
+        "T11": {
+          "normal": 208,
+          "defective": 2
+        },
+        "T12": {
+          "normal": 258,
+          "defective": 38
+        },
+        "T13": {
+          "normal": 208,
+          "defective": 2
+        },
+        "T14": {
+          "normal": 208,
+          "defective": 42
+        },
+        "T15": {
+          "normal": 208,
+          "defective": 17
+        },
+        "T16": {
+          "normal": 229,
+          "defective": 21
+        }
+      }
+    },
+    "validation": {
+      "total": 955,
+      "labels": {
+        "normal": 873,
+        "defective": 82
+      },
+      "textures": {
+        "T1": {
+          "normal": 93,
+          "defective": 9
+        },
+        "T2": {
+          "normal": 90,
+          "defective": 8
+        },
+        "T3": {
+          "normal": 73,
+          "defective": 8
+        },
+        "T4": {
+          "normal": 30,
+          "defective": 0
+        },
+        "T5": {
+          "normal": 51,
+          "defective": 1
+        },
+        "T6": {
+          "normal": 44,
+          "defective": 2
+        },
+        "T7": {
+          "normal": 54,
+          "defective": 9
+        },
+        "T8": {
+          "normal": 70,
+          "defective": 0
+        },
+        "T9": {
+          "normal": 38,
+          "defective": 10
+        },
+        "T10": {
+          "normal": 49,
+          "defective": 11
+        },
+        "T11": {
+          "normal": 44,
+          "defective": 0
+        },
+        "T12": {
+          "normal": 55,
+          "defective": 8
+        },
+        "T13": {
+          "normal": 44,
+          "defective": 0
+        },
+        "T14": {
+          "normal": 45,
+          "defective": 9
+        },
+        "T15": {
+          "normal": 44,
+          "defective": 3
+        },
+        "T16": {
+          "normal": 49,
+          "defective": 4
+        }
+      }
+    },
+    "test": {
+      "total": 938,
+      "labels": {
+        "normal": 848,
+        "defective": 90
+      },
+      "textures": {
+        "T1": {
+          "normal": 93,
+          "defective": 10
+        },
+        "T2": {
+          "normal": 90,
+          "defective": 8
+        },
+        "T3": {
+          "normal": 74,
+          "defective": 8
+        },
+        "T4": {
+          "normal": 31,
+          "defective": 0
+        },
+        "T5": {
+          "normal": 51,
+          "defective": 2
+        },
+        "T6": {
+          "normal": 45,
+          "defective": 2
+        },
+        "T7": {
+          "normal": 54,
+          "defective": 10
+        },
+        "T8": {
+          "normal": 36,
+          "defective": 1
+        },
+        "T9": {
+          "normal": 39,
+          "defective": 10
+        },
+        "T10": {
+          "normal": 50,
+          "defective": 11
+        },
+        "T11": {
+          "normal": 45,
+          "defective": 1
+        },
+        "T12": {
+          "normal": 56,
+          "defective": 8
+        },
+        "T13": {
+          "normal": 45,
+          "defective": 1
+        },
+        "T14": {
+          "normal": 45,
+          "defective": 9
+        },
+        "T15": {
+          "normal": 45,
+          "defective": 4
+        },
+        "T16": {
+          "normal": 49,
+          "defective": 5
+        }
+      }
+    }
+  },
+  "class_weights": {
+    "normal": 0.5513135281119568,
+    "defective": 5.37200956937799
+  },
+  "development_only": true,
+  "independent_acceptance": false,
+  "seed": 42,
+  "leakage": {
+    "overlapping_sample_ids": 0,
+    "crossing_related_groups": 0,
+    "source_groups_known": 0,
+    "groups": 5051,
+    "group_size_histogram": {
+      "1": 4817,
+      "2": 126,
+      "3": 37,
+      "4": 16,
+      "99": 1,
+      "152": 1,
+      "12": 1,
+      "36": 1,
+      "24": 2,
+      "41": 1,
+      "6": 4,
+      "7": 7,
+      "5": 13,
+      "9": 3,
+      "17": 1,
+      "10": 2,
+      "23": 1,
+      "14": 1,
+      "8": 3,
+      "11": 5,
+      "40": 1,
+      "20": 1,
+      "16": 1,
+      "28": 1,
+      "29": 1,
+      "13": 1,
+      "218": 1,
+      "70": 1
+    },
+    "exact_groups": 0,
+    "visual_links": 8908,
+    "overlap_links": 0
+  }
+}

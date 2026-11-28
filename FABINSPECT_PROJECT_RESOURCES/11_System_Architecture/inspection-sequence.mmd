@@ -1,0 +1,11 @@
+sequenceDiagram
+    participant N0 as Browser
+    participant N1 as FastAPI
+    participant N2 as Inference
+    participant N3 as Local storage
+    N0->>N1: Bearer + multipart image
+    N1->>N2: Authorise, validate and invoke
+    N2->>N1: Decision, score and optional map
+    N1->>N3: Persist inspection and protected artifacts
+    N3->>N1: Return committed inspection identifier
+    N1->>N0: Response with statuses and protected links

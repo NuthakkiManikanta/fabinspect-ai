@@ -1,0 +1,12 @@
+flowchart TD
+    n0["RGB resized to 3×224×224, ImageNet normalisation"]
+    n1["Frozen ImageNet V1 ResNet18 with identity fc"]
+    n2["Global average pooling → 512-dimensional image features"]
+    n3["Trained linear 512→8 head"]
+    n4["Eight uncalibrated softmax scores"]
+    n5["Top score below saved threshold → Unknown; else provisional type"]
+    n0 --> n1
+    n1 --> n2
+    n2 --> n3
+    n3 --> n4
+    n4 --> n5

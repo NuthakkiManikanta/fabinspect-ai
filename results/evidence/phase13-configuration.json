@@ -1,0 +1,307 @@
+{
+  "protocol_sha256": "f3a89d23dce9f5e6cfa29ef4e42891518504db8d63875560f9463cdd47f993e7",
+  "charter_sha256": "edf68583ca545a72862b54f9650e0e4a30abd20df4f59bad6bd4cc2d77d231e4",
+  "models": {
+    "cnn": {
+      "sha256": "5d0f494a360dd5ba3cac30588f81e4f7c3ad84bc3afd32aef7af169d09f6f4bf",
+      "threshold": 0.04941413551568985,
+      "preprocess": {
+        "size": [
+          224,
+          224
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "horizontal_flip_probability": 0.5,
+        "brightness_jitter": 0.1
+      }
+    },
+    "resnet18": {
+      "sha256": "e6782e3d08d3805579a7a885749e66967a8f2932d3ed270a7cbdcc5640a0c6b5",
+      "threshold": 0.32531997561454773,
+      "preprocess": {
+        "size": [
+          224,
+          224
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "horizontal_flip_probability": 0.5,
+        "brightness_jitter": 0.1
+      }
+    },
+    "patchcore": {
+      "sha256": "3bc3d640a6b9a8679995c5175c22d805473939cc2e89e551558322b5c24e5333",
+      "threshold": 2.28940486907959,
+      "preprocess": {
+        "size": [
+          224,
+          224
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "horizontal_flip_probability": 0.5,
+        "brightness_jitter": 0.1
+      }
+    },
+    "padim": {
+      "sha256": "68b553764413a9b725ce9c775fca8765bc6c5909779ac256d27cd3decc32414d",
+      "threshold": 8.600720882415771,
+      "preprocess": {
+        "size": [
+          224,
+          224
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "horizontal_flip_probability": 0.5,
+        "brightness_jitter": 0.1
+      }
+    },
+    "enhanced_patchcore": {
+      "sha256": "0fa3f24b2082800c48c038afaee8d9097d0dbb1e9fa5771a074aca6030272d79",
+      "threshold": 1.4078719019889832,
+      "preprocess": {
+        "size": [
+          224,
+          224
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "horizontal_flip_probability": 0.5,
+        "brightness_jitter": 0.1
+      }
+    },
+    "multiclass": {
+      "sha256": "cfa6817801afb7383176a4c1a22489f31159b13c7fd54eb2b49874d135c13490",
+      "threshold": 0.9719939231872559,
+      "preprocess": {
+        "size": [
+          224,
+          224
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "classes": [
+        "Bad Edge",
+        "Scratch",
+        "Knot Yarn",
+        "Broken Warp",
+        "Wrong Draw",
+        "Backfold",
+        "Repair Mark",
+        "Dirty"
+      ]
+    }
+  },
+  "head": null,
+  "working_source_sha256": "87ae534aeef2fa45061c39ff0bffce1aa00b49d821478a2a1fb82c6f458eef6b",
+  "parts": {
+    "train": {
+      "rows": 4491,
+      "labels": {
+        "defective": 418,
+        "normal": 4073
+      },
+      "texture_counts": {
+        "T1": 481,
+        "T10": 284,
+        "T11": 210,
+        "T12": 296,
+        "T13": 210,
+        "T14": 250,
+        "T15": 225,
+        "T16": 250,
+        "T2": 456,
+        "T3": 379,
+        "T4": 239,
+        "T5": 244,
+        "T6": 216,
+        "T7": 296,
+        "T8": 230,
+        "T9": 225
+      },
+      "sha256": "8f19362848cbcee60d9475c5a6bed6215df5b61e4b3a50a77eb130dd2a0ff9e5"
+    },
+    "validation": {
+      "rows": 955,
+      "labels": {
+        "defective": 82,
+        "normal": 873
+      },
+      "texture_counts": {
+        "T1": 102,
+        "T10": 60,
+        "T12": 63,
+        "T14": 54,
+        "T15": 47,
+        "T16": 53,
+        "T2": 98,
+        "T3": 81,
+        "T5": 52,
+        "T6": 46,
+        "T7": 63,
+        "T9": 48,
+        "T11": 44,
+        "T13": 44,
+        "T4": 30,
+        "T8": 70
+      },
+      "sha256": "4f54babaff2d63c78978d4de9b8cc9ae587f64023f27c56a999190614009ace1"
+    },
+    "test": {
+      "rows": 938,
+      "labels": {
+        "defective": 90,
+        "normal": 848
+      },
+      "texture_counts": {
+        "T1": 103,
+        "T10": 61,
+        "T11": 46,
+        "T12": 64,
+        "T13": 46,
+        "T14": 54,
+        "T15": 49,
+        "T16": 54,
+        "T2": 98,
+        "T3": 82,
+        "T5": 53,
+        "T6": 47,
+        "T7": 64,
+        "T8": 37,
+        "T9": 49,
+        "T4": 31
+      },
+      "sha256": "ffe689324f809f8bbbdbf73600bd223f1a6b4766ecba96951a30b98750b1fcc0"
+    }
+  },
+  "heldout_contents_opened": false,
+  "python": "3.13.0",
+  "torch": "2.11.0+cpu",
+  "sqlite": "3.45.3",
+  "os": "Windows-11-10.0.26300-SP0",
+  "torch_threads": 3,
+  "requirements_sha256": "2f37f2296f4adcc5cf15d5298f87081014c3b5f80c617d682eec5ab8d424f0fa",
+  "npm_lock_sha256": "f3902a30fb92b4a84a5d43e0f2ec01210bed988418b286e854fed326a06138fe",
+  "python_packages": {
+    "altair": "6.3.0",
+    "annotated-doc": "0.0.7",
+    "annotated-types": "0.8.0",
+    "anyio": "4.16.0",
+    "argon2-cffi": "25.1.0",
+    "argon2-cffi-bindings": "26.2.0",
+    "attrs": "26.1.0",
+    "certifi": "2026.11.20",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.3",
+    "click": "8.5.1",
+    "cloudpickle": "3.1.3",
+    "contourpy": "1.4.0",
+    "cycler": "0.12.1",
+    "fastapi": "0.165.0",
+    "filelock": "4.3.1",
+    "fonttools": "4.69.1",
+    "fsspec": "2026.9.0",
+    "h11": "0.16.0",
+    "httpcore": "1.0.9",
+    "httpx": "0.29.0",
+    "idna": "3.20",
+    "itsdangerous": "2.2.0",
+    "Jinja2": "3.1.6",
+    "joblib": "1.6.0",
+    "jsonschema": "4.26.0",
+    "jsonschema-specifications": "2025.9.1",
+    "kiwisolver": "1.5.1",
+    "MarkupSafe": "3.0.4",
+    "matplotlib": "3.11.2",
+    "mpmath": "1.3.0",
+    "narwhals": "2.29.0",
+    "networkx": "3.7",
+    "numpy": "2.5.5",
+    "opentelemetry-api": "1.45.2",
+    "packaging": "26.4",
+    "pandas": "3.1.1",
+    "pillow": "13.0.0",
+    "pip": "26.3",
+    "protobuf": "7.36.2",
+    "psutil": "7.2.2",
+    "pyarrow": "26.0.1",
+    "pycparser": "3.12",
+    "pydantic": "2.14.4",
+    "pydantic_core": "2.50.5",
+    "pydeck": "0.9.3",
+    "pyparsing": "3.3.3",
+    "python-dateutil": "4.0.0",
+    "python-multipart": "0.0.34",
+    "referencing": "0.37.0",
+    "requests": "2.34.2",
+    "rpds-py": "2026.9.1",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "setuptools": "81.0.0",
+    "SQLAlchemy": "2.1.9",
+    "starlette": "1.10.0",
+    "streamlit": "1.67.0",
+    "sympy": "1.14.0",
+    "threadpoolctl": "3.8.0",
+    "torch": "2.11.0+cpu",
+    "torchvision": "0.26.0+cpu",
+    "typing_extensions": "4.16.0",
+    "typing-inspection": "0.4.5",
+    "tzdata": "2026.6",
+    "urllib3": "2.8.0",
+    "uvicorn": "0.54.0",
+    "watchdog": "7.1.1",
+    "websockets": "17.4"
+  }
+}

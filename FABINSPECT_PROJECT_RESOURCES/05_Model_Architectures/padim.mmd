@@ -1,0 +1,12 @@
+flowchart TD
+    n0["Letterboxed RGB 3×224×224"]
+    n1["Frozen ImageNet ResNet18 layer1, layer2 and layer3"]
+    n2["Select 48 channels and align to layer1 grid (56×56)"]
+    n3["Fit per-location normal-only Gaussian moments and regularised covariance"]
+    n4["Cholesky Mahalanobis distances → spatial grid"]
+    n5["Image score → saved threshold; restore original-resolution map"]
+    n0 --> n1
+    n1 --> n2
+    n2 --> n3
+    n3 --> n4
+    n4 --> n5

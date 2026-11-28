@@ -1,0 +1,31 @@
+image,texture,provisional_label,prediction,top_candidate,score,status,annotation_source
+DEMO_IMAGES/NORMAL/T1-D0-617.jpg,T1,Normal,Dirty,Dirty,0.9913384914398193,CLASSIFIED,dataset/raw/LangFabric/LangFabric/normal/T1-D0-617.txt
+DEMO_IMAGES/NORMAL/T10-D0-324.jpg,T10,Normal,Scratch,Scratch,0.9973350167274475,CLASSIFIED,dataset/raw/LangFabric/LangFabric/normal/T10-D0-324.txt
+DEMO_IMAGES/NORMAL/T11-D0-287.jpg,T11,Normal,,Dirty,0.4635811150074005,UNKNOWN,dataset/raw/LangFabric/LangFabric/normal/T11-D0-287.txt
+DEMO_IMAGES/NORMAL/T12-D0-369.jpg,T12,Normal,,Knot Yarn,0.7700291275978088,UNKNOWN,dataset/raw/LangFabric/LangFabric/normal/T12-D0-369.txt
+DEMO_IMAGES/NORMAL/T13-D0-286.jpg,T13,Normal,,Knot Yarn,0.8545023202896118,UNKNOWN,dataset/raw/LangFabric/LangFabric/normal/T13-D0-286.txt
+DEMO_IMAGES/NORMAL/T14-D0-297.jpg,T14,Normal,Knot Yarn,Knot Yarn,0.9790017604827881,CLASSIFIED,dataset/raw/LangFabric/LangFabric/normal/T14-D0-297.txt
+DEMO_IMAGES/NORMAL/T15-D0-293.jpg,T15,Normal,,Knot Yarn,0.9689491987228394,UNKNOWN,dataset/raw/LangFabric/LangFabric/normal/T15-D0-293.txt
+DEMO_IMAGES/NORMAL/T16-D0-327.jpg,T16,Normal,,Knot Yarn,0.8646166920661926,UNKNOWN,dataset/raw/LangFabric/LangFabric/normal/T16-D0-327.txt
+DEMO_IMAGES/NORMAL/T2-D0-598.jpg,T2,Normal,Dirty,Dirty,0.999646782875061,CLASSIFIED,dataset/raw/LangFabric/LangFabric/normal/T2-D0-598.txt
+DEMO_IMAGES/NORMAL/T3-D0-486.jpg,T3,Normal,,Wrong Draw,0.886728048324585,UNKNOWN,dataset/raw/LangFabric/LangFabric/normal/T3-D0-486.txt
+DEMO_IMAGES/NORMAL/T4-D0-228.jpg,T4,Normal,,Knot Yarn,0.9613144993782043,UNKNOWN,dataset/raw/LangFabric/LangFabric/normal/T4-D0-228.txt
+DEMO_IMAGES/NORMAL/T5-D0-333.jpg,T5,Normal,Knot Yarn,Knot Yarn,0.97266685962677,CLASSIFIED,dataset/raw/LangFabric/LangFabric/normal/T5-D0-333.txt
+DEMO_IMAGES/NORMAL/T6-D0-293.jpg,T6,Normal,,Knot Yarn,0.9697650074958801,UNKNOWN,dataset/raw/LangFabric/LangFabric/normal/T6-D0-293.txt
+DEMO_IMAGES/NORMAL/T7-D0-344.jpg,T7,Normal,Knot Yarn,Knot Yarn,0.99813312292099,CLASSIFIED,dataset/raw/LangFabric/LangFabric/normal/T7-D0-344.txt
+DEMO_IMAGES/NORMAL/T8-D0-297.jpg,T8,Normal,,Knot Yarn,0.7640209197998047,UNKNOWN,dataset/raw/LangFabric/LangFabric/normal/T8-D0-297.txt
+DEMO_IMAGES/NORMAL/T9-D0-254.jpg,T9,Normal,Knot Yarn,Knot Yarn,0.9984034895896912,CLASSIFIED,dataset/raw/LangFabric/LangFabric/normal/T9-D0-254.txt
+DEMO_IMAGES/DEFECTIVE/Dirty/T1-D12-032.jpg,T1,Dirty,Dirty,Dirty,0.9871511459350586,CLASSIFIED,dataset/raw/LangFabric/LangFabric/defect/T1-D12-032.txt
+DEMO_IMAGES/DEFECTIVE/Dirty/T1-D12-035.jpg,T1,Dirty,Dirty,Dirty,0.9790943264961243,CLASSIFIED,dataset/raw/LangFabric/LangFabric/defect/T1-D12-035.txt
+DEMO_IMAGES/DEFECTIVE/Scratch/T10-D3-001.jpg,T10,Scratch,Scratch,Scratch,0.9999555349349976,CLASSIFIED,dataset/raw/LangFabric/LangFabric/defect/T10-D3-001.txt
+DEMO_IMAGES/DEFECTIVE/Scratch/T10-D3-021.jpg,T10,Scratch,Scratch,Scratch,0.9719940423965454,CLASSIFIED,dataset/raw/LangFabric/LangFabric/defect/T10-D3-021.txt
+DEMO_IMAGES/DEFECTIVE/Bad_Edge/T12-D2-005.jpg,T12,Bad Edge,Bad Edge,Bad Edge,0.9997382760047913,CLASSIFIED,dataset/raw/LangFabric/LangFabric/defect/T12-D2-005.txt
+DEMO_IMAGES/DEFECTIVE/Backfold/T14-D9-016.jpg,T14,Backfold,Backfold,Backfold,0.999713122844696,CLASSIFIED,dataset/raw/LangFabric/LangFabric/defect/T14-D9-016.txt
+DEMO_IMAGES/DEFECTIVE/Wrong_Draw/T15-D6-008.jpg,T15,Wrong Draw,Wrong Draw,Wrong Draw,0.9992824196815491,CLASSIFIED,dataset/raw/LangFabric/LangFabric/defect/T15-D6-008.txt
+DEMO_IMAGES/DEFECTIVE/Wrong_Draw/T15-D6-021.jpg,T15,Wrong Draw,Wrong Draw,Wrong Draw,0.9992029070854187,CLASSIFIED,dataset/raw/LangFabric/LangFabric/defect/T15-D6-021.txt
+DEMO_IMAGES/DEFECTIVE/Broken_Warp/T16-D5-001.jpg,T16,Broken Warp,Broken Warp,Broken Warp,0.9940314888954163,CLASSIFIED,dataset/raw/LangFabric/LangFabric/defect/T16-D5-001.txt
+DEMO_IMAGES/DEFECTIVE/Broken_Warp/T16-D5-024.jpg,T16,Broken Warp,Broken Warp,Broken Warp,0.9734662771224976,CLASSIFIED,dataset/raw/LangFabric/LangFabric/defect/T16-D5-024.txt
+DEMO_IMAGES/DEFECTIVE/Bad_Edge/T7-D2-032.jpg,T7,Bad Edge,Bad Edge,Bad Edge,0.993739128112793,CLASSIFIED,dataset/raw/LangFabric/LangFabric/defect/T7-D2-032.txt
+DEMO_IMAGES/DEFECTIVE/Knot_Yarn/T7-D4-002.jpg,T7,Knot Yarn,Knot Yarn,Knot Yarn,0.9979668259620667,CLASSIFIED,dataset/raw/LangFabric/LangFabric/defect/T7-D4-002.txt
+DEMO_IMAGES/DEFECTIVE/Knot_Yarn/T7-D4-016.jpg,T7,Knot Yarn,Knot Yarn,Knot Yarn,0.9938299059867859,CLASSIFIED,dataset/raw/LangFabric/LangFabric/defect/T7-D4-016.txt
+DEMO_IMAGES/DEFECTIVE/Repair_Mark/T9-D10-003.jpg,T9,Repair Mark,Repair Mark,Repair Mark,0.9958083629608154,CLASSIFIED,dataset/raw/LangFabric/LangFabric/defect/T9-D10-003.txt

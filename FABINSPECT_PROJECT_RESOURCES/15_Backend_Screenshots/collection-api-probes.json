@@ -1,0 +1,19 @@
+{
+  "scope": "Current isolated loopback fixture",
+  "health": {
+    "status": "ok"
+  },
+  "readiness": {
+    "status": "ready"
+  },
+  "capturedCategories": [
+    "Dirty",
+    "Scratch",
+    "Bad Edge",
+    "Backfold",
+    "Wrong Draw",
+    "Broken Warp",
+    "Knot Yarn",
+    "Repair Mark"
+  ]
+}

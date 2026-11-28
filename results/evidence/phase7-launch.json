@@ -1,0 +1,7 @@
+{
+  "/health": 200,
+  "/ready": 200,
+  "/docs": 200,
+  "/openapi.json": 200,
+  "protected_history": 401
+}

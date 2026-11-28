@@ -1,0 +1,2235 @@
+{
+  "variant": "A2_GABOR",
+  "configuration": {
+    "layers": [
+      2,
+      3
+    ],
+    "grid": 28,
+    "border": "bounded",
+    "texture": [
+      "gabor"
+    ],
+    "texture_side": 112,
+    "gabor_wavelengths": [
+      4,
+      8
+    ],
+    "gabor_orientations": 4,
+    "texture_weight": 0.35,
+    "deep_dims": 96,
+    "bank_size": 768,
+    "query_chunk": 512,
+    "bank_chunk": 1024,
+    "sigma": 1.0,
+    "score": "max",
+    "top_fraction": 0.005
+  },
+  "thresholds": {
+    "cnn": 0.04941413551568985,
+    "resnet18": 0.32531997561454773,
+    "patchcore": 2.28940486907959,
+    "padim": 8.600720882415771,
+    "enhanced_patchcore": 1.4078719019889832
+  },
+  "full_reference_count": 4073,
+  "fit_seconds": 175.4747206000029,
+  "artifact_sha256": "0fa3f24b2082800c48c038afaee8d9097d0dbb1e9fa5771a074aca6030272d79",
+  "artifact_bytes": 11589805,
+  "memory_bank_shape": [
+    768,
+    104
+  ],
+  "pilot_reference_count": 1024,
+  "development_counts": {
+    "tuning": {
+      "defective": 40,
+      "normal": 472
+    },
+    "calibration": {
+      "defective": 18,
+      "normal": 178
+    },
+    "evaluation": {
+      "defective": 24,
+      "normal": 223
+    }
+  },
+  "evaluation": {
+    "cnn": {
+      "accuracy": 0.8340080971659919,
+      "balanced_accuracy": 0.7779334828101645,
+      "precision": 0.3333333333333333,
+      "recall": 0.7083333333333334,
+      "f1": 0.4533333333333333,
+      "specificity": 0.8475336322869955,
+      "auroc": 0.8712630792227205,
+      "average_precision": 0.6524792227511742,
+      "confusion_matrix": [
+        [
+          189,
+          34
+        ],
+        [
+          7,
+          17
+        ]
+      ],
+      "false_positive_rate": 0.15246636771300448,
+      "false_negative_rate": 0.2916666666666667,
+      "tiny": {
+        "count": 3,
+        "detected": 3,
+        "sample_ids": [
+          "T7-D4-007",
+          "T9-D4-003",
+          "T9-D4-009"
+        ]
+      },
+      "edge_caption": {
+        "count": 17,
+        "detected": 11,
+        "sample_ids": [
+          "T1-D2-002",
+          "T1-D2-027",
+          "T10-D3-021",
+          "T10-D3-045",
+          "T12-D2-015",
+          "T12-D2-037",
+          "T15-D6-008",
+          "T2-D12-035",
+          "T2-D12-043",
+          "T3-D8-024",
+          "T3-D8-028",
+          "T7-D2-008",
+          "T7-D2-032",
+          "T7-D4-007",
+          "T9-D10-003",
+          "T9-D4-003",
+          "T9-D4-009"
+        ]
+      }
+    },
+    "resnet18": {
+      "accuracy": 0.8947368421052632,
+      "balanced_accuracy": 0.9231128550074739,
+      "precision": 0.4791666666666667,
+      "recall": 0.9583333333333334,
+      "f1": 0.6388888888888888,
+      "specificity": 0.8878923766816144,
+      "auroc": 0.9781390134529148,
+      "average_precision": 0.8869463732586524,
+      "confusion_matrix": [
+        [
+          198,
+          25
+        ],
+        [
+          1,
+          23
+        ]
+      ],
+      "false_positive_rate": 0.11210762331838565,
+      "false_negative_rate": 0.041666666666666664,
+      "tiny": {
+        "count": 3,
+        "detected": 2,
+        "sample_ids": [
+          "T7-D4-007",
+          "T9-D4-003",
+          "T9-D4-009"
+        ]
+      },
+      "edge_caption": {
+        "count": 17,
+        "detected": 16,
+        "sample_ids": [
+          "T1-D2-002",
+          "T1-D2-027",
+          "T10-D3-021",
+          "T10-D3-045",
+          "T12-D2-015",
+          "T12-D2-037",
+          "T15-D6-008",
+          "T2-D12-035",
+          "T2-D12-043",
+          "T3-D8-024",
+          "T3-D8-028",
+          "T7-D2-008",
+          "T7-D2-032",
+          "T7-D4-007",
+          "T9-D10-003",
+          "T9-D4-003",
+          "T9-D4-009"
+        ]
+      }
+    },
+    "patchcore": {
+      "accuracy": 0.8987854251012146,
+      "balanced_accuracy": 0.8323991031390134,
+      "precision": 0.4864864864864865,
+      "recall": 0.75,
+      "f1": 0.5901639344262295,
+      "specificity": 0.9147982062780269,
+      "auroc": 0.891255605381166,
+      "average_precision": 0.7163105866798564,
+      "confusion_matrix": [
+        [
+          204,
+          19
+        ],
+        [
+          6,
+          18
+        ]
+      ],
+      "false_positive_rate": 0.08520179372197309,
+      "false_negative_rate": 0.25,
+      "tiny": {
+        "count": 3,
+        "detected": 0,
+        "sample_ids": [
+          "T7-D4-007",
+          "T9-D4-003",
+          "T9-D4-009"
+        ]
+      },
+      "edge_caption": {
+        "count": 17,
+        "detected": 13,
+        "sample_ids": [
+          "T1-D2-002",
+          "T1-D2-027",
+          "T10-D3-021",
+          "T10-D3-045",
+          "T12-D2-015",
+          "T12-D2-037",
+          "T15-D6-008",
+          "T2-D12-035",
+          "T2-D12-043",
+          "T3-D8-024",
+          "T3-D8-028",
+          "T7-D2-008",
+          "T7-D2-032",
+          "T7-D4-007",
+          "T9-D10-003",
+          "T9-D4-003",
+          "T9-D4-009"
+        ]
+      }
+    },
+    "padim": {
+      "accuracy": 0.8097165991902834,
+      "balanced_accuracy": 0.8016629297458894,
+      "precision": 0.3114754098360656,
+      "recall": 0.7916666666666666,
+      "f1": 0.4470588235294118,
+      "specificity": 0.8116591928251121,
+      "auroc": 0.8649103139013453,
+      "average_precision": 0.6249891558290428,
+      "confusion_matrix": [
+        [
+          181,
+          42
+        ],
+        [
+          5,
+          19
+        ]
+      ],
+      "false_positive_rate": 0.18834080717488788,
+      "false_negative_rate": 0.20833333333333334,
+      "tiny": {
+        "count": 3,
+        "detected": 1,
+        "sample_ids": [
+          "T7-D4-007",
+          "T9-D4-003",
+          "T9-D4-009"
+        ]
+      },
+      "edge_caption": {
+        "count": 17,
+        "detected": 13,
+        "sample_ids": [
+          "T1-D2-002",
+          "T1-D2-027",
+          "T10-D3-021",
+          "T10-D3-045",
+          "T12-D2-015",
+          "T12-D2-037",
+          "T15-D6-008",
+          "T2-D12-035",
+          "T2-D12-043",
+          "T3-D8-024",
+          "T3-D8-028",
+          "T7-D2-008",
+          "T7-D2-032",
+          "T7-D4-007",
+          "T9-D10-003",
+          "T9-D4-003",
+          "T9-D4-009"
+        ]
+      }
+    },
+    "enhanced_patchcore": {
+      "accuracy": 0.8259109311740891,
+      "balanced_accuracy": 0.7920403587443946,
+      "precision": 0.32727272727272727,
+      "recall": 0.75,
+      "f1": 0.45569620253164556,
+      "specificity": 0.8340807174887892,
+      "auroc": 0.8619207772795217,
+      "average_precision": 0.744792431640427,
+      "confusion_matrix": [
+        [
+          186,
+          37
+        ],
+        [
+          6,
+          18
+        ]
+      ],
+      "false_positive_rate": 0.16591928251121077,
+      "false_negative_rate": 0.25,
+      "tiny": {
+        "count": 3,
+        "detected": 0,
+        "sample_ids": [
+          "T7-D4-007",
+          "T9-D4-003",
+          "T9-D4-009"
+        ]
+      },
+      "edge_caption": {
+        "count": 17,
+        "detected": 12,
+        "sample_ids": [
+          "T1-D2-002",
+          "T1-D2-027",
+          "T10-D3-021",
+          "T10-D3-045",
+          "T12-D2-015",
+          "T12-D2-037",
+          "T15-D6-008",
+          "T2-D12-035",
+          "T2-D12-043",
+          "T3-D8-024",
+          "T3-D8-028",
+          "T7-D2-008",
+          "T7-D2-032",
+          "T7-D4-007",
+          "T9-D10-003",
+          "T9-D4-003",
+          "T9-D4-009"
+        ]
+      }
+    }
+  },
+  "full_validation_diagnostic": {
+    "cnn": {
+      "accuracy": 0.7905759162303665,
+      "balanced_accuracy": 0.7639063504037102,
+      "precision": 0.25210084033613445,
+      "recall": 0.7317073170731707,
+      "f1": 0.375,
+      "specificity": 0.7961053837342497,
+      "auroc": 0.867013103120722,
+      "average_precision": 0.6151760150466637,
+      "confusion_matrix": [
+        [
+          695,
+          178
+        ],
+        [
+          22,
+          60
+        ]
+      ],
+      "false_positive_rate": 0.20389461626575028,
+      "false_negative_rate": 0.2682926829268293,
+      "tiny": {
+        "count": 9,
+        "detected": 7,
+        "sample_ids": [
+          "T7-D4-002",
+          "T7-D4-005",
+          "T7-D4-007",
+          "T7-D4-010",
+          "T7-D4-016",
+          "T9-D4-001",
+          "T9-D4-003",
+          "T9-D4-009",
+          "T9-D4-019"
+        ]
+      },
+      "edge_caption": {
+        "count": 59,
+        "detected": 42,
+        "sample_ids": [
+          "T1-D12-035",
+          "T1-D2-002",
+          "T1-D2-008",
+          "T1-D2-018",
+          "T1-D2-027",
+          "T1-D8-003",
+          "T1-D8-006",
+          "T1-D8-008",
+          "T10-D3-020",
+          "T10-D3-021",
+          "T10-D3-044",
+          "T10-D3-045",
+          "T12-D2-005",
+          "T12-D2-015",
+          "T12-D2-016",
+          "T12-D2-027",
+          "T12-D2-029",
+          "T12-D2-036",
+          "T12-D2-037",
+          "T12-D2-039",
+          "T15-D6-008",
+          "T15-D6-013",
+          "T15-D6-021",
+          "T2-D12-005",
+          "T2-D12-021",
+          "T2-D12-023",
+          "T2-D12-031",
+          "T2-D12-035",
+          "T2-D12-040",
+          "T2-D12-043",
+          "T2-D12-047",
+          "T3-D2-002",
+          "T3-D2-012",
+          "T3-D8-014",
+          "T3-D8-017",
+          "T3-D8-018",
+          "T3-D8-024",
+          "T3-D8-028",
+          "T3-D8-029",
+          "T5-D11-010",
+          "T6-D1-003",
+          "T7-D2-006",
+          "T7-D2-008",
+          "T7-D2-017",
+          "T7-D2-032",
+          "T7-D4-002",
+          "T7-D4-005",
+          "T7-D4-007",
+          "T7-D4-010",
+          "T7-D4-016",
+          "T9-D10-003",
+          "T9-D10-015",
+          "T9-D10-016",
+          "T9-D10-024",
+          "T9-D10-029",
+          "T9-D10-040",
+          "T9-D4-001",
+          "T9-D4-003",
+          "T9-D4-009"
+        ]
+      }
+    },
+    "resnet18": {
+      "accuracy": 0.9109947643979057,
+      "balanced_accuracy": 0.9347428268097113,
+      "precision": 0.4906832298136646,
+      "recall": 0.9634146341463414,
+      "f1": 0.6502057613168725,
+      "specificity": 0.9060710194730813,
+      "auroc": 0.9840611292710866,
+      "average_precision": 0.9080319104315525,
+      "confusion_matrix": [
+        [
+          791,
+          82
+        ],
+        [
+          3,
+          79
+        ]
+      ],
+      "false_positive_rate": 0.09392898052691867,
+      "false_negative_rate": 0.036585365853658534,
+      "tiny": {
+        "count": 9,
+        "detected": 7,
+        "sample_ids": [
+          "T7-D4-002",
+          "T7-D4-005",
+          "T7-D4-007",
+          "T7-D4-010",
+          "T7-D4-016",
+          "T9-D4-001",
+          "T9-D4-003",
+          "T9-D4-009",
+          "T9-D4-019"
+        ]
+      },
+      "edge_caption": {
+        "count": 59,
+        "detected": 57,
+        "sample_ids": [
+          "T1-D12-035",
+          "T1-D2-002",
+          "T1-D2-008",
+          "T1-D2-018",
+          "T1-D2-027",
+          "T1-D8-003",
+          "T1-D8-006",
+          "T1-D8-008",
+          "T10-D3-020",
+          "T10-D3-021",
+          "T10-D3-044",
+          "T10-D3-045",
+          "T12-D2-005",
+          "T12-D2-015",
+          "T12-D2-016",
+          "T12-D2-027",
+          "T12-D2-029",
+          "T12-D2-036",
+          "T12-D2-037",
+          "T12-D2-039",
+          "T15-D6-008",
+          "T15-D6-013",
+          "T15-D6-021",
+          "T2-D12-005",
+          "T2-D12-021",
+          "T2-D12-023",
+          "T2-D12-031",
+          "T2-D12-035",
+          "T2-D12-040",
+          "T2-D12-043",
+          "T2-D12-047",
+          "T3-D2-002",
+          "T3-D2-012",
+          "T3-D8-014",
+          "T3-D8-017",
+          "T3-D8-018",
+          "T3-D8-024",
+          "T3-D8-028",
+          "T3-D8-029",
+          "T5-D11-010",
+          "T6-D1-003",
+          "T7-D2-006",
+          "T7-D2-008",
+          "T7-D2-017",
+          "T7-D2-032",
+          "T7-D4-002",
+          "T7-D4-005",
+          "T7-D4-007",
+          "T7-D4-010",
+          "T7-D4-016",
+          "T9-D10-003",
+          "T9-D10-015",
+          "T9-D10-016",
+          "T9-D10-024",
+          "T9-D10-029",
+          "T9-D10-040",
+          "T9-D4-001",
+          "T9-D4-003",
+          "T9-D4-009"
+        ]
+      }
+    },
+    "patchcore": {
+      "accuracy": 0.900523560209424,
+      "balanced_accuracy": 0.8074693375799737,
+      "precision": 0.44881889763779526,
+      "recall": 0.6951219512195121,
+      "f1": 0.5454545454545454,
+      "specificity": 0.9198167239404352,
+      "auroc": 0.8709943284999861,
+      "average_precision": 0.644627072067694,
+      "confusion_matrix": [
+        [
+          803,
+          70
+        ],
+        [
+          25,
+          57
+        ]
+      ],
+      "false_positive_rate": 0.08018327605956473,
+      "false_negative_rate": 0.3048780487804878,
+      "tiny": {
+        "count": 9,
+        "detected": 0,
+        "sample_ids": [
+          "T7-D4-002",
+          "T7-D4-005",
+          "T7-D4-007",
+          "T7-D4-010",
+          "T7-D4-016",
+          "T9-D4-001",
+          "T9-D4-003",
+          "T9-D4-009",
+          "T9-D4-019"
+        ]
+      },
+      "edge_caption": {
+        "count": 59,
+        "detected": 43,
+        "sample_ids": [
+          "T1-D12-035",
+          "T1-D2-002",
+          "T1-D2-008",
+          "T1-D2-018",
+          "T1-D2-027",
+          "T1-D8-003",
+          "T1-D8-006",
+          "T1-D8-008",
+          "T10-D3-020",
+          "T10-D3-021",
+          "T10-D3-044",
+          "T10-D3-045",
+          "T12-D2-005",
+          "T12-D2-015",
+          "T12-D2-016",
+          "T12-D2-027",
+          "T12-D2-029",
+          "T12-D2-036",
+          "T12-D2-037",
+          "T12-D2-039",
+          "T15-D6-008",
+          "T15-D6-013",
+          "T15-D6-021",
+          "T2-D12-005",
+          "T2-D12-021",
+          "T2-D12-023",
+          "T2-D12-031",
+          "T2-D12-035",
+          "T2-D12-040",
+          "T2-D12-043",
+          "T2-D12-047",
+          "T3-D2-002",
+          "T3-D2-012",
+          "T3-D8-014",
+          "T3-D8-017",
+          "T3-D8-018",
+          "T3-D8-024",
+          "T3-D8-028",
+          "T3-D8-029",
+          "T5-D11-010",
+          "T6-D1-003",
+          "T7-D2-006",
+          "T7-D2-008",
+          "T7-D2-017",
+          "T7-D2-032",
+          "T7-D4-002",
+          "T7-D4-005",
+          "T7-D4-007",
+          "T7-D4-010",
+          "T7-D4-016",
+          "T9-D10-003",
+          "T9-D10-015",
+          "T9-D10-016",
+          "T9-D10-024",
+          "T9-D10-029",
+          "T9-D10-040",
+          "T9-D4-001",
+          "T9-D4-003",
+          "T9-D4-009"
+        ]
+      }
+    },
+    "padim": {
+      "accuracy": 0.8219895287958116,
+      "balanced_accuracy": 0.7921381275668427,
+      "precision": 0.29245283018867924,
+      "recall": 0.7560975609756098,
+      "f1": 0.4217687074829932,
+      "specificity": 0.8281786941580757,
+      "auroc": 0.8544687508730757,
+      "average_precision": 0.5878077635686514,
+      "confusion_matrix": [
+        [
+          723,
+          150
+        ],
+        [
+          20,
+          62
+        ]
+      ],
+      "false_positive_rate": 0.1718213058419244,
+      "false_negative_rate": 0.24390243902439024,
+      "tiny": {
+        "count": 9,
+        "detected": 5,
+        "sample_ids": [
+          "T7-D4-002",
+          "T7-D4-005",
+          "T7-D4-007",
+          "T7-D4-010",
+          "T7-D4-016",
+          "T9-D4-001",
+          "T9-D4-003",
+          "T9-D4-009",
+          "T9-D4-019"
+        ]
+      },
+      "edge_caption": {
+        "count": 59,
+        "detected": 45,
+        "sample_ids": [
+          "T1-D12-035",
+          "T1-D2-002",
+          "T1-D2-008",
+          "T1-D2-018",
+          "T1-D2-027",
+          "T1-D8-003",
+          "T1-D8-006",
+          "T1-D8-008",
+          "T10-D3-020",
+          "T10-D3-021",
+          "T10-D3-044",
+          "T10-D3-045",
+          "T12-D2-005",
+          "T12-D2-015",
+          "T12-D2-016",
+          "T12-D2-027",
+          "T12-D2-029",
+          "T12-D2-036",
+          "T12-D2-037",
+          "T12-D2-039",
+          "T15-D6-008",
+          "T15-D6-013",
+          "T15-D6-021",
+          "T2-D12-005",
+          "T2-D12-021",
+          "T2-D12-023",
+          "T2-D12-031",
+          "T2-D12-035",
+          "T2-D12-040",
+          "T2-D12-043",
+          "T2-D12-047",
+          "T3-D2-002",
+          "T3-D2-012",
+          "T3-D8-014",
+          "T3-D8-017",
+          "T3-D8-018",
+          "T3-D8-024",
+          "T3-D8-028",
+          "T3-D8-029",
+          "T5-D11-010",
+          "T6-D1-003",
+          "T7-D2-006",
+          "T7-D2-008",
+          "T7-D2-017",
+          "T7-D2-032",
+          "T7-D4-002",
+          "T7-D4-005",
+          "T7-D4-007",
+          "T7-D4-010",
+          "T7-D4-016",
+          "T9-D10-003",
+          "T9-D10-015",
+          "T9-D10-016",
+          "T9-D10-024",
+          "T9-D10-029",
+          "T9-D10-040",
+          "T9-D4-001",
+          "T9-D4-003",
+          "T9-D4-009"
+        ]
+      }
+    },
+    "enhanced_patchcore": {
+      "accuracy": 0.8408376963350785,
+      "balanced_accuracy": 0.8024474059173581,
+      "precision": 0.31958762886597936,
+      "recall": 0.7560975609756098,
+      "f1": 0.4492753623188406,
+      "specificity": 0.8487972508591065,
+      "auroc": 0.8646802447405917,
+      "average_precision": 0.6786671257213507,
+      "confusion_matrix": [
+        [
+          741,
+          132
+        ],
+        [
+          20,
+          62
+        ]
+      ],
+      "false_positive_rate": 0.15120274914089346,
+      "false_negative_rate": 0.24390243902439024,
+      "tiny": {
+        "count": 9,
+        "detected": 1,
+        "sample_ids": [
+          "T7-D4-002",
+          "T7-D4-005",
+          "T7-D4-007",
+          "T7-D4-010",
+          "T7-D4-016",
+          "T9-D4-001",
+          "T9-D4-003",
+          "T9-D4-009",
+          "T9-D4-019"
+        ]
+      },
+      "edge_caption": {
+        "count": 59,
+        "detected": 46,
+        "sample_ids": [
+          "T1-D12-035",
+          "T1-D2-002",
+          "T1-D2-008",
+          "T1-D2-018",
+          "T1-D2-027",
+          "T1-D8-003",
+          "T1-D8-006",
+          "T1-D8-008",
+          "T10-D3-020",
+          "T10-D3-021",
+          "T10-D3-044",
+          "T10-D3-045",
+          "T12-D2-005",
+          "T12-D2-015",
+          "T12-D2-016",
+          "T12-D2-027",
+          "T12-D2-029",
+          "T12-D2-036",
+          "T12-D2-037",
+          "T12-D2-039",
+          "T15-D6-008",
+          "T15-D6-013",
+          "T15-D6-021",
+          "T2-D12-005",
+          "T2-D12-021",
+          "T2-D12-023",
+          "T2-D12-031",
+          "T2-D12-035",
+          "T2-D12-040",
+          "T2-D12-043",
+          "T2-D12-047",
+          "T3-D2-002",
+          "T3-D2-012",
+          "T3-D8-014",
+          "T3-D8-017",
+          "T3-D8-018",
+          "T3-D8-024",
+          "T3-D8-028",
+          "T3-D8-029",
+          "T5-D11-010",
+          "T6-D1-003",
+          "T7-D2-006",
+          "T7-D2-008",
+          "T7-D2-017",
+          "T7-D2-032",
+          "T7-D4-002",
+          "T7-D4-005",
+          "T7-D4-007",
+          "T7-D4-010",
+          "T7-D4-016",
+          "T9-D10-003",
+          "T9-D10-015",
+          "T9-D10-016",
+          "T9-D10-024",
+          "T9-D10-029",
+          "T9-D10-040",
+          "T9-D4-001",
+          "T9-D4-003",
+          "T9-D4-009"
+        ]
+      }
+    }
+  },
+  "texture_evaluation": {
+    "T1": {
+      "normal": 26,
+      "defective": 3,
+      "models": {
+        "cnn": {
+          "fp": 4,
+          "fn": 2,
+          "accuracy": 0.7931034482758621,
+          "false_positive_rate": 0.15384615384615385,
+          "false_negative_rate": 0.6666666666666666,
+          "auroc": 0.5641025641025641
+        },
+        "resnet18": {
+          "fp": 1,
+          "fn": 0,
+          "accuracy": 0.9655172413793104,
+          "false_positive_rate": 0.038461538461538464,
+          "false_negative_rate": 0.0,
+          "auroc": 0.9615384615384616
+        },
+        "patchcore": {
+          "fp": 9,
+          "fn": 1,
+          "accuracy": 0.6551724137931034,
+          "false_positive_rate": 0.34615384615384615,
+          "false_negative_rate": 0.3333333333333333,
+          "auroc": 0.6666666666666666
+        },
+        "padim": {
+          "fp": 22,
+          "fn": 0,
+          "accuracy": 0.2413793103448276,
+          "false_positive_rate": 0.8461538461538461,
+          "false_negative_rate": 0.0,
+          "auroc": 0.782051282051282
+        },
+        "enhanced_patchcore": {
+          "fp": 20,
+          "fn": 0,
+          "accuracy": 0.3103448275862069,
+          "false_positive_rate": 0.7692307692307693,
+          "false_negative_rate": 0.0,
+          "auroc": 0.8205128205128205
+        }
+      }
+    },
+    "T2": {
+      "normal": 25,
+      "defective": 2,
+      "models": {
+        "cnn": {
+          "fp": 0,
+          "fn": 2,
+          "accuracy": 0.9259259259259259,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "auroc": 0.88
+        },
+        "resnet18": {
+          "fp": 3,
+          "fn": 0,
+          "accuracy": 0.8888888888888888,
+          "false_positive_rate": 0.12,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        },
+        "patchcore": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        },
+        "padim": {
+          "fp": 7,
+          "fn": 0,
+          "accuracy": 0.7407407407407407,
+          "false_positive_rate": 0.28,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        },
+        "enhanced_patchcore": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        }
+      }
+    },
+    "T3": {
+      "normal": 20,
+      "defective": 2,
+      "models": {
+        "cnn": {
+          "fp": 1,
+          "fn": 2,
+          "accuracy": 0.8636363636363636,
+          "false_positive_rate": 0.05,
+          "false_negative_rate": 1.0,
+          "auroc": 0.925
+        },
+        "resnet18": {
+          "fp": 5,
+          "fn": 0,
+          "accuracy": 0.7727272727272727,
+          "false_positive_rate": 0.25,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        },
+        "patchcore": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        },
+        "padim": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        },
+        "enhanced_patchcore": {
+          "fp": 1,
+          "fn": 0,
+          "accuracy": 0.9545454545454546,
+          "false_positive_rate": 0.05,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        }
+      }
+    },
+    "T4": {
+      "normal": 8,
+      "defective": 0,
+      "models": {
+        "cnn": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": null,
+          "auroc": null
+        },
+        "resnet18": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": null,
+          "auroc": null
+        },
+        "patchcore": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": null,
+          "auroc": null
+        },
+        "padim": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": null,
+          "auroc": null
+        },
+        "enhanced_patchcore": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": null,
+          "auroc": null
+        }
+      }
+    },
+    "T5": {
+      "normal": 14,
+      "defective": 0,
+      "models": {
+        "cnn": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": null,
+          "auroc": null
+        },
+        "resnet18": {
+          "fp": 1,
+          "fn": 0,
+          "accuracy": 0.9285714285714286,
+          "false_positive_rate": 0.07142857142857142,
+          "false_negative_rate": null,
+          "auroc": null
+        },
+        "patchcore": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": null,
+          "auroc": null
+        },
+        "padim": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": null,
+          "auroc": null
+        },
+        "enhanced_patchcore": {
+          "fp": 1,
+          "fn": 0,
+          "accuracy": 0.9285714285714286,
+          "false_positive_rate": 0.07142857142857142,
+          "false_negative_rate": null,
+          "auroc": null
+        }
+      }
+    },
+    "T6": {
+      "normal": 12,
+      "defective": 1,
+      "models": {
+        "cnn": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        },
+        "resnet18": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        },
+        "patchcore": {
+          "fp": 2,
+          "fn": 0,
+          "accuracy": 0.8461538461538461,
+          "false_positive_rate": 0.16666666666666666,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        },
+        "padim": {
+          "fp": 1,
+          "fn": 0,
+          "accuracy": 0.9230769230769231,
+          "false_positive_rate": 0.08333333333333333,
+          "false_negative_rate": 0.0,
+          "auroc": 0.9166666666666666
+        },
+        "enhanced_patchcore": {
+          "fp": 5,
+          "fn": 0,
+          "accuracy": 0.6153846153846154,
+          "false_positive_rate": 0.4166666666666667,
+          "false_negative_rate": 0.0,
+          "auroc": 0.9166666666666666
+        }
+      }
+    },
+    "T7": {
+      "normal": 15,
+      "defective": 3,
+      "models": {
+        "cnn": {
+          "fp": 15,
+          "fn": 0,
+          "accuracy": 0.16666666666666666,
+          "false_positive_rate": 1.0,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        },
+        "resnet18": {
+          "fp": 3,
+          "fn": 0,
+          "accuracy": 0.8333333333333334,
+          "false_positive_rate": 0.2,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        },
+        "patchcore": {
+          "fp": 1,
+          "fn": 1,
+          "accuracy": 0.8888888888888888,
+          "false_positive_rate": 0.06666666666666667,
+          "false_negative_rate": 0.3333333333333333,
+          "auroc": 0.888888888888889
+        },
+        "padim": {
+          "fp": 2,
+          "fn": 0,
+          "accuracy": 0.8888888888888888,
+          "false_positive_rate": 0.13333333333333333,
+          "false_negative_rate": 0.0,
+          "auroc": 0.9777777777777777
+        },
+        "enhanced_patchcore": {
+          "fp": 2,
+          "fn": 1,
+          "accuracy": 0.8333333333333334,
+          "false_positive_rate": 0.13333333333333333,
+          "false_negative_rate": 0.3333333333333333,
+          "auroc": 0.8666666666666667
+        }
+      }
+    },
+    "T9": {
+      "normal": 11,
+      "defective": 3,
+      "models": {
+        "cnn": {
+          "fp": 2,
+          "fn": 0,
+          "accuracy": 0.8571428571428571,
+          "false_positive_rate": 0.18181818181818182,
+          "false_negative_rate": 0.0,
+          "auroc": 0.8787878787878787
+        },
+        "resnet18": {
+          "fp": 9,
+          "fn": 1,
+          "accuracy": 0.2857142857142857,
+          "false_positive_rate": 0.8181818181818182,
+          "false_negative_rate": 0.3333333333333333,
+          "auroc": 0.45454545454545453
+        },
+        "patchcore": {
+          "fp": 0,
+          "fn": 2,
+          "accuracy": 0.8571428571428571,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.6666666666666666,
+          "auroc": 0.8181818181818181
+        },
+        "padim": {
+          "fp": 0,
+          "fn": 3,
+          "accuracy": 0.7857142857142857,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "auroc": 0.6666666666666666
+        },
+        "enhanced_patchcore": {
+          "fp": 0,
+          "fn": 3,
+          "accuracy": 0.7857142857142857,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "auroc": 0.6363636363636364
+        }
+      }
+    },
+    "T10": {
+      "normal": 14,
+      "defective": 3,
+      "models": {
+        "cnn": {
+          "fp": 3,
+          "fn": 1,
+          "accuracy": 0.7647058823529411,
+          "false_positive_rate": 0.21428571428571427,
+          "false_negative_rate": 0.3333333333333333,
+          "auroc": 0.7619047619047619
+        },
+        "resnet18": {
+          "fp": 3,
+          "fn": 0,
+          "accuracy": 0.8235294117647058,
+          "false_positive_rate": 0.21428571428571427,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        },
+        "patchcore": {
+          "fp": 0,
+          "fn": 1,
+          "accuracy": 0.9411764705882353,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.3333333333333333,
+          "auroc": 1.0
+        },
+        "padim": {
+          "fp": 1,
+          "fn": 1,
+          "accuracy": 0.8823529411764706,
+          "false_positive_rate": 0.07142857142857142,
+          "false_negative_rate": 0.3333333333333333,
+          "auroc": 0.8809523809523809
+        },
+        "enhanced_patchcore": {
+          "fp": 1,
+          "fn": 1,
+          "accuracy": 0.8823529411764706,
+          "false_positive_rate": 0.07142857142857142,
+          "false_negative_rate": 0.3333333333333333,
+          "auroc": 0.9761904761904763
+        }
+      }
+    },
+    "T11": {
+      "normal": 12,
+      "defective": 0,
+      "models": {
+        "cnn": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": null,
+          "auroc": null
+        },
+        "resnet18": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": null,
+          "auroc": null
+        },
+        "patchcore": {
+          "fp": 4,
+          "fn": 0,
+          "accuracy": 0.6666666666666666,
+          "false_positive_rate": 0.3333333333333333,
+          "false_negative_rate": null,
+          "auroc": null
+        },
+        "padim": {
+          "fp": 8,
+          "fn": 0,
+          "accuracy": 0.3333333333333333,
+          "false_positive_rate": 0.6666666666666666,
+          "false_negative_rate": null,
+          "auroc": null
+        },
+        "enhanced_patchcore": {
+          "fp": 3,
+          "fn": 0,
+          "accuracy": 0.75,
+          "false_positive_rate": 0.25,
+          "false_negative_rate": null,
+          "auroc": null
+        }
+      }
+    },
+    "T12": {
+      "normal": 15,
+      "defective": 2,
+      "models": {
+        "cnn": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        },
+        "resnet18": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        },
+        "patchcore": {
+          "fp": 1,
+          "fn": 0,
+          "accuracy": 0.9411764705882353,
+          "false_positive_rate": 0.06666666666666667,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        },
+        "padim": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        },
+        "enhanced_patchcore": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        }
+      }
+    },
+    "T13": {
+      "normal": 12,
+      "defective": 0,
+      "models": {
+        "cnn": {
+          "fp": 1,
+          "fn": 0,
+          "accuracy": 0.9166666666666666,
+          "false_positive_rate": 0.08333333333333333,
+          "false_negative_rate": null,
+          "auroc": null
+        },
+        "resnet18": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": null,
+          "auroc": null
+        },
+        "patchcore": {
+          "fp": 2,
+          "fn": 0,
+          "accuracy": 0.8333333333333334,
+          "false_positive_rate": 0.16666666666666666,
+          "false_negative_rate": null,
+          "auroc": null
+        },
+        "padim": {
+          "fp": 1,
+          "fn": 0,
+          "accuracy": 0.9166666666666666,
+          "false_positive_rate": 0.08333333333333333,
+          "false_negative_rate": null,
+          "auroc": null
+        },
+        "enhanced_patchcore": {
+          "fp": 1,
+          "fn": 0,
+          "accuracy": 0.9166666666666666,
+          "false_positive_rate": 0.08333333333333333,
+          "false_negative_rate": null,
+          "auroc": null
+        }
+      }
+    },
+    "T14": {
+      "normal": 13,
+      "defective": 3,
+      "models": {
+        "cnn": {
+          "fp": 1,
+          "fn": 0,
+          "accuracy": 0.9375,
+          "false_positive_rate": 0.07692307692307693,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        },
+        "resnet18": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        },
+        "patchcore": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        },
+        "padim": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        },
+        "enhanced_patchcore": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        }
+      }
+    },
+    "T15": {
+      "normal": 12,
+      "defective": 1,
+      "models": {
+        "cnn": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        },
+        "resnet18": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        },
+        "patchcore": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        },
+        "padim": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        },
+        "enhanced_patchcore": {
+          "fp": 2,
+          "fn": 0,
+          "accuracy": 0.8461538461538461,
+          "false_positive_rate": 0.16666666666666666,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        }
+      }
+    },
+    "T16": {
+      "normal": 14,
+      "defective": 1,
+      "models": {
+        "cnn": {
+          "fp": 7,
+          "fn": 0,
+          "accuracy": 0.5333333333333333,
+          "false_positive_rate": 0.5,
+          "false_negative_rate": 0.0,
+          "auroc": 0.5
+        },
+        "resnet18": {
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "auroc": 1.0
+        },
+        "patchcore": {
+          "fp": 0,
+          "fn": 1,
+          "accuracy": 0.9333333333333333,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "auroc": 0.8571428571428572
+        },
+        "padim": {
+          "fp": 0,
+          "fn": 1,
+          "accuracy": 0.9333333333333333,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "auroc": 1.0
+        },
+        "enhanced_patchcore": {
+          "fp": 1,
+          "fn": 1,
+          "accuracy": 0.8666666666666667,
+          "false_positive_rate": 0.07142857142857142,
+          "false_negative_rate": 1.0,
+          "auroc": 0.5714285714285714
+        }
+      }
+    }
+  },
+  "confidence": {
+    "method": "95% percentile cluster bootstrap, common draws across models",
+    "seed": 42,
+    "requested_draws": 1000,
+    "valid_draws": 1000,
+    "groups": 247,
+    "intervals": {
+      "cnn": {
+        "accuracy": [
+          0.7854251012145749,
+          0.8785425101214575
+        ],
+        "balanced_accuracy": [
+          0.6766405394016014,
+          0.8631449948400413
+        ],
+        "precision": [
+          0.2092584466871435,
+          0.454594861660079
+        ],
+        "recall": [
+          0.52,
+          0.8666666666666667
+        ],
+        "f1": [
+          0.30298879202988793,
+          0.5833333333333333
+        ],
+        "specificity": [
+          0.7999776785714287,
+          0.8915160704075799
+        ],
+        "auroc": [
+          0.7892768222768224,
+          0.9349168087222103
+        ],
+        "average_precision": [
+          0.45342589297840064,
+          0.8103763944587592
+        ],
+        "false_positive_rate": [
+          0.10848392959242016,
+          0.20002232142857143
+        ],
+        "false_negative_rate": [
+          0.1333333333333333,
+          0.48
+        ]
+      },
+      "resnet18": {
+        "accuracy": [
+          0.854251012145749,
+          0.9311740890688259
+        ],
+        "balanced_accuracy": [
+          0.8691758886029098,
+          0.9577819314641746
+        ],
+        "precision": [
+          0.34207535885167467,
+          0.6200405405405405
+        ],
+        "recall": [
+          0.8694169960474308,
+          1.0
+        ],
+        "f1": [
+          0.5,
+          0.759493670886076
+        ],
+        "specificity": [
+          0.8461448598130841,
+          0.928259128763613
+        ],
+        "auroc": [
+          0.9517059155225094,
+          0.9947379750046771
+        ],
+        "average_precision": [
+          0.7678029719669831,
+          0.9671593382903763
+        ],
+        "false_positive_rate": [
+          0.07174087123638694,
+          0.1538551401869159
+        ],
+        "false_negative_rate": [
+          0.0,
+          0.13058300395256905
+        ]
+      },
+      "patchcore": {
+        "accuracy": [
+          0.8582995951417004,
+          0.9352226720647774
+        ],
+        "balanced_accuracy": [
+          0.737436373873874,
+          0.9145507609130957
+        ],
+        "precision": [
+          0.3243044515103339,
+          0.6562911184210526
+        ],
+        "recall": [
+          0.5650869565217391,
+          0.9130434782608695
+        ],
+        "f1": [
+          0.4307142857142857,
+          0.73246685998343
+        ],
+        "specificity": [
+          0.8777178443826916,
+          0.9504615106177605
+        ],
+        "auroc": [
+          0.8028482899822881,
+          0.9590508872614851
+        ],
+        "average_precision": [
+          0.5351954361945286,
+          0.8580941783619997
+        ],
+        "false_positive_rate": [
+          0.049538489382239384,
+          0.12228215561730844
+        ],
+        "false_negative_rate": [
+          0.08695652173913049,
+          0.4349130434782608
+        ]
+      },
+      "padim": {
+        "accuracy": [
+          0.7611336032388664,
+          0.8582995951417004
+        ],
+        "balanced_accuracy": [
+          0.7116650891417892,
+          0.8843383541764065
+        ],
+        "precision": [
+          0.19992424242424245,
+          0.43636363636363634
+        ],
+        "recall": [
+          0.6086956521739131,
+          0.9500595238095237
+        ],
+        "f1": [
+          0.30769230769230765,
+          0.5750480769230768
+        ],
+        "specificity": [
+          0.7614627241920819,
+          0.8636363636363636
+        ],
+        "auroc": [
+          0.7723563768983791,
+          0.9435362486635276
+        ],
+        "average_precision": [
+          0.4353530686319303,
+          0.7914191848554502
+        ],
+        "false_positive_rate": [
+          0.13636363636363635,
+          0.23853727580791803
+        ],
+        "false_negative_rate": [
+          0.049940476190476236,
+          0.3913043478260869
+        ]
+      },
+      "enhanced_patchcore": {
+        "accuracy": [
+          0.7813765182186235,
+          0.8704453441295547
+        ],
+        "balanced_accuracy": [
+          0.7027303597650514,
+          0.8694681677018634
+        ],
+        "precision": [
+          0.2068711967545639,
+          0.45656702898550716
+        ],
+        "recall": [
+          0.5767857142857142,
+          0.9090909090909091
+        ],
+        "f1": [
+          0.30980498374864573,
+          0.5823282605603756
+        ],
+        "specificity": [
+          0.7882882882882882,
+          0.8839285714285714
+        ],
+        "auroc": [
+          0.7453691586656188,
+          0.9575540317549756
+        ],
+        "average_precision": [
+          0.5826442199672216,
+          0.8819945076299163
+        ],
+        "false_positive_rate": [
+          0.11607142857142858,
+          0.21171171171171171
+        ],
+        "false_negative_rate": [
+          0.09090909090909094,
+          0.42321428571428565
+        ]
+      }
+    },
+    "paired_differences": {
+      "cnn_minus_resnet18": {
+        "accuracy": [
+          -0.12145748987854255,
+          -0.007995951417004108
+        ],
+        "balanced_accuracy": [
+          -0.2589258046567369,
+          -0.04376499671946766
+        ],
+        "precision": [
+          -0.27824907737904403,
+          -0.025595238095238157
+        ],
+        "recall": [
+          -0.4736842105263158,
+          -0.050000000000000044
+        ],
+        "f1": [
+          -0.3292182897150036,
+          -0.047944389856335264
+        ],
+        "specificity": [
+          -0.10132158590308371,
+          0.017623094616194324
+        ],
+        "auroc": [
+          -0.18192157442978665,
+          -0.04657414596273296
+        ],
+        "average_precision": [
+          -0.40013954369668053,
+          -0.09453211229687501
+        ],
+        "false_positive_rate": [
+          -0.0176230946161943,
+          0.10132158590308368
+        ],
+        "false_negative_rate": [
+          0.050000000000000044,
+          0.4736842105263158
+        ]
+      },
+      "cnn_minus_patchcore": {
+        "accuracy": [
+          -0.12145748987854255,
+          -0.00809716599190291
+        ],
+        "balanced_accuracy": [
+          -0.18493266920304371,
+          0.06215005902026357
+        ],
+        "precision": [
+          -0.304817513368984,
+          -0.014785638626824199
+        ],
+        "recall": [
+          -0.31258223684210523,
+          0.19052197802197798
+        ],
+        "f1": [
+          -0.3020295055821371,
+          0.018118000022006163
+        ],
+        "specificity": [
+          -0.12844036697247707,
+          -0.009388574437277898
+        ],
+        "auroc": [
+          -0.11962606922028411,
+          0.07686992111266026
+        ],
+        "average_precision": [
+          -0.25129065712435555,
+          0.11995799394720844
+        ],
+        "false_positive_rate": [
+          0.00938857443727787,
+          0.12844036697247707
+        ],
+        "false_negative_rate": [
+          -0.190521978021978,
+          0.3125822368421052
+        ]
+      },
+      "cnn_minus_padim": {
+        "accuracy": [
+          -0.04858299595141691,
+          0.08906882591093113
+        ],
+        "balanced_accuracy": [
+          -0.16131633906633905,
+          0.09732605945604043
+        ],
+        "precision": [
+          -0.11056167921714141,
+          0.13902909921239778
+        ],
+        "recall": [
+          -0.3500735294117647,
+          0.16666666666666663
+        ],
+        "f1": [
+          -0.15297306874557046,
+          0.14412616568776343
+        ],
+        "specificity": [
+          -0.03588255585090193,
+          0.10620648967551616
+        ],
+        "auroc": [
+          -0.10014069657901539,
+          0.10182491253039197
+        ],
+        "average_precision": [
+          -0.189190990275058,
+          0.2194998769171545
+        ],
+        "false_positive_rate": [
+          -0.10620648967551623,
+          0.03588255585090192
+        ],
+        "false_negative_rate": [
+          -0.16666666666666663,
+          0.3500735294117646
+        ]
+      },
+      "cnn_minus_enhanced_patchcore": {
+        "accuracy": [
+          -0.06477732793522262,
+          0.07287449392712542
+        ],
+        "balanced_accuracy": [
+          -0.16682690734456426,
+          0.12424834801762118
+        ],
+        "precision": [
+          -0.12515679767320453,
+          0.13207495714508338
+        ],
+        "recall": [
+          -0.34782608695652173,
+          0.23814285714285705
+        ],
+        "f1": [
+          -0.16717397105847087,
+          0.1446058396373336
+        ],
+        "specificity": [
+          -0.05963989768739692,
+          0.07523802939317319
+        ],
+        "auroc": [
+          -0.12308740066180246,
+          0.13412644033401744
+        ],
+        "average_precision": [
+          -0.3048924701404734,
+          0.07825568070321093
+        ],
+        "false_positive_rate": [
+          -0.0752380293931732,
+          0.05963989768739694
+        ],
+        "false_negative_rate": [
+          -0.23814285714285707,
+          0.34782608695652173
+        ]
+      },
+      "resnet18_minus_patchcore": {
+        "accuracy": [
+          -0.06072874493927127,
+          0.04858299595141702
+        ],
+        "balanced_accuracy": [
+          0.01174850583833212,
+          0.17973210052157426
+        ],
+        "precision": [
+          -0.17331089426877475,
+          0.14321431770009257
+        ],
+        "recall": [
+          0.05555555555555558,
+          0.37048611111111096
+        ],
+        "f1": [
+          -0.10375463264848206,
+          0.19323625728023713
+        ],
+        "specificity": [
+          -0.08558558558558549,
+          0.032121292937913395
+        ],
+        "auroc": [
+          0.026252449157554186,
+          0.16875993451225194
+        ],
+        "average_precision": [
+          0.042489970397490834,
+          0.3247833977442723
+        ],
+        "false_positive_rate": [
+          -0.03212129293791338,
+          0.08558558558558559
+        ],
+        "false_negative_rate": [
+          -0.37048611111111107,
+          -0.05555555555555558
+        ]
+      },
+      "resnet18_minus_padim": {
+        "accuracy": [
+          0.02429149797570851,
+          0.1417004048582996
+        ],
+        "balanced_accuracy": [
+          0.041000014155002824,
+          0.2105924285779821
+        ],
+        "precision": [
+          0.05156789302341866,
+          0.28695923789266276
+        ],
+        "recall": [
+          0.03703703703703698,
+          0.346195652173913
+        ],
+        "f1": [
+          0.06727642249222245,
+          0.3126639708360138
+        ],
+        "specificity": [
+          0.008848582901251425,
+          0.1384083720371556
+        ],
+        "auroc": [
+          0.04155024407667592,
+          0.19664298057648436
+        ],
+        "average_precision": [
+          0.09921918978072368,
+          0.43609060062165433
+        ],
+        "false_positive_rate": [
+          -0.13840837203715567,
+          -0.008848582901251428
+        ],
+        "false_negative_rate": [
+          -0.346195652173913,
+          -0.03703703703703698
+        ]
+      },
+      "resnet18_minus_enhanced_patchcore": {
+        "accuracy": [
+          0.003947368421052567,
+          0.12155870445344123
+        ],
+        "balanced_accuracy": [
+          0.04817583639186903,
+          0.21562943262411355
+        ],
+        "precision": [
+          0.02247737747581303,
+          0.2705991134018805
+        ],
+        "recall": [
+          0.05555555555555558,
+          0.368421052631579
+        ],
+        "f1": [
+          0.05204017956575495,
+          0.30081345516534347
+        ],
+        "specificity": [
+          -0.017861164736164784,
+          0.1141902587519026
+        ],
+        "auroc": [
+          0.028375437197459368,
+          0.22555311872983047
+        ],
+        "average_precision": [
+          0.005475129203571136,
+          0.27202298135241576
+        ],
+        "false_positive_rate": [
+          -0.11419025875190258,
+          0.017861164736164725
+        ],
+        "false_negative_rate": [
+          -0.368421052631579,
+          -0.05555555555555558
+        ]
+      },
+      "patchcore_minus_padim": {
+        "accuracy": [
+          0.036437246963562764,
+          0.13775303643724696
+        ],
+        "balanced_accuracy": [
+          -0.04834858254385649,
+          0.11041447894023
+        ],
+        "precision": [
+          0.0658578159645233,
+          0.30208567942942943
+        ],
+        "recall": [
+          -0.19047619047619047,
+          0.11121794871794856
+        ],
+        "f1": [
+          0.026216335101321767,
+          0.2477523509403761
+        ],
+        "specificity": [
+          0.04824561403508776,
+          0.15695703683396323
+        ],
+        "auroc": [
+          -0.03651529977825962,
+          0.09490409207161124
+        ],
+        "average_precision": [
+          -0.01744240537160396,
+          0.20540889535191517
+        ],
+        "false_positive_rate": [
+          -0.15695703683396323,
+          -0.04824561403508772
+        ],
+        "false_negative_rate": [
+          -0.11121794871794866,
+          0.19047619047619047
+        ]
+      },
+      "patchcore_minus_enhanced_patchcore": {
+        "accuracy": [
+          0.02429149797570851,
+          0.12145748987854244
+        ],
+        "balanced_accuracy": [
+          -0.04365963119466484,
+          0.12623928747700447
+        ],
+        "precision": [
+          0.042297261009666985,
+          0.2973143770856508
+        ],
+        "recall": [
+          -0.1578947368421052,
+          0.16131211857018316
+        ],
+        "f1": [
+          0.012583525345622253,
+          0.2570558327586441
+        ],
+        "specificity": [
+          0.03049793789422607,
+          0.13005948773885997
+        ],
+        "auroc": [
+          -0.0246901552698768,
+          0.09714293695488396
+        ],
+        "average_precision": [
+          -0.120945714609269,
+          0.04621792135268847
+        ],
+        "false_positive_rate": [
+          -0.13005948773885992,
+          -0.030497937894226154
+        ],
+        "false_negative_rate": [
+          -0.16131211857018316,
+          0.1578947368421052
+        ]
+      },
+      "padim_minus_enhanced_patchcore": {
+        "accuracy": [
+          -0.06882591093117407,
+          0.036437246963562764
+        ],
+        "balanced_accuracy": [
+          -0.06865599223677821,
+          0.08383341784209375
+        ],
+        "precision": [
+          -0.10295578808446458,
+          0.06576848878829351
+        ],
+        "recall": [
+          -0.10531015037593984,
+          0.17397698209718665
+        ],
+        "f1": [
+          -0.10618802392303861,
+          0.08701256192798215
+        ],
+        "specificity": [
+          -0.0803571428571428,
+          0.03587847937623721
+        ],
+        "auroc": [
+          -0.055743376737082864,
+          0.05923915219480276
+        ],
+        "average_precision": [
+          -0.23570154097624402,
+          -0.017158061479251526
+        ],
+        "false_positive_rate": [
+          -0.03587847937623721,
+          0.08035714285714285
+        ],
+        "false_negative_rate": [
+          -0.17397698209718668,
+          0.1053101503759398
+        ]
+      }
+    }
+  },
+  "calibration": {
+    "mean": 1.4005593310813516,
+    "scale": 0.6702673401247198,
+    "coefficient": 2.128321475155479,
+    "intercept": -2.4744548826502597,
+    "calibration_count": 196,
+    "calibration_positives": 18,
+    "method": "logistic_c1"
+  },
+  "calibration_evaluation": {
+    "brier": 0.048901900303149996,
+    "prevalence_only_brier": 0.08775316290277156,
+    "ece": 0.03486919394774019,
+    "bins": [
+      {
+        "bin": 0,
+        "count": 206,
+        "mean_probability": 0.049015847610631276,
+        "positive_fraction": 0.02912621359223301
+      },
+      {
+        "bin": 1,
+        "count": 26,
+        "mean_probability": 0.13313342158453217,
+        "positive_fraction": 0.15384615384615385
+      },
+      {
+        "bin": 2,
+        "count": 5,
+        "mean_probability": 0.23072311764781045,
+        "positive_fraction": 0.8
+      },
+      {
+        "bin": 4,
+        "count": 1,
+        "mean_probability": 0.4378606848738646,
+        "positive_fraction": 1.0
+      },
+      {
+        "bin": 7,
+        "count": 1,
+        "mean_probability": 0.7914103106136665,
+        "positive_fraction": 1.0
+      },
+      {
+        "bin": 8,
+        "count": 2,
+        "mean_probability": 0.8217196472638566,
+        "positive_fraction": 1.0
+      },
+      {
+        "bin": 9,
+        "count": 6,
+        "mean_probability": 0.999463143874347,
+        "positive_fraction": 1.0
+      }
+    ],
+    "count": 247
+  },
+  "heldout_image_contents_opened": false
+}

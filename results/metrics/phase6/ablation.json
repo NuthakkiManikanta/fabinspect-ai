@@ -1,0 +1,1205 @@
+{
+  "pilot_reference": 1024,
+  "joint_pilot_seconds": 62.72017420001794,
+  "selected": "A2_GABOR",
+  "eligible": [
+    "A1",
+    "A2_LBP",
+    "A2_GABOR",
+    "A2_BOTH",
+    "A3",
+    "A4",
+    "A4_TOP",
+    "A5",
+    "A5_NO_TEXTURE",
+    "A5_NO_BORDER",
+    "A5_NO_SCALE"
+  ],
+  "fallback": false,
+  "results": {
+    "A0": {
+      "metrics": {
+        "accuracy": 0.904296875,
+        "balanced_accuracy": 0.7879237288135593,
+        "precision": 0.4262295081967213,
+        "recall": 0.65,
+        "f1": 0.5148514851485149,
+        "specificity": 0.9258474576271186,
+        "auroc": 0.8628707627118644,
+        "average_precision": 0.6131135445387382,
+        "confusion_matrix": [
+          [
+            437,
+            35
+          ],
+          [
+            14,
+            26
+          ]
+        ],
+        "false_positive_rate": 0.07415254237288135,
+        "false_negative_rate": 0.35,
+        "tiny": {
+          "count": 4,
+          "detected": 0,
+          "sample_ids": [
+            "T7-D4-002",
+            "T7-D4-016",
+            "T9-D4-001",
+            "T9-D4-019"
+          ]
+        },
+        "edge_caption": {
+          "count": 29,
+          "detected": 20,
+          "sample_ids": [
+            "T1-D2-018",
+            "T1-D8-003",
+            "T1-D8-006",
+            "T1-D8-008",
+            "T10-D3-020",
+            "T10-D3-044",
+            "T12-D2-027",
+            "T12-D2-029",
+            "T12-D2-036",
+            "T12-D2-039",
+            "T15-D6-021",
+            "T2-D12-005",
+            "T2-D12-023",
+            "T2-D12-031",
+            "T2-D12-047",
+            "T3-D2-002",
+            "T3-D8-014",
+            "T3-D8-017",
+            "T3-D8-029",
+            "T5-D11-010",
+            "T6-D1-003",
+            "T7-D2-006",
+            "T7-D2-017",
+            "T7-D4-002",
+            "T7-D4-016",
+            "T9-D10-024",
+            "T9-D10-029",
+            "T9-D10-040",
+            "T9-D4-001"
+          ]
+        }
+      },
+      "threshold": 2.28940486907959,
+      "reference_count": 4073,
+      "bank_shape": [
+        2048,
+        384
+      ]
+    },
+    "A1": {
+      "metrics": {
+        "accuracy": 0.837890625,
+        "balanced_accuracy": 0.7862288135593221,
+        "precision": 0.2871287128712871,
+        "recall": 0.725,
+        "f1": 0.41134751773049644,
+        "specificity": 0.847457627118644,
+        "auroc": 0.8423728813559324,
+        "average_precision": 0.5675441512493257,
+        "confusion_matrix": [
+          [
+            400,
+            72
+          ],
+          [
+            11,
+            29
+          ]
+        ],
+        "false_positive_rate": 0.15254237288135594,
+        "false_negative_rate": 0.275,
+        "tiny": {
+          "count": 4,
+          "detected": 0,
+          "sample_ids": [
+            "T7-D4-002",
+            "T7-D4-016",
+            "T9-D4-001",
+            "T9-D4-019"
+          ]
+        },
+        "edge_caption": {
+          "count": 29,
+          "detected": 20,
+          "sample_ids": [
+            "T1-D2-018",
+            "T1-D8-003",
+            "T1-D8-006",
+            "T1-D8-008",
+            "T10-D3-020",
+            "T10-D3-044",
+            "T12-D2-027",
+            "T12-D2-029",
+            "T12-D2-036",
+            "T12-D2-039",
+            "T15-D6-021",
+            "T2-D12-005",
+            "T2-D12-023",
+            "T2-D12-031",
+            "T2-D12-047",
+            "T3-D2-002",
+            "T3-D8-014",
+            "T3-D8-017",
+            "T3-D8-029",
+            "T5-D11-010",
+            "T6-D1-003",
+            "T7-D2-006",
+            "T7-D2-017",
+            "T7-D4-002",
+            "T7-D4-016",
+            "T9-D10-024",
+            "T9-D10-029",
+            "T9-D10-040",
+            "T9-D4-001"
+          ]
+        }
+      },
+      "threshold": 1.6396456956863403,
+      "config": {
+        "layers": [
+          1,
+          2,
+          3
+        ],
+        "grid": 56,
+        "border": "bounded",
+        "texture": [],
+        "texture_side": 112,
+        "gabor_wavelengths": [
+          4,
+          8
+        ],
+        "gabor_orientations": 4,
+        "texture_weight": 0.35,
+        "deep_dims": 448,
+        "bank_size": 1024,
+        "query_chunk": 512,
+        "bank_chunk": 1024,
+        "sigma": 1.0,
+        "score": "max",
+        "top_fraction": 0.005
+      },
+      "reference_count": 1024,
+      "component_fit_seconds": 6.844867099833209,
+      "bank_shape": [
+        1024,
+        448
+      ]
+    },
+    "A2_LBP": {
+      "metrics": {
+        "accuracy": 0.79296875,
+        "balanced_accuracy": 0.7961864406779662,
+        "precision": 0.24615384615384617,
+        "recall": 0.8,
+        "f1": 0.3764705882352941,
+        "specificity": 0.7923728813559322,
+        "auroc": 0.8541843220338984,
+        "average_precision": 0.5582233836884334,
+        "confusion_matrix": [
+          [
+            374,
+            98
+          ],
+          [
+            8,
+            32
+          ]
+        ],
+        "false_positive_rate": 0.2076271186440678,
+        "false_negative_rate": 0.2,
+        "tiny": {
+          "count": 4,
+          "detected": 1,
+          "sample_ids": [
+            "T7-D4-002",
+            "T7-D4-016",
+            "T9-D4-001",
+            "T9-D4-019"
+          ]
+        },
+        "edge_caption": {
+          "count": 29,
+          "detected": 25,
+          "sample_ids": [
+            "T1-D2-018",
+            "T1-D8-003",
+            "T1-D8-006",
+            "T1-D8-008",
+            "T10-D3-020",
+            "T10-D3-044",
+            "T12-D2-027",
+            "T12-D2-029",
+            "T12-D2-036",
+            "T12-D2-039",
+            "T15-D6-021",
+            "T2-D12-005",
+            "T2-D12-023",
+            "T2-D12-031",
+            "T2-D12-047",
+            "T3-D2-002",
+            "T3-D8-014",
+            "T3-D8-017",
+            "T3-D8-029",
+            "T5-D11-010",
+            "T6-D1-003",
+            "T7-D2-006",
+            "T7-D2-017",
+            "T7-D4-002",
+            "T7-D4-016",
+            "T9-D10-024",
+            "T9-D10-029",
+            "T9-D10-040",
+            "T9-D4-001"
+          ]
+        }
+      },
+      "threshold": 1.4751075506210327,
+      "config": {
+        "layers": [
+          2,
+          3
+        ],
+        "grid": 28,
+        "border": "bounded",
+        "texture": [
+          "lbp"
+        ],
+        "texture_side": 112,
+        "gabor_wavelengths": [
+          4,
+          8
+        ],
+        "gabor_orientations": 4,
+        "texture_weight": 0.35,
+        "deep_dims": 96,
+        "bank_size": 768,
+        "query_chunk": 512,
+        "bank_chunk": 1024,
+        "sigma": 1.0,
+        "score": "max",
+        "top_fraction": 0.005
+      },
+      "reference_count": 1024,
+      "component_fit_seconds": 2.812015699862968,
+      "bank_shape": [
+        768,
+        106
+      ]
+    },
+    "A2_GABOR": {
+      "metrics": {
+        "accuracy": 0.92578125,
+        "balanced_accuracy": 0.8110169491525424,
+        "precision": 0.5192307692307693,
+        "recall": 0.675,
+        "f1": 0.5869565217391305,
+        "specificity": 0.9470338983050848,
+        "auroc": 0.8734639830508475,
+        "average_precision": 0.6265792829507693,
+        "confusion_matrix": [
+          [
+            447,
+            25
+          ],
+          [
+            13,
+            27
+          ]
+        ],
+        "false_positive_rate": 0.05296610169491525,
+        "false_negative_rate": 0.325,
+        "tiny": {
+          "count": 4,
+          "detected": 0,
+          "sample_ids": [
+            "T7-D4-002",
+            "T7-D4-016",
+            "T9-D4-001",
+            "T9-D4-019"
+          ]
+        },
+        "edge_caption": {
+          "count": 29,
+          "detected": 20,
+          "sample_ids": [
+            "T1-D2-018",
+            "T1-D8-003",
+            "T1-D8-006",
+            "T1-D8-008",
+            "T10-D3-020",
+            "T10-D3-044",
+            "T12-D2-027",
+            "T12-D2-029",
+            "T12-D2-036",
+            "T12-D2-039",
+            "T15-D6-021",
+            "T2-D12-005",
+            "T2-D12-023",
+            "T2-D12-031",
+            "T2-D12-047",
+            "T3-D2-002",
+            "T3-D8-014",
+            "T3-D8-017",
+            "T3-D8-029",
+            "T5-D11-010",
+            "T6-D1-003",
+            "T7-D2-006",
+            "T7-D2-017",
+            "T7-D4-002",
+            "T7-D4-016",
+            "T9-D10-024",
+            "T9-D10-029",
+            "T9-D10-040",
+            "T9-D4-001"
+          ]
+        }
+      },
+      "threshold": 1.693156123161316,
+      "config": {
+        "layers": [
+          2,
+          3
+        ],
+        "grid": 28,
+        "border": "bounded",
+        "texture": [
+          "gabor"
+        ],
+        "texture_side": 112,
+        "gabor_wavelengths": [
+          4,
+          8
+        ],
+        "gabor_orientations": 4,
+        "texture_weight": 0.35,
+        "deep_dims": 96,
+        "bank_size": 768,
+        "query_chunk": 512,
+        "bank_chunk": 1024,
+        "sigma": 1.0,
+        "score": "max",
+        "top_fraction": 0.005
+      },
+      "reference_count": 1024,
+      "component_fit_seconds": 1.6238719998509623,
+      "bank_shape": [
+        768,
+        104
+      ]
+    },
+    "A2_BOTH": {
+      "metrics": {
+        "accuracy": 0.919921875,
+        "balanced_accuracy": 0.8078389830508474,
+        "precision": 0.4909090909090909,
+        "recall": 0.675,
+        "f1": 0.5684210526315789,
+        "specificity": 0.940677966101695,
+        "auroc": 0.8504766949152541,
+        "average_precision": 0.5901551066287073,
+        "confusion_matrix": [
+          [
+            444,
+            28
+          ],
+          [
+            13,
+            27
+          ]
+        ],
+        "false_positive_rate": 0.059322033898305086,
+        "false_negative_rate": 0.325,
+        "tiny": {
+          "count": 4,
+          "detected": 0,
+          "sample_ids": [
+            "T7-D4-002",
+            "T7-D4-016",
+            "T9-D4-001",
+            "T9-D4-019"
+          ]
+        },
+        "edge_caption": {
+          "count": 29,
+          "detected": 20,
+          "sample_ids": [
+            "T1-D2-018",
+            "T1-D8-003",
+            "T1-D8-006",
+            "T1-D8-008",
+            "T10-D3-020",
+            "T10-D3-044",
+            "T12-D2-027",
+            "T12-D2-029",
+            "T12-D2-036",
+            "T12-D2-039",
+            "T15-D6-021",
+            "T2-D12-005",
+            "T2-D12-023",
+            "T2-D12-031",
+            "T2-D12-047",
+            "T3-D2-002",
+            "T3-D8-014",
+            "T3-D8-017",
+            "T3-D8-029",
+            "T5-D11-010",
+            "T6-D1-003",
+            "T7-D2-006",
+            "T7-D2-017",
+            "T7-D4-002",
+            "T7-D4-016",
+            "T9-D10-024",
+            "T9-D10-029",
+            "T9-D10-040",
+            "T9-D4-001"
+          ]
+        }
+      },
+      "threshold": 1.6665961742401123,
+      "config": {
+        "layers": [
+          2,
+          3
+        ],
+        "grid": 28,
+        "border": "bounded",
+        "texture": [
+          "lbp",
+          "gabor"
+        ],
+        "texture_side": 112,
+        "gabor_wavelengths": [
+          4,
+          8
+        ],
+        "gabor_orientations": 4,
+        "texture_weight": 0.35,
+        "deep_dims": 96,
+        "bank_size": 768,
+        "query_chunk": 512,
+        "bank_chunk": 1024,
+        "sigma": 1.0,
+        "score": "max",
+        "top_fraction": 0.005
+      },
+      "reference_count": 1024,
+      "component_fit_seconds": 0.1401488003320992,
+      "bank_shape": [
+        768,
+        114
+      ]
+    },
+    "A3": {
+      "metrics": {
+        "accuracy": 0.8125,
+        "balanced_accuracy": 0.7953389830508475,
+        "precision": 0.2627118644067797,
+        "recall": 0.775,
+        "f1": 0.3924050632911392,
+        "specificity": 0.815677966101695,
+        "auroc": 0.8598516949152543,
+        "average_precision": 0.5776980924083258,
+        "confusion_matrix": [
+          [
+            385,
+            87
+          ],
+          [
+            9,
+            31
+          ]
+        ],
+        "false_positive_rate": 0.1843220338983051,
+        "false_negative_rate": 0.225,
+        "tiny": {
+          "count": 4,
+          "detected": 1,
+          "sample_ids": [
+            "T7-D4-002",
+            "T7-D4-016",
+            "T9-D4-001",
+            "T9-D4-019"
+          ]
+        },
+        "edge_caption": {
+          "count": 29,
+          "detected": 24,
+          "sample_ids": [
+            "T1-D2-018",
+            "T1-D8-003",
+            "T1-D8-006",
+            "T1-D8-008",
+            "T10-D3-020",
+            "T10-D3-044",
+            "T12-D2-027",
+            "T12-D2-029",
+            "T12-D2-036",
+            "T12-D2-039",
+            "T15-D6-021",
+            "T2-D12-005",
+            "T2-D12-023",
+            "T2-D12-031",
+            "T2-D12-047",
+            "T3-D2-002",
+            "T3-D8-014",
+            "T3-D8-017",
+            "T3-D8-029",
+            "T5-D11-010",
+            "T6-D1-003",
+            "T7-D2-006",
+            "T7-D2-017",
+            "T7-D4-002",
+            "T7-D4-016",
+            "T9-D10-024",
+            "T9-D10-029",
+            "T9-D10-040",
+            "T9-D4-001"
+          ]
+        }
+      },
+      "threshold": 1.3655256032943726,
+      "config": {
+        "layers": [
+          2,
+          3
+        ],
+        "grid": 28,
+        "border": "reflect",
+        "texture": [],
+        "texture_side": 112,
+        "gabor_wavelengths": [
+          4,
+          8
+        ],
+        "gabor_orientations": 4,
+        "texture_weight": 0.35,
+        "deep_dims": 96,
+        "bank_size": 768,
+        "query_chunk": 512,
+        "bank_chunk": 1024,
+        "sigma": 1.0,
+        "score": "max",
+        "top_fraction": 0.005
+      },
+      "reference_count": 1024,
+      "component_fit_seconds": 1.8821598998620175,
+      "bank_shape": [
+        768,
+        96
+      ]
+    },
+    "A4": {
+      "metrics": {
+        "accuracy": 0.810546875,
+        "balanced_accuracy": 0.8057203389830508,
+        "precision": 0.2644628099173554,
+        "recall": 0.8,
+        "f1": 0.39751552795031053,
+        "specificity": 0.8114406779661016,
+        "auroc": 0.855561440677966,
+        "average_precision": 0.5584647076930063,
+        "confusion_matrix": [
+          [
+            383,
+            89
+          ],
+          [
+            8,
+            32
+          ]
+        ],
+        "false_positive_rate": 0.1885593220338983,
+        "false_negative_rate": 0.2,
+        "tiny": {
+          "count": 4,
+          "detected": 1,
+          "sample_ids": [
+            "T7-D4-002",
+            "T7-D4-016",
+            "T9-D4-001",
+            "T9-D4-019"
+          ]
+        },
+        "edge_caption": {
+          "count": 29,
+          "detected": 24,
+          "sample_ids": [
+            "T1-D2-018",
+            "T1-D8-003",
+            "T1-D8-006",
+            "T1-D8-008",
+            "T10-D3-020",
+            "T10-D3-044",
+            "T12-D2-027",
+            "T12-D2-029",
+            "T12-D2-036",
+            "T12-D2-039",
+            "T15-D6-021",
+            "T2-D12-005",
+            "T2-D12-023",
+            "T2-D12-031",
+            "T2-D12-047",
+            "T3-D2-002",
+            "T3-D8-014",
+            "T3-D8-017",
+            "T3-D8-029",
+            "T5-D11-010",
+            "T6-D1-003",
+            "T7-D2-006",
+            "T7-D2-017",
+            "T7-D4-002",
+            "T7-D4-016",
+            "T9-D10-024",
+            "T9-D10-029",
+            "T9-D10-040",
+            "T9-D4-001"
+          ]
+        }
+      },
+      "threshold": 1.4283134937286377,
+      "config": {
+        "layers": [
+          2,
+          3
+        ],
+        "grid": 28,
+        "border": "bounded",
+        "texture": [],
+        "texture_side": 112,
+        "gabor_wavelengths": [
+          4,
+          8
+        ],
+        "gabor_orientations": 4,
+        "texture_weight": 0.35,
+        "deep_dims": 96,
+        "bank_size": 768,
+        "query_chunk": 512,
+        "bank_chunk": 1024,
+        "sigma": 1.0,
+        "score": "max",
+        "top_fraction": 0.005
+      },
+      "reference_count": 1024,
+      "component_fit_seconds": 0.1085943998186849,
+      "bank_shape": [
+        768,
+        96
+      ]
+    },
+    "A4_TOP": {
+      "metrics": {
+        "accuracy": 0.927734375,
+        "balanced_accuracy": 0.8120762711864407,
+        "precision": 0.5294117647058824,
+        "recall": 0.675,
+        "f1": 0.5934065934065934,
+        "specificity": 0.9491525423728814,
+        "auroc": 0.8701800847457627,
+        "average_precision": 0.6227111746206504,
+        "confusion_matrix": [
+          [
+            448,
+            24
+          ],
+          [
+            13,
+            27
+          ]
+        ],
+        "false_positive_rate": 0.05084745762711865,
+        "false_negative_rate": 0.325,
+        "tiny": {
+          "count": 4,
+          "detected": 0,
+          "sample_ids": [
+            "T7-D4-002",
+            "T7-D4-016",
+            "T9-D4-001",
+            "T9-D4-019"
+          ]
+        },
+        "edge_caption": {
+          "count": 29,
+          "detected": 20,
+          "sample_ids": [
+            "T1-D2-018",
+            "T1-D8-003",
+            "T1-D8-006",
+            "T1-D8-008",
+            "T10-D3-020",
+            "T10-D3-044",
+            "T12-D2-027",
+            "T12-D2-029",
+            "T12-D2-036",
+            "T12-D2-039",
+            "T15-D6-021",
+            "T2-D12-005",
+            "T2-D12-023",
+            "T2-D12-031",
+            "T2-D12-047",
+            "T3-D2-002",
+            "T3-D8-014",
+            "T3-D8-017",
+            "T3-D8-029",
+            "T5-D11-010",
+            "T6-D1-003",
+            "T7-D2-006",
+            "T7-D2-017",
+            "T7-D4-002",
+            "T7-D4-016",
+            "T9-D10-024",
+            "T9-D10-029",
+            "T9-D10-040",
+            "T9-D4-001"
+          ]
+        }
+      },
+      "threshold": 1.451905071735382,
+      "config": {
+        "layers": [
+          2,
+          3
+        ],
+        "grid": 28,
+        "border": "bounded",
+        "texture": [],
+        "texture_side": 112,
+        "gabor_wavelengths": [
+          4,
+          8
+        ],
+        "gabor_orientations": 4,
+        "texture_weight": 0.35,
+        "deep_dims": 96,
+        "bank_size": 768,
+        "query_chunk": 512,
+        "bank_chunk": 1024,
+        "sigma": 1.0,
+        "score": "top",
+        "top_fraction": 0.005
+      },
+      "reference_count": 1024,
+      "component_fit_seconds": 0.1085943998186849,
+      "bank_shape": [
+        768,
+        96
+      ]
+    },
+    "A5": {
+      "metrics": {
+        "accuracy": 0.9296875,
+        "balanced_accuracy": 0.7902542372881356,
+        "precision": 0.5434782608695652,
+        "recall": 0.625,
+        "f1": 0.5813953488372093,
+        "specificity": 0.9555084745762712,
+        "auroc": 0.8600635593220338,
+        "average_precision": 0.6276799470690891,
+        "confusion_matrix": [
+          [
+            451,
+            21
+          ],
+          [
+            15,
+            25
+          ]
+        ],
+        "false_positive_rate": 0.04449152542372881,
+        "false_negative_rate": 0.375,
+        "tiny": {
+          "count": 4,
+          "detected": 0,
+          "sample_ids": [
+            "T7-D4-002",
+            "T7-D4-016",
+            "T9-D4-001",
+            "T9-D4-019"
+          ]
+        },
+        "edge_caption": {
+          "count": 29,
+          "detected": 17,
+          "sample_ids": [
+            "T1-D2-018",
+            "T1-D8-003",
+            "T1-D8-006",
+            "T1-D8-008",
+            "T10-D3-020",
+            "T10-D3-044",
+            "T12-D2-027",
+            "T12-D2-029",
+            "T12-D2-036",
+            "T12-D2-039",
+            "T15-D6-021",
+            "T2-D12-005",
+            "T2-D12-023",
+            "T2-D12-031",
+            "T2-D12-047",
+            "T3-D2-002",
+            "T3-D8-014",
+            "T3-D8-017",
+            "T3-D8-029",
+            "T5-D11-010",
+            "T6-D1-003",
+            "T7-D2-006",
+            "T7-D2-017",
+            "T7-D4-002",
+            "T7-D4-016",
+            "T9-D10-024",
+            "T9-D10-029",
+            "T9-D10-040",
+            "T9-D4-001"
+          ]
+        }
+      },
+      "threshold": 1.5933876037597656,
+      "config": {
+        "layers": [
+          1,
+          2,
+          3
+        ],
+        "grid": 56,
+        "border": "reflect",
+        "texture": [
+          "lbp",
+          "gabor"
+        ],
+        "texture_side": 112,
+        "gabor_wavelengths": [
+          4,
+          8
+        ],
+        "gabor_orientations": 4,
+        "texture_weight": 0.35,
+        "deep_dims": 96,
+        "bank_size": 768,
+        "query_chunk": 512,
+        "bank_chunk": 1024,
+        "sigma": 1.0,
+        "score": "top",
+        "top_fraction": 0.005
+      },
+      "reference_count": 1024,
+      "component_fit_seconds": 9.310481999942567,
+      "bank_shape": [
+        768,
+        114
+      ]
+    },
+    "A5_NO_TEXTURE": {
+      "metrics": {
+        "accuracy": 0.81640625,
+        "balanced_accuracy": 0.7860169491525424,
+        "precision": 0.2631578947368421,
+        "recall": 0.75,
+        "f1": 0.38961038961038963,
+        "specificity": 0.8220338983050848,
+        "auroc": 0.8438029661016949,
+        "average_precision": 0.6111437098591855,
+        "confusion_matrix": [
+          [
+            388,
+            84
+          ],
+          [
+            10,
+            30
+          ]
+        ],
+        "false_positive_rate": 0.17796610169491525,
+        "false_negative_rate": 0.25,
+        "tiny": {
+          "count": 4,
+          "detected": 1,
+          "sample_ids": [
+            "T7-D4-002",
+            "T7-D4-016",
+            "T9-D4-001",
+            "T9-D4-019"
+          ]
+        },
+        "edge_caption": {
+          "count": 29,
+          "detected": 22,
+          "sample_ids": [
+            "T1-D2-018",
+            "T1-D8-003",
+            "T1-D8-006",
+            "T1-D8-008",
+            "T10-D3-020",
+            "T10-D3-044",
+            "T12-D2-027",
+            "T12-D2-029",
+            "T12-D2-036",
+            "T12-D2-039",
+            "T15-D6-021",
+            "T2-D12-005",
+            "T2-D12-023",
+            "T2-D12-031",
+            "T2-D12-047",
+            "T3-D2-002",
+            "T3-D8-014",
+            "T3-D8-017",
+            "T3-D8-029",
+            "T5-D11-010",
+            "T6-D1-003",
+            "T7-D2-006",
+            "T7-D2-017",
+            "T7-D4-002",
+            "T7-D4-016",
+            "T9-D10-024",
+            "T9-D10-029",
+            "T9-D10-040",
+            "T9-D4-001"
+          ]
+        }
+      },
+      "threshold": 1.3238564133644104,
+      "config": {
+        "layers": [
+          1,
+          2,
+          3
+        ],
+        "grid": 56,
+        "border": "reflect",
+        "texture": [],
+        "texture_side": 112,
+        "gabor_wavelengths": [
+          4,
+          8
+        ],
+        "gabor_orientations": 4,
+        "texture_weight": 0.35,
+        "deep_dims": 96,
+        "bank_size": 768,
+        "query_chunk": 512,
+        "bank_chunk": 1024,
+        "sigma": 1.0,
+        "score": "top",
+        "top_fraction": 0.005
+      },
+      "reference_count": 1024,
+      "component_fit_seconds": 0.07918709941441193,
+      "bank_shape": [
+        768,
+        96
+      ]
+    },
+    "A5_NO_BORDER": {
+      "metrics": {
+        "accuracy": 0.884765625,
+        "balanced_accuracy": 0.788771186440678,
+        "precision": 0.3698630136986301,
+        "recall": 0.675,
+        "f1": 0.4778761061946903,
+        "specificity": 0.902542372881356,
+        "auroc": 0.844385593220339,
+        "average_precision": 0.6163428544259776,
+        "confusion_matrix": [
+          [
+            426,
+            46
+          ],
+          [
+            13,
+            27
+          ]
+        ],
+        "false_positive_rate": 0.09745762711864407,
+        "false_negative_rate": 0.325,
+        "tiny": {
+          "count": 4,
+          "detected": 0,
+          "sample_ids": [
+            "T7-D4-002",
+            "T7-D4-016",
+            "T9-D4-001",
+            "T9-D4-019"
+          ]
+        },
+        "edge_caption": {
+          "count": 29,
+          "detected": 19,
+          "sample_ids": [
+            "T1-D2-018",
+            "T1-D8-003",
+            "T1-D8-006",
+            "T1-D8-008",
+            "T10-D3-020",
+            "T10-D3-044",
+            "T12-D2-027",
+            "T12-D2-029",
+            "T12-D2-036",
+            "T12-D2-039",
+            "T15-D6-021",
+            "T2-D12-005",
+            "T2-D12-023",
+            "T2-D12-031",
+            "T2-D12-047",
+            "T3-D2-002",
+            "T3-D8-014",
+            "T3-D8-017",
+            "T3-D8-029",
+            "T5-D11-010",
+            "T6-D1-003",
+            "T7-D2-006",
+            "T7-D2-017",
+            "T7-D4-002",
+            "T7-D4-016",
+            "T9-D10-024",
+            "T9-D10-029",
+            "T9-D10-040",
+            "T9-D4-001"
+          ]
+        }
+      },
+      "threshold": 1.5073333382606506,
+      "config": {
+        "layers": [
+          1,
+          2,
+          3
+        ],
+        "grid": 56,
+        "border": "bounded",
+        "texture": [
+          "lbp",
+          "gabor"
+        ],
+        "texture_side": 112,
+        "gabor_wavelengths": [
+          4,
+          8
+        ],
+        "gabor_orientations": 4,
+        "texture_weight": 0.35,
+        "deep_dims": 96,
+        "bank_size": 768,
+        "query_chunk": 512,
+        "bank_chunk": 1024,
+        "sigma": 1.0,
+        "score": "top",
+        "top_fraction": 0.005
+      },
+      "reference_count": 1024,
+      "component_fit_seconds": 0.08597090013790876,
+      "bank_shape": [
+        768,
+        114
+      ]
+    },
+    "A5_NO_SCALE": {
+      "metrics": {
+        "accuracy": 0.9296875,
+        "balanced_accuracy": 0.8245762711864406,
+        "precision": 0.5384615384615384,
+        "recall": 0.7,
+        "f1": 0.6086956521739131,
+        "specificity": 0.9491525423728814,
+        "auroc": 0.871875,
+        "average_precision": 0.6665129544082908,
+        "confusion_matrix": [
+          [
+            448,
+            24
+          ],
+          [
+            12,
+            28
+          ]
+        ],
+        "false_positive_rate": 0.05084745762711865,
+        "false_negative_rate": 0.3,
+        "tiny": {
+          "count": 4,
+          "detected": 0,
+          "sample_ids": [
+            "T7-D4-002",
+            "T7-D4-016",
+            "T9-D4-001",
+            "T9-D4-019"
+          ]
+        },
+        "edge_caption": {
+          "count": 29,
+          "detected": 22,
+          "sample_ids": [
+            "T1-D2-018",
+            "T1-D8-003",
+            "T1-D8-006",
+            "T1-D8-008",
+            "T10-D3-020",
+            "T10-D3-044",
+            "T12-D2-027",
+            "T12-D2-029",
+            "T12-D2-036",
+            "T12-D2-039",
+            "T15-D6-021",
+            "T2-D12-005",
+            "T2-D12-023",
+            "T2-D12-031",
+            "T2-D12-047",
+            "T3-D2-002",
+            "T3-D8-014",
+            "T3-D8-017",
+            "T3-D8-029",
+            "T5-D11-010",
+            "T6-D1-003",
+            "T7-D2-006",
+            "T7-D2-017",
+            "T7-D4-002",
+            "T7-D4-016",
+            "T9-D10-024",
+            "T9-D10-029",
+            "T9-D10-040",
+            "T9-D4-001"
+          ]
+        }
+      },
+      "threshold": 1.4736618399620056,
+      "config": {
+        "layers": [
+          2,
+          3
+        ],
+        "grid": 28,
+        "border": "reflect",
+        "texture": [
+          "lbp",
+          "gabor"
+        ],
+        "texture_side": 112,
+        "gabor_wavelengths": [
+          4,
+          8
+        ],
+        "gabor_orientations": 4,
+        "texture_weight": 0.35,
+        "deep_dims": 96,
+        "bank_size": 768,
+        "query_chunk": 512,
+        "bank_chunk": 1024,
+        "sigma": 1.0,
+        "score": "top",
+        "top_fraction": 0.005
+      },
+      "reference_count": 1024,
+      "component_fit_seconds": 0.09019020001869649,
+      "bank_shape": [
+        768,
+        114
+      ]
+    }
+  }
+}

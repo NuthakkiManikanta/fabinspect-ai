@@ -1,0 +1,9 @@
+{
+  "anonymous_production": 401,
+  "framing": [
+    "DENY"
+  ],
+  "url": "http://127.0.0.1:5173",
+  "status": 200,
+  "readiness": "ready"
+}

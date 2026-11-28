@@ -1,0 +1,44 @@
+
+> fabinspect-frontend@1.0.0 e2e
+> playwright test --grep Phase 9
+
+[WebServer] INFO:     Started server process [26328]
+[WebServer] INFO:     Waiting for application startup.
+[WebServer] INFO:     Application startup complete.
+[WebServer] INFO:     Uvicorn running on http://127.0.0.1:8025 (Press CTRL+C to quit)
+[WebServer] INFO:     request_id=015fe21c-bd8b-4132-aebd-8a77402e1609 method=GET status=200 elapsed_ms=517.6
+[WebServer] (node:20512) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 1 test using 1 worker
+
+(node:15464) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] INFO:     request_id=fe0230c7-8151-4a2c-8b49-a388105dc2fc method=POST status=200 elapsed_ms=167.0
+[WebServer] INFO:     request_id=1700106c-75fb-4927-8d91-70827aad6bbd method=GET status=200 elapsed_ms=13.5
+[WebServer] INFO:     request_id=bf38c905-da91-43b3-aa82-4b3fa702c145 method=GET status=200 elapsed_ms=27.6
+[WebServer] INFO:     request_id=068cc735-84c8-4255-8855-25f705458981 method=GET status=200 elapsed_ms=9.8
+[WebServer] INFO:     request_id=f5d43196-c234-4bc4-a8f7-721ee2a97603 method=GET status=200 elapsed_ms=18.6
+[WebServer] INFO:     request_id=eae57168-3ae7-476c-9223-96e6d0eb9c4c method=GET status=200 elapsed_ms=36.5
+[WebServer] INFO:     request_id=70949e71-cdd9-43a8-bd99-fdb191405128 method=GET status=200 elapsed_ms=8.2
+[WebServer] INFO:     request_id=dba3f061-6032-4210-9cc9-21f34d586b45 method=GET status=200 elapsed_ms=801.1
+[WebServer] INFO:     request_id=37acd12e-7880-4b17-b13e-2829cdaa878a method=POST status=200 elapsed_ms=302.7
+[WebServer] INFO:     request_id=27ea1e2c-6223-4ea4-8457-840c1e12d881 method=GET status=200 elapsed_ms=1981.9
+[WebServer] INFO:     request_id=ff99ffe6-9613-48a8-83b4-8b919af03d2b method=POST status=200 elapsed_ms=174.5
+[WebServer] INFO:     request_id=851a7e58-29cc-430c-97a0-fc4f2025dc42 method=POST status=200 elapsed_ms=351.7
+[WebServer] INFO:     request_id=c79de347-481b-4e5f-8a55-29b58f37cfae method=POST status=200 elapsed_ms=1311.0
+[WebServer] INFO:     request_id=6b1454dc-3bb1-4907-a597-ef9c15737391 method=POST status=200 elapsed_ms=126.9
+[WebServer] INFO:     request_id=e0d1b0f6-0275-42f4-804f-a4a1dc314ea5 method=POST status=200 elapsed_ms=125.7
+[WebServer] INFO:     request_id=b66de334-1fbc-49c8-b142-a655557b1222 method=POST status=200 elapsed_ms=114.5
+[WebServer] INFO:     request_id=6c82bb5b-08a5-4169-a2fa-4b7dc4ba8ade method=POST status=200 elapsed_ms=115.1
+[WebServer] INFO:     request_id=923932eb-d4af-47e3-866c-4203001708c9 method=POST status=200 elapsed_ms=116.3
+[WebServer] INFO:     request_id=6f884227-f5c4-4249-b092-758bad93f9a0 method=POST status=200 elapsed_ms=136.4
+[WebServer] INFO:     request_id=03173af1-7156-43dc-aaf5-c3df5b113768 method=POST status=200 elapsed_ms=162.7
+[WebServer] INFO:     request_id=9e15a75e-29a7-41da-ba4c-37e7f1b2d2c0 method=POST status=200 elapsed_ms=176.7
+[WebServer] INFO:     request_id=518c84d5-84e6-4637-92eb-6a604dff3025 method=POST status=200 elapsed_ms=172.5
+[WebServer] INFO:     request_id=4502c0e0-8b19-4b67-8d27-ac84ca39ba78 method=POST status=200 elapsed_ms=315.4
+[WebServer] INFO:     request_id=3c1d65bb-9ce6-4c7b-b3e3-e8007d660d9c method=POST status=200 elapsed_ms=443.4
+[WebServer] INFO:     request_id=7829397a-2d72-4bd1-8335-4f128a2272ac method=POST status=200 elapsed_ms=7.3
+  ok 1 tests\phase9.spec.ts:5:1 › Phase 9 experimental predictions for all eight provisional classes (23.0s)
+
+  1 passed (1.1m)

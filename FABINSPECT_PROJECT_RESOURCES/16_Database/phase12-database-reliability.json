@@ -1,0 +1,68 @@
+{
+  "backup": "fabinspect.pre-phase12-2642a3712abf.sqlite3",
+  "restored_to": "runtime\\phase12-restore-75b132ba3a3d4cc6bebb835dff063077\\fabinspect.sqlite3",
+  "integrity": "ok",
+  "foreign_key_errors": 0,
+  "tables": {
+    "users": {
+      "backup": 1,
+      "restored": 1,
+      "live": 1,
+      "changed_or_missing_in_restore": 0
+    },
+    "sessions": {
+      "backup": 5,
+      "restored": 5,
+      "live": 5,
+      "changed_or_missing_in_restore": 0
+    },
+    "inspections": {
+      "backup": 6,
+      "restored": 6,
+      "live": 6,
+      "changed_or_missing_in_restore": 0
+    },
+    "inspection_batches": {
+      "backup": 0,
+      "restored": 0,
+      "live": 0,
+      "changed_or_missing_in_restore": 0
+    },
+    "audit_logs": {
+      "backup": 18,
+      "restored": 18,
+      "live": 18,
+      "changed_or_missing_in_restore": 0
+    },
+    "system_events": {
+      "backup": 6,
+      "restored": 6,
+      "live": 6,
+      "changed_or_missing_in_restore": 0
+    },
+    "production_sessions": {
+      "backup": 1,
+      "restored": 1,
+      "live": 1,
+      "changed_or_missing_in_restore": 0
+    },
+    "production_items": {
+      "backup": 0,
+      "restored": 0,
+      "live": 0,
+      "changed_or_missing_in_restore": 0
+    },
+    "production_events": {
+      "backup": 1,
+      "restored": 1,
+      "live": 1,
+      "changed_or_missing_in_restore": 0
+    },
+    "production_inputs": {
+      "backup": 0,
+      "restored": 0,
+      "live": 0,
+      "changed_or_missing_in_restore": 0
+    }
+  }
+}

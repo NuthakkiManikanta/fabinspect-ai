@@ -1,0 +1,97 @@
+{
+  "matched_textures": 9,
+  "forced_classified": 6,
+  "interpretation": "Diagnostic only. The model has no normal output and these are not detection results.",
+  "rows": [
+    {
+      "image": "DEMO_IMAGES/NORMAL/T1-D0-617.jpg",
+      "texture": "T1",
+      "provisional_label": "Normal",
+      "prediction": "Dirty",
+      "top_candidate": "Dirty",
+      "score": 0.9913384914398193,
+      "status": "CLASSIFIED",
+      "annotation_source": "dataset/raw/LangFabric/LangFabric/normal/T1-D0-617.txt"
+    },
+    {
+      "image": "DEMO_IMAGES/NORMAL/T10-D0-324.jpg",
+      "texture": "T10",
+      "provisional_label": "Normal",
+      "prediction": "Scratch",
+      "top_candidate": "Scratch",
+      "score": 0.9973350167274475,
+      "status": "CLASSIFIED",
+      "annotation_source": "dataset/raw/LangFabric/LangFabric/normal/T10-D0-324.txt"
+    },
+    {
+      "image": "DEMO_IMAGES/NORMAL/T12-D0-369.jpg",
+      "texture": "T12",
+      "provisional_label": "Normal",
+      "prediction": null,
+      "top_candidate": "Knot Yarn",
+      "score": 0.7700291275978088,
+      "status": "UNKNOWN",
+      "annotation_source": "dataset/raw/LangFabric/LangFabric/normal/T12-D0-369.txt"
+    },
+    {
+      "image": "DEMO_IMAGES/NORMAL/T14-D0-297.jpg",
+      "texture": "T14",
+      "provisional_label": "Normal",
+      "prediction": "Knot Yarn",
+      "top_candidate": "Knot Yarn",
+      "score": 0.9790017604827881,
+      "status": "CLASSIFIED",
+      "annotation_source": "dataset/raw/LangFabric/LangFabric/normal/T14-D0-297.txt"
+    },
+    {
+      "image": "DEMO_IMAGES/NORMAL/T15-D0-293.jpg",
+      "texture": "T15",
+      "provisional_label": "Normal",
+      "prediction": null,
+      "top_candidate": "Knot Yarn",
+      "score": 0.9689491987228394,
+      "status": "UNKNOWN",
+      "annotation_source": "dataset/raw/LangFabric/LangFabric/normal/T15-D0-293.txt"
+    },
+    {
+      "image": "DEMO_IMAGES/NORMAL/T16-D0-327.jpg",
+      "texture": "T16",
+      "provisional_label": "Normal",
+      "prediction": null,
+      "top_candidate": "Knot Yarn",
+      "score": 0.8646166920661926,
+      "status": "UNKNOWN",
+      "annotation_source": "dataset/raw/LangFabric/LangFabric/normal/T16-D0-327.txt"
+    },
+    {
+      "image": "DEMO_IMAGES/NORMAL/T2-D0-598.jpg",
+      "texture": "T2",
+      "provisional_label": "Normal",
+      "prediction": "Dirty",
+      "top_candidate": "Dirty",
+      "score": 0.999646782875061,
+      "status": "CLASSIFIED",
+      "annotation_source": "dataset/raw/LangFabric/LangFabric/normal/T2-D0-598.txt"
+    },
+    {
+      "image": "DEMO_IMAGES/NORMAL/T7-D0-344.jpg",
+      "texture": "T7",
+      "provisional_label": "Normal",
+      "prediction": "Knot Yarn",
+      "top_candidate": "Knot Yarn",
+      "score": 0.99813312292099,
+      "status": "CLASSIFIED",
+      "annotation_source": "dataset/raw/LangFabric/LangFabric/normal/T7-D0-344.txt"
+    },
+    {
+      "image": "DEMO_IMAGES/NORMAL/T9-D0-254.jpg",
+      "texture": "T9",
+      "provisional_label": "Normal",
+      "prediction": "Knot Yarn",
+      "top_candidate": "Knot Yarn",
+      "score": 0.9984034895896912,
+      "status": "CLASSIFIED",
+      "annotation_source": "dataset/raw/LangFabric/LangFabric/normal/T9-D0-254.txt"
+    }
+  ]
+}

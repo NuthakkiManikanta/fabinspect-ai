@@ -1,0 +1,12 @@
+flowchart TD
+    n0["RGB input 3×224×224"]
+    n1["ImageNet V1 ResNet18 stem: 7×7 conv, BN, ReLU, max pool"]
+    n2["Residual groups [2,2,2,2], channels 64/128/256/512"]
+    n3["Global average pooling → 512 features"]
+    n4["Linear 512→1 replaces original classification head"]
+    n5["Sigmoid defect probability → checkpoint threshold"]
+    n0 --> n1
+    n1 --> n2
+    n2 --> n3
+    n3 --> n4
+    n4 --> n5

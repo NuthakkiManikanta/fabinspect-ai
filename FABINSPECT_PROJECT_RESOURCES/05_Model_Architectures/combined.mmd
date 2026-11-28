@@ -1,0 +1,16 @@
+flowchart TD
+    n0["Validate upload and decode JPEG/PNG"]
+    n1["Binary ResNet18 → score and saved threshold"]
+    n2["PASS → skip secondary stages"]
+    n3["REJECT → experimental Multiclass ResNet18"]
+    n4["Run standard PatchCore localisation for REJECT"]
+    n5["Persist decision, stages and review status"]
+    n6["Primary failure → HOLD; secondary failure retains REJECT"]
+    n0 --> n1
+    n1 -->|PASS| n2
+    n1 -->|REJECT| n3
+    n1 -->|Failure| n6
+    n3 --> n4
+    n4 --> n5
+    n4 -->|Failure| n6
+    n2 --> n5

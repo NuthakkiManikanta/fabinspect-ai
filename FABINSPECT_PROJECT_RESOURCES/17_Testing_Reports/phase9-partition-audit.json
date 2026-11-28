@@ -1,0 +1,3090 @@
+{
+  "method": "128 px grayscale high-pass normalized cross-correlation, zero padded, shifts <=32 px",
+  "screened_pairs": 2554,
+  "threshold": 0.82,
+  "candidate_counts": {
+    "train": {
+      "Bad Edge": 72,
+      "Scratch": 53,
+      "Knot Yarn": 48,
+      "Broken Warp": 21,
+      "Wrong Draw": 17,
+      "Backfold": 42,
+      "Repair Mark": 29,
+      "Dirty": 41
+    },
+    "validation": {
+      "Bad Edge": 12,
+      "Scratch": 11,
+      "Knot Yarn": 9,
+      "Broken Warp": 4,
+      "Wrong Draw": 3,
+      "Backfold": 9,
+      "Repair Mark": 6,
+      "Dirty": 10
+    }
+  },
+  "retained_counts": {
+    "train": {
+      "Bad Edge": 46,
+      "Scratch": 24,
+      "Knot Yarn": 36,
+      "Broken Warp": 14,
+      "Wrong Draw": 17,
+      "Backfold": 33,
+      "Repair Mark": 28,
+      "Dirty": 40
+    },
+    "validation": {
+      "Bad Edge": 12,
+      "Scratch": 11,
+      "Knot Yarn": 9,
+      "Broken Warp": 4,
+      "Wrong Draw": 3,
+      "Backfold": 9,
+      "Repair Mark": 6,
+      "Dirty": 10
+    }
+  },
+  "excluded_train": [
+    "T1-D12-034",
+    "T10-D3-004",
+    "T10-D3-005",
+    "T10-D3-017",
+    "T10-D3-018",
+    "T10-D3-019",
+    "T10-D3-022",
+    "T10-D3-023",
+    "T10-D3-024",
+    "T10-D3-025",
+    "T10-D3-026",
+    "T10-D3-028",
+    "T10-D3-030",
+    "T10-D3-032",
+    "T10-D3-033",
+    "T10-D3-034",
+    "T10-D3-037",
+    "T10-D3-040",
+    "T10-D3-042",
+    "T10-D3-043",
+    "T10-D3-046",
+    "T10-D3-047",
+    "T10-D3-048",
+    "T10-D3-049",
+    "T10-D3-050",
+    "T10-D3-051",
+    "T10-D3-056",
+    "T10-D3-057",
+    "T10-D3-058",
+    "T10-D3-060",
+    "T12-D2-003",
+    "T12-D2-004",
+    "T12-D2-007",
+    "T12-D2-009",
+    "T12-D2-010",
+    "T12-D2-011",
+    "T12-D2-012",
+    "T12-D2-013",
+    "T12-D2-014",
+    "T12-D2-017",
+    "T12-D2-018",
+    "T12-D2-023",
+    "T12-D2-025",
+    "T12-D2-026",
+    "T12-D2-028",
+    "T12-D2-030",
+    "T12-D2-031",
+    "T12-D2-033",
+    "T12-D2-034",
+    "T12-D2-035",
+    "T12-D2-041",
+    "T14-D9-010",
+    "T14-D9-012",
+    "T14-D9-013",
+    "T14-D9-029",
+    "T14-D9-031",
+    "T14-D9-046",
+    "T14-D9-047",
+    "T14-D9-049",
+    "T14-D9-054",
+    "T16-D5-015",
+    "T16-D5-021",
+    "T16-D5-022",
+    "T16-D5-023",
+    "T16-D5-026",
+    "T16-D5-028",
+    "T16-D5-030",
+    "T7-D2-009",
+    "T7-D2-010",
+    "T7-D2-011",
+    "T7-D2-012",
+    "T7-D2-013",
+    "T7-D4-003",
+    "T7-D4-004",
+    "T7-D4-006",
+    "T7-D4-009",
+    "T7-D4-011",
+    "T7-D4-012",
+    "T7-D4-014",
+    "T7-D4-015",
+    "T7-D4-017",
+    "T7-D4-018",
+    "T9-D10-039",
+    "T9-D4-004",
+    "T9-D4-012"
+  ],
+  "observations": [
+    {
+      "train": "T10-D3-037",
+      "validation": "T10-D3-038",
+      "score": 0.98136,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-040",
+      "validation": "T10-D3-039",
+      "score": 0.95982,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-057",
+      "validation": "T10-D3-059",
+      "score": 0.95275,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-014",
+      "validation": "T12-D2-016",
+      "score": 0.95097,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-032",
+      "validation": "T10-D3-031",
+      "score": 0.94944,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-051",
+      "validation": "T10-D3-052",
+      "score": 0.94722,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-034",
+      "validation": "T10-D3-031",
+      "score": 0.94298,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-017",
+      "validation": "T12-D2-016",
+      "score": 0.93811,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D4-018",
+      "validation": "T7-D4-016",
+      "score": 0.9363,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-013",
+      "validation": "T14-D9-016",
+      "score": 0.93265,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-056",
+      "validation": "T10-D3-059",
+      "score": 0.93187,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-033",
+      "validation": "T10-D3-031",
+      "score": 0.9292,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-014",
+      "validation": "T12-D2-015",
+      "score": 0.9289,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-035",
+      "validation": "T12-D2-029",
+      "score": 0.92885,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D4-009",
+      "validation": "T7-D4-007",
+      "score": 0.92706,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-058",
+      "validation": "T10-D3-059",
+      "score": 0.92665,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-035",
+      "validation": "T12-D2-036",
+      "score": 0.92201,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D4-017",
+      "validation": "T7-D4-007",
+      "score": 0.91735,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-041",
+      "validation": "T12-D2-039",
+      "score": 0.91621,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-033",
+      "validation": "T12-D2-036",
+      "score": 0.91526,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-042",
+      "validation": "T10-D3-045",
+      "score": 0.91395,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D4-012",
+      "validation": "T7-D4-007",
+      "score": 0.91215,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-028",
+      "validation": "T12-D2-027",
+      "score": 0.90828,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-010",
+      "validation": "T14-D9-016",
+      "score": 0.90745,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-023",
+      "validation": "T10-D3-021",
+      "score": 0.9057,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D2-009",
+      "validation": "T7-D2-008",
+      "score": 0.9049,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-030",
+      "validation": "T12-D2-027",
+      "score": 0.90439,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D4-004",
+      "validation": "T7-D4-016",
+      "score": 0.90263,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-017",
+      "validation": "T12-D2-015",
+      "score": 0.90219,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-054",
+      "validation": "T14-D9-057",
+      "score": 0.9021,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-049",
+      "validation": "T10-D3-045",
+      "score": 0.90179,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D4-015",
+      "validation": "T7-D4-016",
+      "score": 0.89914,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-049",
+      "validation": "T14-D9-048",
+      "score": 0.89884,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-028",
+      "validation": "T12-D2-029",
+      "score": 0.89752,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D4-015",
+      "validation": "T7-D4-007",
+      "score": 0.89692,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-029",
+      "validation": "T14-D9-028",
+      "score": 0.89689,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D4-015",
+      "validation": "T7-D4-010",
+      "score": 0.89504,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-026",
+      "validation": "T12-D2-029",
+      "score": 0.89497,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D4-006",
+      "validation": "T7-D4-016",
+      "score": 0.89162,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-012",
+      "validation": "T12-D2-015",
+      "score": 0.89055,
+      "metadata_match": false
+    },
+    {
+      "train": "T16-D5-015",
+      "validation": "T16-D5-018",
+      "score": 0.88983,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-031",
+      "validation": "T12-D2-027",
+      "score": 0.88814,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-003",
+      "validation": "T12-D2-005",
+      "score": 0.88711,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-034",
+      "validation": "T12-D2-029",
+      "score": 0.8863,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D2-013",
+      "validation": "T7-D2-008",
+      "score": 0.88589,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-031",
+      "validation": "T12-D2-029",
+      "score": 0.88281,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-018",
+      "validation": "T10-D3-021",
+      "score": 0.88277,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D2-010",
+      "validation": "T7-D2-006",
+      "score": 0.88158,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-037",
+      "validation": "T10-D3-036",
+      "score": 0.88084,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-031",
+      "validation": "T12-D2-036",
+      "score": 0.88058,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-060",
+      "validation": "T10-D3-059",
+      "score": 0.88051,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-042",
+      "validation": "T10-D3-044",
+      "score": 0.87823,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-012",
+      "validation": "T12-D2-016",
+      "score": 0.87593,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-047",
+      "validation": "T10-D3-044",
+      "score": 0.87541,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-030",
+      "validation": "T10-D3-031",
+      "score": 0.87401,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-004",
+      "validation": "T12-D2-005",
+      "score": 0.87378,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-024",
+      "validation": "T10-D3-020",
+      "score": 0.87202,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-048",
+      "validation": "T10-D3-044",
+      "score": 0.86823,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-026",
+      "validation": "T10-D3-031",
+      "score": 0.86585,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D4-017",
+      "validation": "T7-D4-016",
+      "score": 0.86543,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-018",
+      "validation": "T12-D2-016",
+      "score": 0.86471,
+      "metadata_match": false
+    },
+    {
+      "train": "T9-D4-004",
+      "validation": "T9-D4-001",
+      "score": 0.86348,
+      "metadata_match": false
+    },
+    {
+      "train": "T9-D4-012",
+      "validation": "T9-D4-009",
+      "score": 0.86345,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D4-017",
+      "validation": "T7-D4-005",
+      "score": 0.86222,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-057",
+      "validation": "T10-D3-052",
+      "score": 0.86081,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D4-009",
+      "validation": "T7-D4-005",
+      "score": 0.85972,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-007",
+      "validation": "T12-D2-005",
+      "score": 0.85964,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D4-009",
+      "validation": "T7-D4-010",
+      "score": 0.85918,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-043",
+      "validation": "T10-D3-044",
+      "score": 0.85713,
+      "metadata_match": false
+    },
+    {
+      "train": "T1-D12-034",
+      "validation": "T1-D12-035",
+      "score": 0.85432,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D4-003",
+      "validation": "T7-D4-002",
+      "score": 0.85424,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-047",
+      "validation": "T14-D9-045",
+      "score": 0.85387,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D4-011",
+      "validation": "T7-D4-007",
+      "score": 0.85345,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-046",
+      "validation": "T10-D3-045",
+      "score": 0.85312,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D4-012",
+      "validation": "T7-D4-010",
+      "score": 0.85274,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-043",
+      "validation": "T10-D3-045",
+      "score": 0.85258,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D4-012",
+      "validation": "T7-D4-016",
+      "score": 0.84953,
+      "metadata_match": false
+    },
+    {
+      "train": "T9-D10-039",
+      "validation": "T9-D10-040",
+      "score": 0.84937,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-049",
+      "validation": "T10-D3-044",
+      "score": 0.8493,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-025",
+      "validation": "T12-D2-029",
+      "score": 0.84812,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-019",
+      "validation": "T10-D3-020",
+      "score": 0.84649,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-013",
+      "validation": "T12-D2-016",
+      "score": 0.84471,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-018",
+      "validation": "T12-D2-015",
+      "score": 0.8443,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-033",
+      "validation": "T12-D2-027",
+      "score": 0.84365,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-010",
+      "validation": "T12-D2-015",
+      "score": 0.84336,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-011",
+      "validation": "T12-D2-015",
+      "score": 0.84238,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-018",
+      "validation": "T10-D3-020",
+      "score": 0.84181,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-011",
+      "validation": "T12-D2-016",
+      "score": 0.84136,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D4-004",
+      "validation": "T7-D4-005",
+      "score": 0.83933,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-058",
+      "validation": "T10-D3-052",
+      "score": 0.83834,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-009",
+      "validation": "T12-D2-015",
+      "score": 0.83767,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-047",
+      "validation": "T10-D3-045",
+      "score": 0.83727,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-022",
+      "validation": "T10-D3-021",
+      "score": 0.83711,
+      "metadata_match": false
+    },
+    {
+      "train": "T16-D5-023",
+      "validation": "T16-D5-024",
+      "score": 0.83666,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-028",
+      "validation": "T10-D3-031",
+      "score": 0.83633,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-046",
+      "validation": "T14-D9-045",
+      "score": 0.83594,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-025",
+      "validation": "T12-D2-036",
+      "score": 0.83582,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D4-014",
+      "validation": "T7-D4-016",
+      "score": 0.83508,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-013",
+      "validation": "T12-D2-015",
+      "score": 0.83504,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-031",
+      "validation": "T14-D9-028",
+      "score": 0.8346,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-023",
+      "validation": "T12-D2-027",
+      "score": 0.83441,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D4-018",
+      "validation": "T7-D4-010",
+      "score": 0.83419,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-004",
+      "validation": "T10-D3-001",
+      "score": 0.83364,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-023",
+      "validation": "T10-D3-020",
+      "score": 0.83238,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-050",
+      "validation": "T10-D3-045",
+      "score": 0.83227,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D2-010",
+      "validation": "T7-D2-008",
+      "score": 0.83203,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-025",
+      "validation": "T10-D3-020",
+      "score": 0.83053,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D4-015",
+      "validation": "T7-D4-005",
+      "score": 0.82961,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D4-006",
+      "validation": "T7-D4-005",
+      "score": 0.82892,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D4-017",
+      "validation": "T7-D4-010",
+      "score": 0.82865,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-034",
+      "validation": "T12-D2-036",
+      "score": 0.82842,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D4-014",
+      "validation": "T7-D4-010",
+      "score": 0.82779,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-030",
+      "validation": "T12-D2-036",
+      "score": 0.82773,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-028",
+      "validation": "T12-D2-036",
+      "score": 0.82639,
+      "metadata_match": false
+    },
+    {
+      "train": "T7-D4-006",
+      "validation": "T7-D4-010",
+      "score": 0.82419,
+      "metadata_match": false
+    },
+    {
+      "train": "T12-D2-025",
+      "validation": "T12-D2-027",
+      "score": 0.82229,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-050",
+      "validation": "T10-D3-044",
+      "score": 0.82227,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-005",
+      "validation": "T10-D3-001",
+      "score": 0.82223,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-060",
+      "validation": "T10-D3-052",
+      "score": 0.82221,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-010",
+      "validation": "T14-D9-017",
+      "score": 0.82208,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-056",
+      "validation": "T10-D3-052",
+      "score": 0.82142,
+      "metadata_match": false
+    },
+    {
+      "train": "T16-D5-030",
+      "validation": "T16-D5-027",
+      "score": 0.8211,
+      "metadata_match": false
+    },
+    {
+      "train": "T10-D3-048",
+      "validation": "T10-D3-045",
+      "score": 0.82021,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-056",
+      "validation": "T14-D9-057",
+      "score": 0.8113,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-015",
+      "validation": "T14-D9-016",
+      "score": 0.80534,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-012",
+      "validation": "T14-D9-016",
+      "score": 0.80251,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-008",
+      "validation": "T14-D9-016",
+      "score": 0.79157,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-056",
+      "validation": "T14-D9-048",
+      "score": 0.78985,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-034",
+      "validation": "T14-D9-028",
+      "score": 0.78514,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-049",
+      "validation": "T14-D9-057",
+      "score": 0.77359,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-013",
+      "validation": "T14-D9-017",
+      "score": 0.77189,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-055",
+      "validation": "T14-D9-057",
+      "score": 0.75804,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-015",
+      "validation": "T14-D9-017",
+      "score": 0.75623,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-009",
+      "validation": "T14-D9-016",
+      "score": 0.75452,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-019",
+      "validation": "T14-D9-018",
+      "score": 0.75147,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-010",
+      "validation": "T14-D9-018",
+      "score": 0.72515,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-009",
+      "validation": "T14-D9-017",
+      "score": 0.72243,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-044",
+      "validation": "T14-D9-045",
+      "score": 0.71736,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-054",
+      "validation": "T14-D9-048",
+      "score": 0.71323,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-053",
+      "validation": "T14-D9-048",
+      "score": 0.71147,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-052",
+      "validation": "T14-D9-048",
+      "score": 0.70791,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-015",
+      "validation": "T14-D9-018",
+      "score": 0.69906,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-053",
+      "validation": "T14-D9-057",
+      "score": 0.69103,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-012",
+      "validation": "T14-D9-017",
+      "score": 0.69036,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-033",
+      "validation": "T14-D9-028",
+      "score": 0.68091,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-044",
+      "validation": "T14-D9-042",
+      "score": 0.67501,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-050",
+      "validation": "T14-D9-057",
+      "score": 0.67447,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-035",
+      "validation": "T14-D9-028",
+      "score": 0.67193,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-032",
+      "validation": "T14-D9-028",
+      "score": 0.66527,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-036",
+      "validation": "T14-D9-028",
+      "score": 0.65887,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-043",
+      "validation": "T14-D9-042",
+      "score": 0.65638,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-055",
+      "validation": "T14-D9-048",
+      "score": 0.65002,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-037",
+      "validation": "T14-D9-028",
+      "score": 0.64538,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-043",
+      "validation": "T14-D9-045",
+      "score": 0.64246,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-052",
+      "validation": "T14-D9-057",
+      "score": 0.64101,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-046",
+      "validation": "T14-D9-048",
+      "score": 0.636,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-050",
+      "validation": "T14-D9-048",
+      "score": 0.63326,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-026",
+      "validation": "T14-D9-028",
+      "score": 0.59679,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-052",
+      "validation": "T14-D9-045",
+      "score": 0.5956,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-025",
+      "validation": "T14-D9-028",
+      "score": 0.59271,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-008",
+      "validation": "T14-D9-017",
+      "score": 0.59005,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-030",
+      "validation": "T14-D9-028",
+      "score": 0.57173,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-049",
+      "validation": "T14-D9-045",
+      "score": 0.56789,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-047",
+      "validation": "T14-D9-042",
+      "score": 0.56613,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-053",
+      "validation": "T14-D9-045",
+      "score": 0.56286,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-023",
+      "validation": "T14-D9-045",
+      "score": 0.56186,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-027",
+      "validation": "T14-D9-048",
+      "score": 0.55731,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-031",
+      "validation": "T14-D9-057",
+      "score": 0.55314,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-021",
+      "validation": "T14-D9-045",
+      "score": 0.54801,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-026",
+      "validation": "T14-D9-048",
+      "score": 0.54769,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-025",
+      "validation": "T14-D9-048",
+      "score": 0.54755,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-039",
+      "validation": "T14-D9-040",
+      "score": 0.54704,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-050",
+      "validation": "T14-D9-028",
+      "score": 0.54386,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-047",
+      "validation": "T14-D9-048",
+      "score": 0.53859,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-032",
+      "validation": "T14-D9-057",
+      "score": 0.53768,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-049",
+      "validation": "T14-D9-028",
+      "score": 0.53404,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-024",
+      "validation": "T14-D9-045",
+      "score": 0.52937,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-056",
+      "validation": "T14-D9-045",
+      "score": 0.51666,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-035",
+      "validation": "T14-D9-057",
+      "score": 0.51399,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-056",
+      "validation": "T14-D9-028",
+      "score": 0.51114,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-027",
+      "validation": "T14-D9-028",
+      "score": 0.50898,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-054",
+      "validation": "T14-D9-045",
+      "score": 0.50317,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-046",
+      "validation": "T14-D9-042",
+      "score": 0.50003,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-033",
+      "validation": "T14-D9-057",
+      "score": 0.49996,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-019",
+      "validation": "T14-D9-017",
+      "score": 0.49919,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-027",
+      "validation": "T14-D9-045",
+      "score": 0.49279,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-059",
+      "validation": "T14-D9-057",
+      "score": 0.49182,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-026",
+      "validation": "T14-D9-057",
+      "score": 0.48991,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-024",
+      "validation": "T14-D9-048",
+      "score": 0.48818,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-013",
+      "validation": "T14-D9-018",
+      "score": 0.48176,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-055",
+      "validation": "T14-D9-028",
+      "score": 0.48061,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-027",
+      "validation": "T14-D9-057",
+      "score": 0.4792,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-034",
+      "validation": "T14-D9-057",
+      "score": 0.47648,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-055",
+      "validation": "T14-D9-045",
+      "score": 0.47474,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-005",
+      "validation": "T14-D9-016",
+      "score": 0.47269,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-012",
+      "validation": "T14-D9-018",
+      "score": 0.47236,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-023",
+      "validation": "T14-D9-048",
+      "score": 0.47076,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-044",
+      "validation": "T14-D9-048",
+      "score": 0.46474,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-021",
+      "validation": "T14-D9-048",
+      "score": 0.46301,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-025",
+      "validation": "T14-D9-045",
+      "score": 0.46076,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-038",
+      "validation": "T14-D9-028",
+      "score": 0.46018,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-009",
+      "validation": "T14-D9-018",
+      "score": 0.4556,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-032",
+      "validation": "T14-D9-048",
+      "score": 0.45548,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-053",
+      "validation": "T14-D9-028",
+      "score": 0.45301,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-036",
+      "validation": "T14-D9-057",
+      "score": 0.45238,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-046",
+      "validation": "T14-D9-057",
+      "score": 0.45014,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-021",
+      "validation": "T14-D9-042",
+      "score": 0.44851,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-031",
+      "validation": "T14-D9-048",
+      "score": 0.4477,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-025",
+      "validation": "T14-D9-057",
+      "score": 0.44674,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-006",
+      "validation": "T14-D9-016",
+      "score": 0.44616,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-008",
+      "validation": "T14-D9-018",
+      "score": 0.44453,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-037",
+      "validation": "T14-D9-057",
+      "score": 0.44403,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-033",
+      "validation": "T14-D9-048",
+      "score": 0.43996,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-026",
+      "validation": "T14-D9-045",
+      "score": 0.43726,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-043",
+      "validation": "T14-D9-048",
+      "score": 0.43333,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-024",
+      "validation": "T14-D9-057",
+      "score": 0.43057,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-020",
+      "validation": "T14-D9-018",
+      "score": 0.42602,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-052",
+      "validation": "T14-D9-028",
+      "score": 0.42216,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-050",
+      "validation": "T14-D9-045",
+      "score": 0.42205,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-038",
+      "validation": "T14-D9-040",
+      "score": 0.42128,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-006",
+      "validation": "T14-D9-017",
+      "score": 0.41892,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-029",
+      "validation": "T14-D9-057",
+      "score": 0.41788,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-047",
+      "validation": "T14-D9-057",
+      "score": 0.40292,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-059",
+      "validation": "T14-D9-028",
+      "score": 0.39755,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-054",
+      "validation": "T14-D9-028",
+      "score": 0.39527,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-007",
+      "validation": "T14-D9-016",
+      "score": 0.39159,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-019",
+      "validation": "T14-D9-016",
+      "score": 0.39116,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-024",
+      "validation": "T14-D9-028",
+      "score": 0.3909,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-005",
+      "validation": "T14-D9-017",
+      "score": 0.38937,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-023",
+      "validation": "T14-D9-057",
+      "score": 0.38665,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-023",
+      "validation": "T14-D9-028",
+      "score": 0.3758,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-030",
+      "validation": "T14-D9-057",
+      "score": 0.37496,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-036",
+      "validation": "T14-D9-048",
+      "score": 0.37097,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-059",
+      "validation": "T14-D9-048",
+      "score": 0.36585,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-029",
+      "validation": "T14-D9-048",
+      "score": 0.35968,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-035",
+      "validation": "T14-D9-048",
+      "score": 0.35902,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-023",
+      "validation": "T14-D9-042",
+      "score": 0.35231,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-052",
+      "validation": "T14-D9-042",
+      "score": 0.34582,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-007",
+      "validation": "T14-D9-017",
+      "score": 0.3422,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-044",
+      "validation": "T14-D9-057",
+      "score": 0.33711,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-039",
+      "validation": "T14-D9-028",
+      "score": 0.336,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-003",
+      "validation": "T14-D9-028",
+      "score": 0.33383,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-004",
+      "validation": "T14-D9-028",
+      "score": 0.33217,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-021",
+      "validation": "T14-D9-057",
+      "score": 0.3312,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-024",
+      "validation": "T14-D9-042",
+      "score": 0.3292,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-010",
+      "validation": "T14-D9-040",
+      "score": 0.31963,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-030",
+      "validation": "T14-D9-048",
+      "score": 0.31937,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-043",
+      "validation": "T14-D9-057",
+      "score": 0.31789,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-015",
+      "validation": "T14-D9-040",
+      "score": 0.31288,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-046",
+      "validation": "T14-D9-028",
+      "score": 0.31254,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-053",
+      "validation": "T14-D9-042",
+      "score": 0.3118,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-049",
+      "validation": "T14-D9-042",
+      "score": 0.31032,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-030",
+      "validation": "T14-D9-040",
+      "score": 0.30975,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-034",
+      "validation": "T14-D9-048",
+      "score": 0.30558,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-004",
+      "validation": "T14-D9-016",
+      "score": 0.2999,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-038",
+      "validation": "T14-D9-057",
+      "score": 0.29549,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-006",
+      "validation": "T14-D9-018",
+      "score": 0.29017,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-032",
+      "validation": "T14-D9-045",
+      "score": 0.28983,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-009",
+      "validation": "T14-D9-040",
+      "score": 0.282,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-020",
+      "validation": "T14-D9-017",
+      "score": 0.28149,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-037",
+      "validation": "T14-D9-048",
+      "score": 0.27805,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-029",
+      "validation": "T14-D9-045",
+      "score": 0.27656,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-013",
+      "validation": "T14-D9-040",
+      "score": 0.27637,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-056",
+      "validation": "T14-D9-042",
+      "score": 0.27069,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-012",
+      "validation": "T14-D9-040",
+      "score": 0.26912,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-035",
+      "validation": "T14-D9-040",
+      "score": 0.26764,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-059",
+      "validation": "T14-D9-045",
+      "score": 0.26345,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-055",
+      "validation": "T14-D9-042",
+      "score": 0.26319,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-054",
+      "validation": "T14-D9-042",
+      "score": 0.26304,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-033",
+      "validation": "T14-D9-045",
+      "score": 0.26253,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-008",
+      "validation": "T14-D9-040",
+      "score": 0.26139,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-004",
+      "validation": "T14-D9-017",
+      "score": 0.25652,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-007",
+      "validation": "T14-D9-018",
+      "score": 0.25644,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-005",
+      "validation": "T14-D9-018",
+      "score": 0.24405,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-020",
+      "validation": "T14-D9-016",
+      "score": 0.24367,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-005",
+      "validation": "T14-D9-028",
+      "score": 0.24095,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-034",
+      "validation": "T14-D9-040",
+      "score": 0.23962,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-037",
+      "validation": "T14-D9-040",
+      "score": 0.23812,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-021",
+      "validation": "T14-D9-028",
+      "score": 0.23614,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-003",
+      "validation": "T14-D9-016",
+      "score": 0.23428,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-004",
+      "validation": "T14-D9-040",
+      "score": 0.23161,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-050",
+      "validation": "T14-D9-042",
+      "score": 0.23148,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-003",
+      "validation": "T14-D9-040",
+      "score": 0.23103,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-039",
+      "validation": "T14-D9-017",
+      "score": 0.23065,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-027",
+      "validation": "T14-D9-042",
+      "score": 0.22897,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-031",
+      "validation": "T14-D9-040",
+      "score": 0.2261,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-005",
+      "validation": "T14-D9-040",
+      "score": 0.22544,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-006",
+      "validation": "T14-D9-040",
+      "score": 0.2245,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-036",
+      "validation": "T14-D9-045",
+      "score": 0.22117,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-038",
+      "validation": "T14-D9-048",
+      "score": 0.22018,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-007",
+      "validation": "T14-D9-028",
+      "score": 0.2187,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-007",
+      "validation": "T14-D9-040",
+      "score": 0.21693,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-033",
+      "validation": "T14-D9-040",
+      "score": 0.21454,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-031",
+      "validation": "T14-D9-045",
+      "score": 0.21326,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-003",
+      "validation": "T14-D9-017",
+      "score": 0.21184,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-036",
+      "validation": "T14-D9-040",
+      "score": 0.21179,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-039",
+      "validation": "T14-D9-016",
+      "score": 0.20871,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-047",
+      "validation": "T14-D9-028",
+      "score": 0.20533,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-003",
+      "validation": "T14-D9-018",
+      "score": 0.20422,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-059",
+      "validation": "T14-D9-040",
+      "score": 0.20073,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-034",
+      "validation": "T14-D9-045",
+      "score": 0.20068,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-004",
+      "validation": "T14-D9-018",
+      "score": 0.19884,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-006",
+      "validation": "T14-D9-028",
+      "score": 0.19527,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-032",
+      "validation": "T14-D9-040",
+      "score": 0.19257,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-038",
+      "validation": "T14-D9-016",
+      "score": 0.1916,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-035",
+      "validation": "T14-D9-045",
+      "score": 0.18817,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-029",
+      "validation": "T14-D9-040",
+      "score": 0.18611,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-030",
+      "validation": "T14-D9-045",
+      "score": 0.1812,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-025",
+      "validation": "T14-D9-042",
+      "score": 0.17807,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-037",
+      "validation": "T14-D9-045",
+      "score": 0.17638,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-039",
+      "validation": "T14-D9-057",
+      "score": 0.17491,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-019",
+      "validation": "T14-D9-040",
+      "score": 0.17115,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-044",
+      "validation": "T14-D9-028",
+      "score": 0.17071,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-039",
+      "validation": "T14-D9-018",
+      "score": 0.16881,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-025",
+      "validation": "T14-D9-040",
+      "score": 0.16391,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-026",
+      "validation": "T14-D9-040",
+      "score": 0.16351,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-030",
+      "validation": "T14-D9-016",
+      "score": 0.15956,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-026",
+      "validation": "T14-D9-042",
+      "score": 0.15441,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-043",
+      "validation": "T14-D9-028",
+      "score": 0.15411,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-039",
+      "validation": "T14-D9-048",
+      "score": 0.15135,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-038",
+      "validation": "T14-D9-017",
+      "score": 0.15095,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-037",
+      "validation": "T14-D9-016",
+      "score": 0.15023,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-033",
+      "validation": "T14-D9-016",
+      "score": 0.14858,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-009",
+      "validation": "T14-D9-028",
+      "score": 0.14845,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-027",
+      "validation": "T14-D9-040",
+      "score": 0.14822,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-054",
+      "validation": "T14-D9-040",
+      "score": 0.1457,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-031",
+      "validation": "T14-D9-016",
+      "score": 0.14493,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-024",
+      "validation": "T14-D9-040",
+      "score": 0.14382,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-030",
+      "validation": "T14-D9-017",
+      "score": 0.14382,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-023",
+      "validation": "T14-D9-040",
+      "score": 0.14314,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-008",
+      "validation": "T14-D9-028",
+      "score": 0.14233,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-012",
+      "validation": "T14-D9-028",
+      "score": 0.14207,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-032",
+      "validation": "T14-D9-016",
+      "score": 0.14116,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-037",
+      "validation": "T14-D9-017",
+      "score": 0.14097,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-029",
+      "validation": "T14-D9-042",
+      "score": 0.14093,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-050",
+      "validation": "T14-D9-040",
+      "score": 0.13943,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-056",
+      "validation": "T14-D9-040",
+      "score": 0.13913,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-034",
+      "validation": "T14-D9-016",
+      "score": 0.13912,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-033",
+      "validation": "T14-D9-017",
+      "score": 0.13881,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-035",
+      "validation": "T14-D9-016",
+      "score": 0.13878,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-036",
+      "validation": "T14-D9-016",
+      "score": 0.13857,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-031",
+      "validation": "T14-D9-017",
+      "score": 0.13723,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-015",
+      "validation": "T14-D9-028",
+      "score": 0.13676,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-038",
+      "validation": "T14-D9-018",
+      "score": 0.13637,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-038",
+      "validation": "T14-D9-045",
+      "score": 0.13629,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-034",
+      "validation": "T14-D9-017",
+      "score": 0.13628,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-029",
+      "validation": "T14-D9-016",
+      "score": 0.13568,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-030",
+      "validation": "T14-D9-018",
+      "score": 0.13567,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-032",
+      "validation": "T14-D9-017",
+      "score": 0.13553,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-036",
+      "validation": "T14-D9-017",
+      "score": 0.13505,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-013",
+      "validation": "T14-D9-028",
+      "score": 0.13475,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-029",
+      "validation": "T14-D9-017",
+      "score": 0.13329,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-004",
+      "validation": "T14-D9-048",
+      "score": 0.13077,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-035",
+      "validation": "T14-D9-017",
+      "score": 0.12941,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-010",
+      "validation": "T14-D9-028",
+      "score": 0.12909,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-038",
+      "validation": "T14-D9-042",
+      "score": 0.1288,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-025",
+      "validation": "T14-D9-016",
+      "score": 0.12872,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-003",
+      "validation": "T14-D9-057",
+      "score": 0.12836,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-049",
+      "validation": "T14-D9-040",
+      "score": 0.12788,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-055",
+      "validation": "T14-D9-040",
+      "score": 0.12741,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-034",
+      "validation": "T14-D9-042",
+      "score": 0.12686,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-059",
+      "validation": "T14-D9-042",
+      "score": 0.12674,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-034",
+      "validation": "T14-D9-018",
+      "score": 0.12616,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-020",
+      "validation": "T14-D9-040",
+      "score": 0.12608,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-026",
+      "validation": "T14-D9-016",
+      "score": 0.12605,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-033",
+      "validation": "T14-D9-042",
+      "score": 0.12593,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-032",
+      "validation": "T14-D9-042",
+      "score": 0.12479,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-050",
+      "validation": "T14-D9-016",
+      "score": 0.12458,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-003",
+      "validation": "T14-D9-045",
+      "score": 0.12411,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-005",
+      "validation": "T14-D9-048",
+      "score": 0.12383,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-025",
+      "validation": "T14-D9-017",
+      "score": 0.12375,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-029",
+      "validation": "T14-D9-018",
+      "score": 0.12372,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-035",
+      "validation": "T14-D9-018",
+      "score": 0.12337,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-004",
+      "validation": "T14-D9-045",
+      "score": 0.12261,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-039",
+      "validation": "T14-D9-042",
+      "score": 0.12215,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-009",
+      "validation": "T14-D9-048",
+      "score": 0.12125,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-037",
+      "validation": "T14-D9-018",
+      "score": 0.12105,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-036",
+      "validation": "T14-D9-042",
+      "score": 0.12102,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-007",
+      "validation": "T14-D9-048",
+      "score": 0.12089,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-004",
+      "validation": "T14-D9-057",
+      "score": 0.12086,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-006",
+      "validation": "T14-D9-048",
+      "score": 0.12081,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-039",
+      "validation": "T14-D9-045",
+      "score": 0.11883,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-030",
+      "validation": "T14-D9-042",
+      "score": 0.11818,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-003",
+      "validation": "T14-D9-048",
+      "score": 0.11817,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-008",
+      "validation": "T14-D9-048",
+      "score": 0.11734,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-026",
+      "validation": "T14-D9-017",
+      "score": 0.11727,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-053",
+      "validation": "T14-D9-040",
+      "score": 0.11719,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-007",
+      "validation": "T14-D9-045",
+      "score": 0.11712,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-015",
+      "validation": "T14-D9-048",
+      "score": 0.11673,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-031",
+      "validation": "T14-D9-042",
+      "score": 0.11665,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-007",
+      "validation": "T14-D9-057",
+      "score": 0.11591,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-052",
+      "validation": "T14-D9-040",
+      "score": 0.11582,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-006",
+      "validation": "T14-D9-045",
+      "score": 0.11575,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-037",
+      "validation": "T14-D9-042",
+      "score": 0.11519,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-046",
+      "validation": "T14-D9-040",
+      "score": 0.11513,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-031",
+      "validation": "T14-D9-018",
+      "score": 0.11455,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-046",
+      "validation": "T14-D9-016",
+      "score": 0.11383,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-050",
+      "validation": "T14-D9-017",
+      "score": 0.1134,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-047",
+      "validation": "T14-D9-016",
+      "score": 0.11276,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-012",
+      "validation": "T14-D9-057",
+      "score": 0.11274,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-026",
+      "validation": "T14-D9-018",
+      "score": 0.11262,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-036",
+      "validation": "T14-D9-018",
+      "score": 0.11258,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-035",
+      "validation": "T14-D9-042",
+      "score": 0.11243,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-009",
+      "validation": "T14-D9-045",
+      "score": 0.11212,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-015",
+      "validation": "T14-D9-045",
+      "score": 0.11146,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-059",
+      "validation": "T14-D9-017",
+      "score": 0.11141,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-027",
+      "validation": "T14-D9-016",
+      "score": 0.11095,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-008",
+      "validation": "T14-D9-045",
+      "score": 0.11039,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-012",
+      "validation": "T14-D9-048",
+      "score": 0.10993,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-050",
+      "validation": "T14-D9-018",
+      "score": 0.10975,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-049",
+      "validation": "T14-D9-017",
+      "score": 0.10935,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-015",
+      "validation": "T14-D9-057",
+      "score": 0.10924,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-052",
+      "validation": "T14-D9-016",
+      "score": 0.10873,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-033",
+      "validation": "T14-D9-018",
+      "score": 0.10844,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-006",
+      "validation": "T14-D9-057",
+      "score": 0.10814,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-055",
+      "validation": "T14-D9-016",
+      "score": 0.1081,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-005",
+      "validation": "T14-D9-057",
+      "score": 0.108,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-023",
+      "validation": "T14-D9-018",
+      "score": 0.1079,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-021",
+      "validation": "T14-D9-040",
+      "score": 0.10774,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-053",
+      "validation": "T14-D9-016",
+      "score": 0.10746,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-032",
+      "validation": "T14-D9-018",
+      "score": 0.10696,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-059",
+      "validation": "T14-D9-016",
+      "score": 0.1066,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-027",
+      "validation": "T14-D9-018",
+      "score": 0.10638,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-054",
+      "validation": "T14-D9-018",
+      "score": 0.10602,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-053",
+      "validation": "T14-D9-017",
+      "score": 0.10598,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-008",
+      "validation": "T14-D9-057",
+      "score": 0.10591,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-043",
+      "validation": "T14-D9-040",
+      "score": 0.1057,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-053",
+      "validation": "T14-D9-018",
+      "score": 0.10568,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-044",
+      "validation": "T14-D9-040",
+      "score": 0.1056,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-046",
+      "validation": "T14-D9-017",
+      "score": 0.10555,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-013",
+      "validation": "T14-D9-057",
+      "score": 0.10498,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-005",
+      "validation": "T14-D9-045",
+      "score": 0.10495,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-047",
+      "validation": "T14-D9-017",
+      "score": 0.10454,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-049",
+      "validation": "T14-D9-016",
+      "score": 0.10451,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-013",
+      "validation": "T14-D9-048",
+      "score": 0.10447,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-012",
+      "validation": "T14-D9-045",
+      "score": 0.10438,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-004",
+      "validation": "T14-D9-042",
+      "score": 0.10415,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-019",
+      "validation": "T14-D9-028",
+      "score": 0.10399,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-055",
+      "validation": "T14-D9-018",
+      "score": 0.10388,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-019",
+      "validation": "T14-D9-057",
+      "score": 0.1036,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-054",
+      "validation": "T14-D9-016",
+      "score": 0.10344,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-020",
+      "validation": "T14-D9-028",
+      "score": 0.10254,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-009",
+      "validation": "T14-D9-057",
+      "score": 0.10241,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-052",
+      "validation": "T14-D9-018",
+      "score": 0.10197,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-024",
+      "validation": "T14-D9-018",
+      "score": 0.10165,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-027",
+      "validation": "T14-D9-017",
+      "score": 0.10163,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-024",
+      "validation": "T14-D9-016",
+      "score": 0.10131,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-010",
+      "validation": "T14-D9-045",
+      "score": 0.10114,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-024",
+      "validation": "T14-D9-017",
+      "score": 0.10112,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-047",
+      "validation": "T14-D9-040",
+      "score": 0.10105,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-052",
+      "validation": "T14-D9-017",
+      "score": 0.10097,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-019",
+      "validation": "T14-D9-048",
+      "score": 0.10076,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-055",
+      "validation": "T14-D9-017",
+      "score": 0.09943,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-054",
+      "validation": "T14-D9-017",
+      "score": 0.09913,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-049",
+      "validation": "T14-D9-018",
+      "score": 0.09851,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-003",
+      "validation": "T14-D9-042",
+      "score": 0.09835,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-010",
+      "validation": "T14-D9-048",
+      "score": 0.09805,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-056",
+      "validation": "T14-D9-017",
+      "score": 0.09742,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-013",
+      "validation": "T14-D9-045",
+      "score": 0.09704,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-056",
+      "validation": "T14-D9-016",
+      "score": 0.09617,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-023",
+      "validation": "T14-D9-016",
+      "score": 0.09556,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-059",
+      "validation": "T14-D9-018",
+      "score": 0.09539,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-044",
+      "validation": "T14-D9-016",
+      "score": 0.09492,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-005",
+      "validation": "T14-D9-042",
+      "score": 0.09352,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-046",
+      "validation": "T14-D9-018",
+      "score": 0.09336,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-006",
+      "validation": "T14-D9-042",
+      "score": 0.09335,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-043",
+      "validation": "T14-D9-018",
+      "score": 0.09267,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-025",
+      "validation": "T14-D9-018",
+      "score": 0.09193,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-056",
+      "validation": "T14-D9-018",
+      "score": 0.09143,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-020",
+      "validation": "T14-D9-057",
+      "score": 0.09072,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-043",
+      "validation": "T14-D9-016",
+      "score": 0.09049,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-023",
+      "validation": "T14-D9-017",
+      "score": 0.09012,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-007",
+      "validation": "T14-D9-042",
+      "score": 0.08957,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-047",
+      "validation": "T14-D9-018",
+      "score": 0.08929,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-020",
+      "validation": "T14-D9-048",
+      "score": 0.08893,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-019",
+      "validation": "T14-D9-045",
+      "score": 0.0878,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-010",
+      "validation": "T14-D9-057",
+      "score": 0.08711,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-021",
+      "validation": "T14-D9-018",
+      "score": 0.08505,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-044",
+      "validation": "T14-D9-017",
+      "score": 0.08308,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-021",
+      "validation": "T14-D9-017",
+      "score": 0.08275,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-043",
+      "validation": "T14-D9-017",
+      "score": 0.08194,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-021",
+      "validation": "T14-D9-016",
+      "score": 0.08167,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-020",
+      "validation": "T14-D9-045",
+      "score": 0.08099,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-009",
+      "validation": "T14-D9-042",
+      "score": 0.07937,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-044",
+      "validation": "T14-D9-018",
+      "score": 0.07831,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-020",
+      "validation": "T14-D9-042",
+      "score": 0.07817,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-008",
+      "validation": "T14-D9-042",
+      "score": 0.07534,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-013",
+      "validation": "T14-D9-042",
+      "score": 0.07508,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-015",
+      "validation": "T14-D9-042",
+      "score": 0.07326,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-012",
+      "validation": "T14-D9-042",
+      "score": 0.07268,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-019",
+      "validation": "T14-D9-042",
+      "score": 0.06849,
+      "metadata_match": false
+    },
+    {
+      "train": "T14-D9-010",
+      "validation": "T14-D9-042",
+      "score": 0.06412,
+      "metadata_match": false
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+{
+  "validation_metrics": {
+    "patchcore": {
+      "accuracy": 0.900523560209424,
+      "balanced_accuracy": 0.8074693375799737,
+      "precision": 0.44881889763779526,
+      "recall": 0.6951219512195121,
+      "f1": 0.5454545454545454,
+      "specificity": 0.9198167239404352,
+      "auroc": 0.8709943284999861,
+      "average_precision": 0.644627072067694,
+      "confusion_matrix": [
+        [
+          803,
+          70
+        ],
+        [
+          25,
+          57
+        ]
+      ],
+      "false_positive_rate": 0.08018327605956473,
+      "false_negative_rate": 0.3048780487804878
+    },
+    "padim": {
+      "accuracy": 0.8219895287958116,
+      "balanced_accuracy": 0.7921381275668427,
+      "precision": 0.29245283018867924,
+      "recall": 0.7560975609756098,
+      "f1": 0.4217687074829932,
+      "specificity": 0.8281786941580757,
+      "auroc": 0.8544687508730757,
+      "average_precision": 0.5878077635686514,
+      "confusion_matrix": [
+        [
+          723,
+          150
+        ],
+        [
+          20,
+          62
+        ]
+      ],
+      "false_positive_rate": 0.1718213058419244,
+      "false_negative_rate": 0.24390243902439024
+    },
+    "cnn": {
+      "accuracy": 0.7905759162303665,
+      "balanced_accuracy": 0.7639063504037102,
+      "precision": 0.25210084033613445,
+      "recall": 0.7317073170731707,
+      "f1": 0.375,
+      "specificity": 0.7961053837342497,
+      "auroc": 0.867013103120722,
+      "average_precision": 0.6151760150466637,
+      "confusion_matrix": [
+        [
+          695,
+          178
+        ],
+        [
+          22,
+          60
+        ]
+      ],
+      "false_positive_rate": 0.20389461626575028,
+      "false_negative_rate": 0.2682926829268293,
+      "ece_10": 0.03102133725322975
+    },
+    "resnet18": {
+      "accuracy": 0.9109947643979057,
+      "balanced_accuracy": 0.9347428268097113,
+      "precision": 0.4906832298136646,
+      "recall": 0.9634146341463414,
+      "f1": 0.6502057613168725,
+      "specificity": 0.9060710194730813,
+      "auroc": 0.9840611292710866,
+      "average_precision": 0.9080319104315525,
+      "confusion_matrix": [
+        [
+          791,
+          82
+        ],
+        [
+          3,
+          79
+        ]
+      ],
+      "false_positive_rate": 0.09392898052691867,
+      "false_negative_rate": 0.036585365853658534,
+      "ece_10": 0.11642996238993178
+    }
+  },
+  "latency": {
+    "patchcore": {
+      "p50_ms": 47.49759999685921,
+      "p95_ms": 52.02598003379535,
+      "p99_ms": 52.43384298984893,
+      "trials": 30,
+      "observations_ms": [
+        49.98469998827204,
+        41.291499976068735,
+        47.80880000907928,
+        46.06660001445562,
+        45.62269995221868,
+        47.86460002651438,
+        48.66149998269975,
+        51.625800027977675,
+        52.353400038555264,
+        52.46669996995479,
+        47.1356000052765,
+        45.680100040044636,
+        45.36799999186769,
+        45.87199998786673,
+        41.51449998607859,
+        48.27759996987879,
+        45.60349998064339,
+        44.931699987500906,
+        42.80910000670701,
+        43.23469998780638,
+        49.409299972467124,
+        48.96960000041872,
+        48.50319999968633,
+        46.74290004186332,
+        48.601599992252886,
+        51.015400036703795,
+        44.07149995677173,
+        49.10770000424236,
+        47.18639998463914,
+        48.26180002419278
+      ]
+    },
+    "padim": {
+      "p50_ms": 33.88954998808913,
+      "p95_ms": 49.363044986966955,
+      "p99_ms": 60.19104498438538,
+      "trials": 30,
+      "observations_ms": [
+        33.210699970368296,
+        33.64410001086071,
+        30.38149996427819,
+        33.33349997410551,
+        32.272899989038706,
+        30.543999979272485,
+        31.761499994900078,
+        34.20310001820326,
+        39.149100019130856,
+        35.74490000028163,
+        31.924600014463067,
+        30.622899997979403,
+        34.13499996531755,
+        32.65619999729097,
+        34.452499996405095,
+        35.41030001360923,
+        32.69570000702515,
+        32.95229998184368,
+        31.158700003288686,
+        32.79790002852678,
+        32.491400022991,
+        35.14170000562444,
+        34.411200031172484,
+        35.41010001208633,
+        36.562399996910244,
+        39.01820001192391,
+        38.53099996922538,
+        41.31770000094548,
+        55.94559997553006,
+        61.92509998800233
+      ]
+    },
+    "cnn": {
+      "p50_ms": 12.385650014039129,
+      "p95_ms": 13.672005030093715,
+      "p99_ms": 14.140823989873752,
+      "trials": 30,
+      "observations_ms": [
+        14.275499968789518,
+        12.297899986151606,
+        12.231000000610948,
+        12.402000022120774,
+        12.460900004953146,
+        12.20090000424534,
+        10.50470001064241,
+        13.50200001616031,
+        13.441500021144748,
+        13.389699975959957,
+        12.4795000301674,
+        12.369300005957484,
+        11.178100015968084,
+        13.007199973799288,
+        12.604199990164489,
+        12.905900017358363,
+        11.358699994161725,
+        10.366300004534423,
+        11.38759998138994,
+        12.210100016091019,
+        12.446200009435415,
+        10.544100019615144,
+        10.346900031436235,
+        11.930799984838814,
+        13.811100041493773,
+        13.422799995169044,
+        11.665400001220405,
+        13.190199970267713,
+        12.702900043223053,
+        12.332599959336221
+      ]
+    },
+    "resnet18": {
+      "p50_ms": 38.68600001442246,
+      "p95_ms": 41.94693001336418,
+      "p99_ms": 42.70548700354993,
+      "trials": 30,
+      "observations_ms": [
+        40.18949996680021,
+        41.349300008732826,
+        41.06209997553378,
+        37.749000010080636,
+        37.00019995449111,
+        38.14660001080483,
+        37.529799970798194,
+        39.94689998216927,
+        40.69819999858737,
+        37.96450002118945,
+        38.464499986730516,
+        39.97039998648688,
+        36.578400002326816,
+        38.61690004123375,
+        37.75469999527559,
+        39.99320004368201,
+        35.90479999547824,
+        42.81559999799356,
+        40.73269997024909,
+        37.56349999457598,
+        38.52150001330301,
+        39.01549999136478,
+        39.84770004171878,
+        42.43590001715347,
+        39.93819997413084,
+        39.00940000312403,
+        38.69650000706315,
+        38.67550002178177,
+        38.16450003068894,
+        37.48269996140152
+      ]
+    }
+  },
+  "latency_samples": [
+    "T1-D0-005",
+    "T1-D0-415",
+    "T10-D0-266",
+    "T12-D0-012",
+    "T13-D0-042",
+    "T14-D0-204",
+    "T15-D0-293",
+    "T2-D0-088",
+    "T2-D0-536",
+    "T3-D0-319",
+    "T5-D0-028",
+    "T6-D0-155",
+    "T7-D0-252",
+    "T8-D0-272",
+    "T9-D0-254",
+    "T1-D12-032",
+    "T1-D2-027",
+    "T10-D3-021",
+    "T10-D3-045",
+    "T12-D2-027",
+    "T14-D9-016",
+    "T14-D9-045",
+    "T16-D5-001",
+    "T2-D12-023",
+    "T3-D2-002",
+    "T3-D8-024",
+    "T7-D2-006",
+    "T7-D4-007",
+    "T9-D10-024",
+    "T9-D4-019"
+  ],
+  "demonstrations": [
+    {
+      "validation_case": "Correct normal",
+      "sample_id": "T1-D0-007",
+      "image_path": "dataset/raw/LangFabric/LangFabric/normal/T1-D0-007.jpg",
+      "label": 0,
+      "model": "patchcore",
+      "checkpoint": "patchcore_baseline.pth",
+      "raw_anomaly_score": 2.2797069549560547,
+      "decision_threshold": 2.28940486907959,
+      "predicted_class": "normal",
+      "candidate_regions": [],
+      "inference_seconds": 0.07705850002821535
+    },
+    {
+      "validation_case": "Detected defect",
+      "sample_id": "T1-D12-035",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T1-D12-035.jpg",
+      "label": 1,
+      "model": "patchcore",
+      "checkpoint": "patchcore_baseline.pth",
+      "raw_anomaly_score": 2.2897372245788574,
+      "decision_threshold": 2.28940486907959,
+      "predicted_class": "defective",
+      "candidate_regions": [
+        {
+          "xyxy": [
+            879,
+            0,
+            1023,
+            171
+          ],
+          "pixels": 13846
+        },
+        {
+          "xyxy": [
+            939,
+            956,
+            1023,
+            1023
+          ],
+          "pixels": 4251
+        },
+        {
+          "xyxy": [
+            0,
+            954,
+            43,
+            1023
+          ],
+          "pixels": 2483
+        },
+        {
+          "xyxy": [
+            0,
+            0,
+            20,
+            18
+          ],
+          "pixels": 392
+        }
+      ],
+      "inference_seconds": 0.08169850002741441
+    },
+    {
+      "validation_case": "False positive",
+      "sample_id": "T1-D0-005",
+      "image_path": "dataset/raw/LangFabric/LangFabric/normal/T1-D0-005.jpg",
+      "label": 0,
+      "model": "patchcore",
+      "checkpoint": "patchcore_baseline.pth",
+      "raw_anomaly_score": 2.403170108795166,
+      "decision_threshold": 2.28940486907959,
+      "predicted_class": "defective",
+      "candidate_regions": [
+        {
+          "xyxy": [
+            940,
+            0,
+            1023,
+            154
+          ],
+          "pixels": 8368
+        },
+        {
+          "xyxy": [
+            986,
+            179,
+            1023,
+            386
+          ],
+          "pixels": 6206
+        },
+        {
+          "xyxy": [
+            0,
+            936,
+            52,
+            1023
+          ],
+          "pixels": 4063
+        },
+        {
+          "xyxy": [
+            981,
+            989,
+            1023,
+            1023
+          ],
+          "pixels": 1281
+        },
+        {
+          "xyxy": [
+            0,
+            0,
+            36,
+            31
+          ],
+          "pixels": 1054
+        }
+      ],
+      "inference_seconds": 0.07593039999483153
+    },
+    {
+      "validation_case": "Missed defect",
+      "sample_id": "T1-D12-032",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T1-D12-032.jpg",
+      "label": 1,
+      "model": "patchcore",
+      "checkpoint": "patchcore_baseline.pth",
+      "raw_anomaly_score": 2.1201016902923584,
+      "decision_threshold": 2.28940486907959,
+      "predicted_class": "normal",
+      "candidate_regions": [],
+      "inference_seconds": 0.06964440003503114
+    },
+    {
+      "validation_case": "Correct normal",
+      "sample_id": "T1-D0-058",
+      "image_path": "dataset/raw/LangFabric/LangFabric/normal/T1-D0-058.jpg",
+      "label": 0,
+      "model": "padim",
+      "checkpoint": "padim_baseline.pth",
+      "raw_anomaly_score": 8.158079147338867,
+      "decision_threshold": 8.600720882415771,
+      "predicted_class": "normal",
+      "candidate_regions": [],
+      "inference_seconds": 0.10080630000447854
+    },
+    {
+      "validation_case": "Detected defect",
+      "sample_id": "T1-D12-032",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T1-D12-032.jpg",
+      "label": 1,
+      "model": "padim",
+      "checkpoint": "padim_baseline.pth",
+      "raw_anomaly_score": 9.111506462097168,
+      "decision_threshold": 8.600720882415771,
+      "predicted_class": "defective",
+      "candidate_regions": [
+        {
+          "xyxy": [
+            474,
+            377,
+            545,
+            503
+          ],
+          "pixels": 5815
+        },
+        {
+          "xyxy": [
+            497,
+            506,
+            561,
+            621
+          ],
+          "pixels": 3910
+        },
+        {
+          "xyxy": [
+            984,
+            82,
+            1023,
+            170
+          ],
+          "pixels": 2836
+        },
+        {
+          "xyxy": [
+            0,
+            0,
+            61,
+            68
+          ],
+          "pixels": 2787
+        },
+        {
+          "xyxy": [
+            384,
+            258,
+            431,
+            296
+          ],
+          "pixels": 1283
+        }
+      ],
+      "inference_seconds": 0.13718369998969138
+    },
+    {
+      "validation_case": "False positive",
+      "sample_id": "T1-D0-005",
+      "image_path": "dataset/raw/LangFabric/LangFabric/normal/T1-D0-005.jpg",
+      "label": 0,
+      "model": "padim",
+      "checkpoint": "padim_baseline.pth",
+      "raw_anomaly_score": 11.695981979370117,
+      "decision_threshold": 8.600720882415771,
+      "predicted_class": "defective",
+      "candidate_regions": [
+        {
+          "xyxy": [
+            877,
+            202,
+            1023,
+            392
+          ],
+          "pixels": 17261
+        },
+        {
+          "xyxy": [
+            151,
+            0,
+            200,
+            41
+          ],
+          "pixels": 1662
+        },
+        {
+          "xyxy": [
+            989,
+            0,
+            1023,
+            31
+          ],
+          "pixels": 1030
+        },
+        {
+          "xyxy": [
+            407,
+            779,
+            433,
+            822
+          ],
+          "pixels": 907
+        },
+        {
+          "xyxy": [
+            643,
+            701,
+            656,
+            712
+          ],
+          "pixels": 112
+        }
+      ],
+      "inference_seconds": 0.12668710004072636
+    },
+    {
+      "validation_case": "Missed defect",
+      "sample_id": "T10-D3-038",
+      "image_path": "dataset/raw/LangFabric/LangFabric/defect/T10-D3-038.jpg",
+      "label": 1,
+      "model": "padim",
+      "checkpoint": "padim_baseline.pth",
+      "raw_anomaly_score": 8.20413589477539,
+      "decision_threshold": 8.600720882415771,
+      "predicted_class": "normal",
+      "candidate_regions": [],
+      "inference_seconds": 0.11088529997505248
+    }
+  ]
+}
